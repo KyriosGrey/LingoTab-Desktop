@@ -13,6 +13,7 @@ import PauseBanner from "./components/PauseBanner.vue";
 import Sidebar, { type SidebarGroup, type SidebarItem } from "./components/Sidebar.vue";
 import { refreshUiLanguage, t, type MessageKey } from "./i18n";
 import FirstRunDialog from "./components/FirstRunDialog.vue";
+import { checkForUpdatesInBackground, updateStatus } from "./updates";
 import { invoke } from "@tauri-apps/api/core";
 import EditWordModal from "./EditWordModal.vue";
 import HistoryView from "./HistoryView.vue";
@@ -143,7 +144,7 @@ const sidebarFooterItems = computed<SidebarItem[]>(() => [
       { key: "program", title: t("sub.program") },
     ],
   },
-  { key: "updates", title: t(PAGE_TITLE_KEYS.updates), icon: "updates" },
+  { key: "updates", title: t(PAGE_TITLE_KEYS.updates), icon: "updates", dot: updateStatus.value === "available" },
 ]);
 
 // При переходе на другую страницу она открывается с начала, а не с места прокрутки прошлой.
@@ -299,6 +300,8 @@ async function reloadUserLists() {
 }
 
 onMounted(async () => {
+  // Новая версия программы: не чаще раза в сутки, тихо (updates.ts).
+  checkForUpdatesInBackground();
   // Место карточки меняется мимо этого окна (трей, сама карточка): перечитываем настройки,
   // иначе следующее сохранение отсюда затёрло бы новое место старым значением.
   listen("settings-changed", async () => {

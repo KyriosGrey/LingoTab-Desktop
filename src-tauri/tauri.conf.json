@@ -12,7 +12,7 @@
   "app": {
     "windows": [],
     "security": {
-      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src https://upload.wikimedia.org https://api.dictionaryapi.dev; connect-src 'self' ipc: http://ipc.localhost https://translate.googleapis.com https://api.mymemory.translated.net https://en.wiktionary.org https://commons.wikimedia.org https://api.dictionaryapi.dev https://api.tatoeba.org https://api.wiktapi.dev"
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src https://upload.wikimedia.org https://api.dictionaryapi.dev; connect-src 'self' ipc: http://ipc.localhost https://translate.googleapis.com https://api.mymemory.translated.net https://en.wiktionary.org https://commons.wikimedia.org https://api.dictionaryapi.dev https://api.tatoeba.org https://api.wiktapi.dev https://api.github.com"
     }
   },
   "bundle": {

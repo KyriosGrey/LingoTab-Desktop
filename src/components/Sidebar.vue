@@ -14,6 +14,8 @@ export interface SidebarItem {
   icon: IconName
   // Необязательный счётчик справа от подписи.
   badge?: number
+  // Фиолетовая точка «есть новое» (у «Истории обновлений», когда вышла новая версия).
+  dot?: boolean
   // Подпункты: разделы внутри страницы. Показываются под пунктом, пока он выбран.
   children?: SidebarChild[]
 }
@@ -107,6 +109,7 @@ defineEmits<{
         >
           <Icon :name="item.icon" class="sidebar__icon" />
           <span class="sidebar__label">{{ item.title }}</span>
+          <span v-if="item.dot" class="sidebar__dot" />
         </button>
 
         <div v-if="item.children && item.key === active && !collapsed" class="sidebar__children">
@@ -287,6 +290,21 @@ defineEmits<{
 
 .sidebar__badge {
   color: var(--text-tertiary);
+}
+
+/* Точка «есть новое» — в углу значка, чтобы не отнимать место у подписи. */
+.sidebar__item {
+  position: relative;
+}
+.sidebar__dot {
+  position: absolute;
+  top: 8px;
+  left: 26px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-color);
+  box-shadow: 0 0 0 2px var(--sidebar-color);
 }
 
 .sidebar__footer {

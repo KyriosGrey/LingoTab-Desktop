@@ -5,11 +5,12 @@ import PATCH_NOTES from "./data/patchNotes";
 import { t, uiLanguage } from "./i18n";
 import ActionButton from "./components/ActionButton.vue";
 import Icon from "./components/Icon.vue";
+import PrimaryButton from "./components/PrimaryButton.vue";
+import { checkForUpdates, latestUrl, latestVersion, updateStatus } from "./updates";
 
-// Кнопка открывает страницу релизов репозитория программы (с 03.12.2026 — свой репозиторий).
-// Настоящая проверка (состояния «Проверяем…», «Последняя версия», «Скачать», ошибка —
-// в макете Figma) пока не сделана: кнопка просто ведёт на страницу, где лежат новые версии.
-const RELEASES_URL = "https://github.com/KyriosGrey/LingoTab-Desktop/releases";
+// Блок версии (макет «Screen · История обновлений · блок версии · состояния»): кнопка проверяет
+// последний релиз на GitHub (updates.ts). Если вышла новая версия, вместо кнопки — «Доступна
+// версия …» и «Скачать», которая открывает страницу релиза.
 
 // Месяц и год выпуска на языке интерфейса: "2026-11" -> "ноябрь 2026 г." / "November 2026".
 function formatDate(date: string) {
@@ -26,10 +27,23 @@ function formatDate(date: string) {
         LingoTab {{ PATCH_NOTES[0].version }} | MIT License<br />
         Copyright © 2025-PRESENT Serhii Syvorotkin
       </p>
-      <ActionButton @click="openUrl(RELEASES_URL)">
-        <Icon name="refresh" />
-        {{ t("updates.check") }}
-      </ActionButton>
+      <div class="updates__check">
+        <template v-if="updateStatus === 'available'">
+          <span class="updates__status text-body-13">{{ t("updates.available", { version: latestVersion }) }}</span>
+          <PrimaryButton @click="openUrl(latestUrl)">
+            <Icon name="import" class="updates__button-icon" />
+            {{ t("updates.download") }}
+          </PrimaryButton>
+        </template>
+        <template v-else>
+          <span v-if="updateStatus === 'latest'" class="updates__status updates__status--ok text-body-13">✓ {{ t("updates.latest") }}</span>
+          <span v-else-if="updateStatus === 'error'" class="updates__status updates__status--error text-body-13">{{ t("updates.error") }}</span>
+          <ActionButton :disabled="updateStatus === 'checking'" @click="checkForUpdates">
+            <Icon name="refresh" />
+            {{ updateStatus === "checking" ? t("updates.checking") : t("updates.check") }}
+          </ActionButton>
+        </template>
+      </div>
     </div>
     <section v-for="note of PATCH_NOTES" :key="note.version" class="updates__note">
       <header class="updates__header">
@@ -62,6 +76,26 @@ function formatDate(date: string) {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
+}
+
+.updates__check {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+}
+.updates__status {
+  color: var(--color);
+}
+.updates__status--ok {
+  color: var(--success-color);
+}
+.updates__status--error {
+  color: var(--error-color);
+}
+.updates__button-icon {
+  width: 16px;
+  height: 16px;
 }
 
 .updates__info {
