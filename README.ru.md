@@ -67,4 +67,4 @@ npm run tauri build -- --no-bundle        # сборка src-tauri/target/releas
 * Значения слов и произношение берутся из [Wiktionary](https://www.wiktionary.org/) (через API Wikimedia и Wiktionary), запасной источник — [Free Dictionary API](https://github.com/meetDeveloper/freeDictionaryAPI).
 * Примеры использования берутся из [Tatoeba](https://tatoeba.org/) — коллекции предложений, переведённых добровольцами, по лицензии [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).
 * Сделано на [Tauri](https://tauri.app/) и [Vue](https://vuejs.org/).
-* Списки слов и сама идея — из [расширения LingoTab](https://github.com/KyriosGrey/LingoTab), основанного на [new-word-tab](https://github.com/sajadhsm/new-word-tab) Саджада Хашемиана.
+* Списки слов и сама идея — из [расширения LingoTab](https://github.com/KyriosGrey/LingoTab).

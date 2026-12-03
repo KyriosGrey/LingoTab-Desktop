@@ -67,4 +67,4 @@ If you found this app useful, please consider supporting me. I plan to continue 
 * Word definitions and pronunciation come from [Wiktionary](https://www.wiktionary.org/) (via the Wikimedia and Wiktionary APIs), with [Free Dictionary API](https://github.com/meetDeveloper/freeDictionaryAPI) as a fallback source.
 * Usage examples come from [Tatoeba](https://tatoeba.org/), a collection of sentences translated by volunteers, licensed under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).
 * Built with [Tauri](https://tauri.app/) and [Vue](https://vuejs.org/).
-* The word lists and the original idea come from the [LingoTab extension](https://github.com/KyriosGrey/LingoTab), based on [new-word-tab](https://github.com/sajadhsm/new-word-tab) by Sajad Hashemian.
+* The word lists and the original idea come from the [LingoTab extension](https://github.com/KyriosGrey/LingoTab).

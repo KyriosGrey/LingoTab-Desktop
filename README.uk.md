@@ -67,4 +67,4 @@ npm run tauri build -- --no-bundle        # збирання src-tauri/target/re
 * Значення слів і вимова беруться з [Wiktionary](https://www.wiktionary.org/) (через API Wikimedia та Wiktionary), запасне джерело — [Free Dictionary API](https://github.com/meetDeveloper/freeDictionaryAPI).
 * Приклади використання беруться з [Tatoeba](https://tatoeba.org/) — колекції речень, перекладених волонтерами, за ліцензією [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).
 * Зроблено на [Tauri](https://tauri.app/) і [Vue](https://vuejs.org/).
-* Списки слів і сама ідея — з [розширення LingoTab](https://github.com/KyriosGrey/LingoTab), заснованого на [new-word-tab](https://github.com/sajadhsm/new-word-tab) Саджада Хашеміана.
+* Списки слів і сама ідея — з [розширення LingoTab](https://github.com/KyriosGrey/LingoTab).
