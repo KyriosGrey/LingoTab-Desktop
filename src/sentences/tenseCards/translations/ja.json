@@ -1,0 +1,1447 @@
+{
+  "present-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Simple — いつも、または習慣的に当てはまること",
+      "description": "事実、習慣や日課、変わらない状態、特定の瞬間に結びつかない物事について話すときに使います",
+      "focusNote": "焦点は「now」ではなく、一般的な真実や繰り返しにあります。",
+      "formula": "Subject + base verb (+ s / es)",
+      "examples": [
+        {
+          "en": "I work remotely.",
+          "ru": "私はリモートで働いています。"
+        },
+        {
+          "en": "I do not work on weekends.",
+          "ru": "私は週末は働きません。"
+        },
+        {
+          "en": "Do you work remotely?",
+          "ru": "あなたはリモートで働いていますか？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — 三人称の -s が抜ける",
+          "wrong": "❌ She play every day",
+          "right": "✅ She plays every day",
+          "note": "肯定文では、he / she / it の動詞に必ず -s / -es が付きます。"
+        },
+        {
+          "title": "ミス2 — 一般動詞と am / is / are を一緒に使う",
+          "wrong": "❌ I am work here",
+          "right": "✅ I work here",
+          "note": "Present Simple では、Continuous や受動態でない限り to be は使いません。"
+        },
+        {
+          "title": "ミス3 — 「now」と一緒に使う",
+          "wrong": "❌ I work now",
+          "right": "✅ I am working now",
+          "note": "now / at the moment / right now があれば → ほぼ必ず Continuous で、Simple ではありません。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Trigger & Contrast — Present Simple が必要なとき",
+      "triggers": [
+        {
+          "text": "Present Simple はデフォルトの時制です。"
+        },
+        {
+          "text": "Continuous や Perfect を使う理由がなければ、Simple です。"
+        },
+        {
+          "text": "❌ 今だけ／一時的 → Present Continuous"
+        },
+        {
+          "text": "❌ 未来に締め切りがある → Future Perfect / Simple"
+        },
+        {
+          "text": "❌ ある時点までの経験／結果がある → Present Perfect"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "私は家で仕事をしています。（いつもの状況）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home today.",
+              "ru": "私は今日、家で仕事をしています。（一時的、今だけ）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Continuous — 今、または今の時期に進行中の動作",
+      "description": "今まさに行っている動作、一時的な状況、変化や傾向、近い未来に予定している動作について話すときに使います",
+      "focusNote": "焦点は事実や結果ではなく、プロセスにあります。",
+      "formula": "Subject + am / is / are + verb-ing",
+      "examples": [
+        {
+          "en": "I am working from home today.",
+          "ru": "私は今日、家で仕事をしています。"
+        },
+        {
+          "en": "I am not working right now.",
+          "ru": "私は今、仕事をしていません。"
+        },
+        {
+          "en": "Are you working right now?",
+          "ru": "あなたは今、仕事中ですか？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — 事実なのに Present Continuous を使う",
+          "wrong": "❌ I am working here for five years",
+          "right": "✅ I have been working here for five years",
+          "note": "現在までの継続期間には Continuous を使いません。"
+        },
+        {
+          "title": "ミス2 — 状態動詞を Continuous にする",
+          "wrong": "❌ She is liking the game",
+          "right": "✅ She likes the game",
+          "note": "Stative verbs は通常 Continuous では使いません。"
+        },
+        {
+          "title": "ミス3 — 一時的な意味がないのに Continuous を使う",
+          "wrong": "❌ I am working in marketing",
+          "right": "✅ I work in marketing",
+          "note": "変わらない情報なら → Present Simple"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Present Continuous が必要なとき",
+      "triggers": [
+        {
+          "text": "now"
+        },
+        {
+          "text": "right now"
+        },
+        {
+          "text": "at the moment"
+        },
+        {
+          "text": "today（「今、一時的に」という意味で）"
+        },
+        {
+          "text": "currently"
+        },
+        {
+          "text": "these days"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "私は家で仕事をしています。（ふだん）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home this week.",
+              "ru": "私は今週、家で仕事をしています。（一時的）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect — 現在とつながった過去の動作",
+      "description": "今の結果が大事なとき、経験について話すとき、過去のはっきりしない時点で起きたとき、期間がまだ終わっていないときに使います",
+      "focusNote": "焦点は「いつ」ではなく、「それが今どういう意味を持つか」にあります。",
+      "formula": "Subject + have / has + past participle (V3)",
+      "examples": [
+        {
+          "en": "I have finished the task.",
+          "ru": "タスクを終えました。（今の結果が大事：タスクは完了している。）"
+        },
+        {
+          "en": "I have not finished the task yet",
+          "ru": "まだタスクを終えていません。（Yet は結果を待っていることを強調します。）"
+        },
+        {
+          "en": "Have you finished the task?",
+          "ru": "もうタスクは終わりましたか？（今の時点での結果についての質問。）"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — 正確な時を表す語と Present Perfect を使う",
+          "wrong": "❌ I have finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "過去の具体的な時点があれば → Past Simple。"
+        },
+        {
+          "title": "ミス2 — 結果なのに Past Simple を使う",
+          "wrong": "❌ Did you finish the task?",
+          "right": "✅ Have you finished the task?",
+          "note": "Past Simple は出来事について。Present Perfect は今の状態について。"
+        },
+        {
+          "title": "ミス3 — 動詞の形を間違える",
+          "wrong": "❌ I have finish / I have finisheded",
+          "right": "✅ I have finished",
+          "note": "have / has の後は V3 だけです。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Present Perfect が必要なとき",
+      "triggers": [
+        {
+          "text": "正確な時を言わない"
+        },
+        {
+          "text": "結果が今まさに大事"
+        },
+        {
+          "text": "経験の話をしている（ever / never）"
+        },
+        {
+          "text": "期間がまだ続いている（today, this week）"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I finished the task yesterday.",
+              "ru": "私は昨日タスクを終えました。（「いつ」が大事）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have finished the task.",
+              "ru": "タスクを終えました。（今の結果が大事）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect Continuous — 過去に始まって今も続いている（または終わったばかりの）動作",
+      "description": "現在とつながっているプロセスの長さを強調したいときに使います。",
+      "focusNote": "焦点は、どれくらい長く続いているか、または長いプロセスの目に見える結果にあります。",
+      "formula": "Subject + have / has + been + V-ing",
+      "examples": [
+        {
+          "en": "I have been waiting for you for two hours!",
+          "ru": "もう2時間もあなたを待っているんです！（そして今もまだ待っています。）"
+        },
+        {
+          "en": "She has not been feeling well lately.",
+          "ru": "彼女は最近、体調があまりよくありません。"
+        },
+        {
+          "en": "How long have you been learning English?",
+          "ru": "英語を勉強してどれくらいになりますか？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — 「どれくらい」なのに Present Continuous を使う",
+          "wrong": "❌ I am living here for five years.",
+          "right": "✅ I have been living here for five years.",
+          "note": "期間（どれくらい？）を示すときは、普通の Present Continuous（am living）は使えません。"
+        },
+        {
+          "title": "ミス2 — Stative Verbs（状態動詞）と一緒に使う",
+          "wrong": "❌ I have been having this car since 2020",
+          "right": "✅ I have had this car since 2020.",
+          "note": "have（所有の意味）、know、like、want のような動詞は Continuous と相性がよくありません。普通の Present Perfect を使います。"
+        },
+        {
+          "title": "ミス3 — have と has の混同",
+          "wrong": "❌ He have been working since morning.",
+          "right": "✅ He has been working since morning.",
+          "note": "he/she/it には必ず has を使うことを忘れないでください。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Present Perfect Continuous が必要なとき",
+      "triggers": [
+        {
+          "text": "for , since, all day, lately/recently"
+        },
+        {
+          "text": "How long?"
+        },
+        {
+          "text": "visible result in the present"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have read this book.",
+              "ru": "この本は読みました。（結果：あらすじを知っている、読み終えた。）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect Continuous",
+          "examples": [
+            {
+              "en": "I have been reading this book all day.",
+              "ru": "私は一日中この本を読んでいます。（プロセスに重点：まだ読んでいる途中か、長い時間をかけてたった今置いたところ。）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Simple — 過去に起きて終わった事実や出来事",
+      "description": "完了した動作、具体的な出来事、過去の一連の出来事について話すときに使います",
+      "focusNote": "焦点は動作の事実にあり、プロセスやある時点までの結果ではありません。",
+      "formula": "Subject + V2 / V-ed",
+      "examples": [
+        {
+          "en": "I finished the task yesterday.",
+          "ru": "私は昨日タスクを終えました。"
+        },
+        {
+          "en": "I did not finish the task yesterday.",
+          "ru": "私は昨日タスクを終えませんでした。"
+        },
+        {
+          "en": "Did you finish the task yesterday?",
+          "ru": "あなたは昨日タスクを終えましたか？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — 過去形を二重にする",
+          "wrong": "❌ I did finished the task",
+          "right": "✅ I did finish the task",
+          "note": "did の後の動詞は必ず原形です。"
+        },
+        {
+          "title": "ミス2 — プロセスなのに Past Simple を使う",
+          "wrong": "❌ I worked when you called",
+          "right": "✅ I was working when you called",
+          "note": "その時に何が起きていたかが大事なら、Past Continuous が必要です。"
+        },
+        {
+          "title": "ミス3 — ある時点までの結果なのに Past Simple を使う",
+          "wrong": "❌ I finished the task before you arrived",
+          "right": "✅ I had finished the task before you arrived",
+          "note": "過去の別の時点までに動作がすでに完了していたことが大事なら → Past Perfect。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — Past Simple が正しいとき",
+      "triggers": [
+        {
+          "text": "動作が完全に過去のこと"
+        },
+        {
+          "text": "出来事そのものの事実が大事"
+        },
+        {
+          "text": "話を順を追って語っている"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I watched a movie yesterday.",
+              "ru": "私は昨日映画を見ました。（事実）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was watching a movie when you called.",
+              "ru": "あなたが電話してきたとき、私は映画を見ていました。（プロセス）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Continuous — 過去の特定の時点で進行中だったこと",
+      "description": "過去のある時点で進行中だった動作について話すときに使います。",
+      "focusNote": "焦点は結果ではなく、その時に何が起きていたかにあります。別の動作の背景や、出来事ではなく状況の描写としてよく使われます。",
+      "formula": "Subject + was / were + verb-ing",
+      "examples": [
+        {
+          "en": "She was playing the game when I called her.",
+          "ru": "私が電話したとき、彼女はゲームをしていました。"
+        },
+        {
+          "en": "I was not working when you called.",
+          "ru": "あなたが電話してきたとき、私は仕事をしていませんでした。"
+        },
+        {
+          "en": "Were you working when I texted you?",
+          "ru": "私がメッセージを送ったとき、あなたは仕事中でしたか？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — Past Simple との混同",
+          "wrong": "❌ I worked when he arrived",
+          "right": "✅ I was working when he arrived",
+          "note": "Past Simple は出来事。Past Continuous は背景／プロセス"
+        },
+        {
+          "title": "ミス2 — 具体的な時点なしで使う",
+          "wrong": "❌ I was working yesterday",
+          "right": "✅ I worked yesterday",
+          "note": "Past Continuous は、単なる日付よりも、時点や文脈と一緒のほうがうまく働きます。"
+        },
+        {
+          "title": "ミス3 — 状態動詞の誤用",
+          "wrong": "❌ I was knowing the answer",
+          "right": "✅ I knew the answer",
+          "note": "Stative verbs（know, like, believe, want）→ Continuous ではほとんど使いません。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Past Continuous が必要なとき",
+      "triggers": [
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "at that moment"
+        },
+        {
+          "text": "at 7 p.m. yesterday"
+        },
+        {
+          "text": "as"
+        },
+        {
+          "text": "背景の描写（music was playing, people were talking）"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I answered the phone.",
+              "ru": "私は電話に出ました。（出来事）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was working when you called.",
+              "ru": "あなたが電話してきたとき、私は仕事をしていました。（電話の時点でのプロセス）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect — 過去の別の時点より前に起きて完了した動作",
+      "description": "過去からさらに過去を振り返るとき、ある出来事が別の出来事より前に起きたことを示すとき、過去の状況の理由を説明するときに使います",
+      "focusNote": "焦点はプロセスではなく、それより前の結果にあります。",
+      "formula": "Subject + had + past participle (V3)",
+      "examples": [
+        {
+          "en": "I had finished the task before the meeting started.",
+          "ru": "会議が始まる前に、私はタスクを終えていました。（完了は別の出来事より前に起きました。）"
+        },
+        {
+          "en": "I had not finished the task when the meeting started.",
+          "ru": "会議が始まったとき、私はまだタスクを終えていませんでした。"
+        },
+        {
+          "en": "Had you finished the task before the meeting started?",
+          "ru": "会議が始まる前に、タスクは終わっていましたか？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — 2つ目の時点がないのに Past Perfect を使う",
+          "wrong": "❌ I had finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "Past Perfect にはほぼ必ず、過去の時点が2つ必要です。"
+        },
+        {
+          "title": "ミス2 — 理由なのに Past Simple を使う",
+          "wrong": "❌ I was late because I missed the bus",
+          "right": "✅ I was late because I had missed the bus",
+          "note": "何が原因だったかを示したいなら、Past Perfect のほうが正確です。"
+        },
+        {
+          "title": "ミス3 — 過去形を二重にする",
+          "wrong": "❌ I had did the task",
+          "right": "✅ I had done the task",
+          "note": "had の後は必ず V3 です。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Past Perfect が必要なとき",
+      "triggers": [
+        {
+          "text": "過去に2つの出来事がある"
+        },
+        {
+          "text": "どちらが先に起きたかを示す必要がある"
+        },
+        {
+          "text": "過去のある時点までの結果が大事"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I was late because I missed the bus.",
+              "ru": "バスに乗り遅れたので、遅刻しました。（単なる事実）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "I was late because I had missed the bus.",
+              "ru": "バスにもう乗り遅れていたので、遅刻しました。（理由を強調）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect Continuous — 過去のある時点まで始まって続いていた長い動作",
+      "description": "別の出来事の前に、動作がどれくらい続いていたかを示したいときに使います。その動作はまだ続いていたか、目に見える結果を残して終わったばかりであることが多いです。",
+      "focusNote": "頭の中の公式：過去の時点 X までに、私はしばらく Y をしていた。焦点は事実ではなく、プロセスとその長さにあります。",
+      "formula": "Subject + had + been + V-ing",
+      "examples": [
+        {
+          "en": "I had been working for three hours before the meeting started.",
+          "ru": "会議が始まるまでに、私はもう3時間働いていました。（仕事のプロセスの長さを強調します。）"
+        },
+        {
+          "en": "I had not been working long when the meeting started.",
+          "ru": "会議が始まったとき、私はまだ長くは働いていませんでした。"
+        },
+        {
+          "en": "Had you been working long before the meeting started?",
+          "ru": "会議が始まる前から、長く働いていたのですか？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — 「been」や「-ing」を忘れる",
+          "wrong": "❌ I had working there for years.",
+          "right": "✅ I had been working there for years.",
+          "note": "Continuous には been と語尾 -ing の両方が必要です。"
+        },
+        {
+          "title": "ミス2 — Stative Verbs（状態動詞）と一緒に使う",
+          "wrong": "❌ I had been knowing him for a long time.",
+          "right": "✅ I had known him for a long time.",
+          "note": "know、love、want、believe のような動詞は Continuous では使いません。期間があっても、普通の Past Perfect を使います。"
+        },
+        {
+          "title": "ミス3 — 過去とのつながりがない",
+          "wrong": "❌ I have been waiting for an hour before he came.",
+          "right": "✅ I had been waiting for an hour before he came.",
+          "note": "基準点が過去（came）なら、待っていた「しっぽ」も Present ではなく Past Perfect Continuous にします。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Past Perfect Continuous が必要なとき",
+      "triggers": [
+        {
+          "text": "過去に2つの出来事がある。"
+        },
+        {
+          "text": "そのうち1つが、2つ目が起きるまでしばらく続いていた。"
+        },
+        {
+          "text": "期間を表す語がよくある：for（〜の間）、since（〜から）、all day。"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "He was tired because he had cleaned the house.",
+              "ru": "家を掃除したので、彼は疲れていました。（結果が大事：家はきれいで、仕事は終わっている。）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect Continuous",
+          "examples": [
+            {
+              "en": "He was tired because he had been cleaning the house all morning.",
+              "ru": "午前中ずっと家を掃除していたので、彼は疲れていました。（長く続いた大変なプロセスに重点。）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Simple — 未来についての決定、予測、事実",
+      "description": "話しているその場で決めたこと、約束、予測（意見や期待）、予定ではない未来の事実について話すときに使います。",
+      "focusNote": "焦点は動作の事実にあり、プロセスやある時点までの結果ではありません。",
+      "formula": "Subject + will + base verb",
+      "examples": [
+        {
+          "en": "I will finish the task tomorrow.",
+          "ru": "明日タスクを終わらせます。"
+        },
+        {
+          "en": "I will not finish the task today.",
+          "ru": "今日はタスクを終わらせません。"
+        },
+        {
+          "en": "Will you finish the task tomorrow?",
+          "ru": "明日タスクを終わらせますか？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — 予定なのに Future Simple を使う",
+          "wrong": "❌ I will meet him at 6 p.m.",
+          "right": "✅ I am meeting him at 6 p.m.",
+          "note": "Future Simple はスケジュールや予定のためのものではありません。"
+        },
+        {
+          "title": "ミス2 — if / when（未来）の中で will を使う",
+          "wrong": "❌ If you will finish the task, call me",
+          "right": "✅ If you finish the task, call me",
+          "note": "time / condition clauses では、未来は will ではなく Present Simple で表します。"
+        },
+        {
+          "title": "ミス3 — ある時点までの結果なのに will を使う",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "締め切りがあるなら — Future Perfect を考えましょう。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — Future Simple が正しいとき",
+      "triggers": [
+        {
+          "text": "今その場で決めた"
+        },
+        {
+          "text": "約束や反応をしている"
+        },
+        {
+          "text": "予定ではなく予測である"
+        },
+        {
+          "text": "プロセスや結果に重点がない"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will call you later.",
+              "ru": "あとで折り返し電話します。（その場の決定）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am calling you at 6 p.m.",
+              "ru": "午後6時にあなたに電話します。（予定済み）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Continuous — 未来の特定の時点で進行中の動作",
+      "description": "未来の具体的な時点でのプロセスを説明する、予定された背景について話す、相手の予定を丁寧に尋ねる、結果ではなく忙しさを強調する",
+      "focusNote": "焦点は事実や結果ではなく、プロセスにあります。",
+      "formula": "Subject + will be + verb-ing",
+      "examples": [
+        {
+          "en": "I will be working at 7 p.m.",
+          "ru": "午後7時には仕事をしているでしょう。"
+        },
+        {
+          "en": "I will not be working tomorrow evening.",
+          "ru": "明日の夜は仕事をしていません。"
+        },
+        {
+          "en": "Will you be working at 7 p.m.?",
+          "ru": "午後7時には仕事をしていますか？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — 決定なのに Future Continuous を使う",
+          "wrong": "❌ I will be calling him now",
+          "right": "✅ I will call him now",
+          "note": "その場の決定 → Continuous ではなく Future Simple。"
+        },
+        {
+          "title": "ミス2 — 結果なのに Future Continuous を使う",
+          "wrong": "❌ I will be finishing the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "締め切りがあり結果が大事なら → Future Perfect"
+        },
+        {
+          "title": "ミス3 — 未来の時点なしで Future Continuous を使う",
+          "wrong": "❌ I will be working",
+          "right": "✅ I will work / I will be working tomorrow evening",
+          "note": "Future Continuous にはほぼ必ず、時の目印が必要です。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Future Continuous が必要なとき",
+      "triggers": [
+        {
+          "text": "at 5 p.m. tomorrow"
+        },
+        {
+          "text": "this time tomorrow"
+        },
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "during the meeting"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will work tomorrow evening.",
+              "ru": "明日の夜は仕事をします。（事実／決定）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "I will be working tomorrow evening.",
+              "ru": "明日の夜は仕事をしているでしょう。（プロセス、忙しさ）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect — 未来のある時点までの完了",
+      "description": "未来の特定の時点までに、動作が完全に終わっているときに使います。",
+      "focusNote": "未来から振り返って、すでにできあがった結果を見るイメージです。大事なのは「いつやるか」ではなく、「月曜日までに結果がもうある」ことです。未来に時点があり、そこまでに動作が完了しています。",
+      "formula": "Subject + will have + past participle (V3)",
+      "examples": [
+        {
+          "en": "She will have completed the level by tonight",
+          "ru": "彼女は今夜までにそのレベルをクリアしているでしょう。"
+        },
+        {
+          "en": "We will not have finished the migration by Friday.",
+          "ru": "私たちは金曜日までに移行を終えられないでしょう。"
+        },
+        {
+          "en": "Will you have prepared everything by 6 p.m.?",
+          "ru": "午後6時までに全部準備できていますか？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — Future Simple との混同",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "by tomorrow = 締め切り → その時点までの結果が必要です。"
+        },
+        {
+          "title": "ミス2 — 動詞の形を間違える",
+          "wrong": "❌ will have finish",
+          "right": "✅ will have finished",
+          "note": "have の後は第3形で、原形でも Past Simple でもありません。"
+        },
+        {
+          "title": "ミス3 — 未来の時点なしで使う",
+          "wrong": "❌ I will have finished the task",
+          "right": "✅ I will finish the task",
+          "note": "by / before / when / time がなければ、Future Perfect はたいてい必要ありません。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Future Perfect が必要なとき",
+      "triggers": [
+        {
+          "text": "by (by Monday, by 2030)"
+        },
+        {
+          "text": "before"
+        },
+        {
+          "text": "by the time"
+        },
+        {
+          "text": "when（未来の時点という意味で）"
+        },
+        {
+          "text": "in two hours（プロセスではなく締め切りの話なら）"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will finish the design tomorrow.",
+              "ru": "明日デザインを仕上げます。（動作に焦点）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect",
+          "examples": [
+            {
+              "en": "I will have finished the design by tomorrow morning.",
+              "ru": "明日の朝までには、デザインはもうできあがっています。（結果に焦点）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect Continuous — 未来の特定の時点まで続いている動作",
+      "description": "未来に移動して振り返り、その日付までにプロセスがどれくらい（経験年数、期間）続いているかを数えるイメージです。",
+      "focusNote": "焦点は、特定の時点までの動作の「年数」にあります。",
+      "formula": "will have been + verb-ing",
+      "examples": [
+        {
+          "en": "By next year, I will have been living in Moscow for 10 years.",
+          "ru": "来年で、モスクワに住んで10年になります。"
+        },
+        {
+          "en": "I will not have been working here long enough to get a bonus by July.",
+          "ru": "7月の時点では、まだボーナスをもらえるほど長くここで働いていないでしょう。"
+        },
+        {
+          "en": "How long will you have been studying by the time you graduate?",
+          "ru": "卒業するまでに、どれくらい勉強していることになりますか？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — 「when/before/by the time」の後に Future を使う",
+          "wrong": "❌ By the time I will arrive, she will have been waiting for an hour.",
+          "right": "✅ By the time I arrive, she will have been waiting for an hour",
+          "note": "「when」「before」「by the time」の付く部分には未来形（will）を入れません。Present Simple を使います。"
+        },
+        {
+          "title": "ミス2 — 状態動詞（Stative Verbs）",
+          "wrong": "❌ I will have been being a teacher for 20 years.",
+          "right": "✅ I will have been a teacher for 20 years.",
+          "note": "状態動詞（be, know, have, etc.）は Continuous では決して使いません。代わりに Future Perfect を使います。"
+        },
+        {
+          "title": "ミス3 — 「been」が抜ける",
+          "wrong": "❌ Next month they will have working together for a year.",
+          "right": "✅ Next month they will have been working together for a year.",
+          "note": "公式は長く、「been」はこの構文に欠かせない「接着剤」です。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Future Perfect Continuous が必要なとき",
+      "triggers": [
+        {
+          "text": "必須の組み合わせ：By...（〜までに）+ for...（〜の間）"
+        },
+        {
+          "text": "By the time...（〜するときまでに）"
+        },
+        {
+          "text": "Next year / Next month..."
+        },
+        {
+          "text": "when/before/after"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "At 5 PM tomorrow, I will be working.",
+              "ru": "明日の5時には仕事をしているでしょう。（明日の特定の時点での単なるプロセス。）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect Continuous",
+          "examples": [
+            {
+              "en": "By 5 PM tomorrow, I will have been working for 8 hours.",
+              "ru": "明日の午後5時で、（もう）8時間働いていることになります。（その時点までのプロセスの長さが大事。）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "conditionals": {
+    "explain": {
+      "type": "explain",
+      "title": "Conditionals — 異なる現実をつくる条件",
+      "description": "条件文は、条件（If...）と結果の2つのパーツでできた組み立てキットです。条件のタイプは、その状況がどれくらい現実的かで決まります。",
+      "focusNote": "タイプ0と1：現実の世界（事実と予定）。タイプ2と3：想像の世界（夢と後悔）。",
+      "formula": "If + Present Simple, will + V\nIf + Past Simple, would + V\nIf + Past Perfect, would have + V3",
+      "examples": [
+        {
+          "en": "If I have time, I will help you.",
+          "ru": "時間があれば、手伝います。（そしてたぶん時間はあります。）"
+        },
+        {
+          "en": "If I had time, I would help you.",
+          "ru": "今時間があれば、手伝うのに。（でも時間がなく、ひどく忙しい。）"
+        },
+        {
+          "en": "If I had had time, I would have helped you.",
+          "ru": "あのとき時間があったら、手伝ったのに。（でも時間がなく、手伝わなかった。）"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — If の部分に「Will」を使う（いちばん多い！）",
+          "wrong": "❌ If it will rain, we won't go.",
+          "right": "✅ If it rains, we won't go.",
+          "note": "英語では、条件そのものがすでに未来を表しています。If のすぐ後に will を使うのは文法的に余分です。Present Simple を使います。"
+        },
+        {
+          "title": "ミス2 — タイプ2とタイプ3の混同",
+          "wrong": "❌ If I would be rich, I would buy a car.",
+          "right": "✅ If I were rich, I would buy a car.",
+          "note": "Would は If の部分には決して入りません。結果の部分にだけ入ります。条件には過去形を使います（現在なら Past Simple、過去なら Past Perfect）。"
+        },
+        {
+          "title": "ミス3 — タイプ3で「have」を忘れる",
+          "wrong": "❌ If I had known, I would bought it.",
+          "right": "✅ If I had known, I would have bought it.",
+          "note": "タイプ3は「重砲」です。結果の公式は長く、would + have + V3。have がないと構文が崩れます。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "変化の表と比較",
+      "triggers": [
+        {
+          "text": "If + Present Simple → will + V（未来に現実的／ありそう）"
+        },
+        {
+          "text": "If + Past Simple → would + V（今は非現実的／夢）"
+        },
+        {
+          "text": "If + Past Perfect → would have + V3（過去への後悔）"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "2nd Conditional (unreal now)",
+          "examples": [
+            {
+              "en": "If I spoke French, I would live in Paris.",
+              "ru": "今はフランス語が話せず、ここに住んでいます。（今ないものを夢見ています。）"
+            }
+          ]
+        },
+        "right": {
+          "title": "3rd Conditional (unreal past)",
+          "examples": [
+            {
+              "en": "If I had spoken French, I would have moved to Paris.",
+              "ru": "あのときフランス語ができなかったので、引っ越しませんでした。（すでに起きたことを後悔しています。）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "passive-voice": {
+    "explain": {
+      "type": "explain",
+      "title": "Passive Voice — 動作が対象に「対して」行われるとき",
+      "description": "誰が動作をしたかが重要でないとき、または対象そのものが動作の主より大事なときに受動態を使います。",
+      "focusNote": "焦点は「誰が」したかではなく、「何が」起きたかにあります。",
+      "formula": "Subject + be (適切な時制で) + V3 (Past Participle)",
+      "examples": [
+        {
+          "en": "The house was built in 1990.",
+          "ru": "その家は1990年に建てられました。（誰が建てたかは重要でなく、家そのものが大事。）"
+        },
+        {
+          "en": "The emails are sent every morning.",
+          "ru": "メールは毎朝送られます。"
+        },
+        {
+          "en": "New project will be finished soon.",
+          "ru": "新しいプロジェクトはまもなく完了します。"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — 動詞「be」が抜ける",
+          "wrong": "❌ This book written by Orwell.",
+          "right": "✅ This book was written by Orwell.",
+          "note": "つなぎの動詞「be」がなければ、ただの単語の並びです。動詞「be」が時制（is/was/will be）を表します。"
+        },
+        {
+          "title": "ミス2 — 動詞の形を間違える",
+          "wrong": "❌ The window was broke.",
+          "right": "✅ The window was broken.",
+          "note": "受動態では、必ず動詞の第3形（V3）だけを使います。"
+        },
+        {
+          "title": "ミス3 — 不要な passive（自動詞の場合）",
+          "wrong": "❌ The accident was happened yesterday.",
+          "right": "✅ The accident happened yesterday.",
+          "note": "happen（起こる）、arrive（到着する）、sleep（眠る）のような動詞には受動態がありません。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "受動態での時制の変え方",
+      "triggers": [
+        {
+          "text": "Present Simple → am/is/are + V3 → The cake is eaten."
+        },
+        {
+          "text": "Past Simple → was/were + V3 → The cake was eaten."
+        },
+        {
+          "text": "Future Simple → will be + V3 → The cake will be eaten."
+        },
+        {
+          "text": "Present Continuous → am/is/are + being + V3 → The cake is being eaten now."
+        },
+        {
+          "text": "Past Continuous → was/were + being + V3 → The room was being cleaned when I arrived."
+        },
+        {
+          "text": "Present Perfect → have/has been + V3 → The cake has been eaten."
+        },
+        {
+          "text": "Past Perfect Passive → had been + V3 → The room had been cleaned before they came."
+        },
+        {
+          "text": "Future Perfect Passive → will have been + V3 → The work will have been done."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "—",
+          "examples": []
+        },
+        "right": {
+          "title": "—",
+          "examples": [],
+          "note": "Future Continuous や Perfect Continuous を受動態にしようとすると、まわりくどくなりすぎます。そういう場合は、ふつう Simple/Perfect を選ぶか、言い方を変えます。"
+        }
+      }
+    }
+  },
+  "modal-verbs": {
+    "explain": {
+      "type": "explain",
+      "title": "Modal Verbs — 動作の「味わい」を変える動詞",
+      "description": "助動詞は人称で変化せず（he/she でも -s は付きません）、疑問文に do/does は不要で、後ろには必ず「裸の」不定詞（to のない動詞）が来ます。",
+      "focusNote": "焦点は機能にあります：許可、命令、身体的な能力、または可能性。",
+      "formula": "Subject + Modal Verb + V (infinitive without \"to\")",
+      "examples": [
+        {
+          "en": "I can swim.",
+          "ru": "私は泳げます。（身体的な能力。）"
+        },
+        {
+          "en": "You should see a doctor.",
+          "ru": "医者に診てもらったほうがいいですよ。（アドバイス。）"
+        },
+        {
+          "en": "It might rain later.",
+          "ru": "あとで雨が降るかもしれません。（可能性。）"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — 助動詞の後に「to」を使う",
+          "wrong": "❌ I must to go now.",
+          "right": "✅ I must go now.",
+          "note": "ほとんどの助動詞（must, can, should, may, will）の後に to を付けるのはタブーです。例外は have to や ought to のような準助動詞です。"
+        },
+        {
+          "title": "ミス2 — 三人称で語尾「-s」を付ける",
+          "wrong": "❌ He cans speak French.",
+          "right": "✅ He can speak French.",
+          "note": "助動詞は形が変わりません。どの代名詞でも1つの形に「固まって」います：I can, You can, He can — 形はいつも同じです。"
+        },
+        {
+          "title": "ミス3 — 「Must not」と「Don’t have to」",
+          "wrong": "❌ You mustn't wear a tie, but you can if you want.",
+          "right": "✅ You don't have to wear a tie, but you can if you want.",
+          "note": "Mustn't = 厳しい禁止（だめ！危ない！）。Don't have to = 必要がない（しなくていいが、したければしてもいい）。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "変化の表と比較",
+      "triggers": [
+        {
+          "text": "Ability: Can, Could."
+        },
+        {
+          "text": "Obligation: Must, Have to."
+        },
+        {
+          "text": "Advice: Should, Ought to, Had better."
+        },
+        {
+          "text": "Possibility: May, Might, Could."
+        },
+        {
+          "text": "Permission: Can, May, Could."
+        },
+        {
+          "text": "Prohibition: Mustn't."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Internal Obligation",
+          "examples": [
+            {
+              "en": "I must call my mom.",
+              "ru": "母に電話しなくちゃ。（これは自分の気持ちです。寂しいから、またはしばらく電話していないから、自分でそう決めました。）"
+            }
+          ]
+        },
+        "right": {
+          "title": "External Obligation",
+          "examples": [
+            {
+              "en": "I have to call my client.",
+              "ru": "クライアントに電話しなければなりません。（これは仕事です。決まりや取り決めがあります。自分の気持ちではなく、義務です。）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "reported-speech": {
+    "explain": {
+      "type": "explain",
+      "title": "Reported Speech — 引用せずに人の言葉を伝える（自分の言葉で）",
+      "description": "人の言葉を伝えるのは、ふつうそれが言われた後です。そのため、時制を「一歩過去へ」ずらします（Backshift）：現在は過去に、過去は「さらに前の過去」（Past Perfect）になります。視点も変わり、「私」は「彼／彼女」に、「ここ」は「そこ」になります。",
+      "focusNote": "焦点：意味を伝えるので、時制を過去にずらし、時や場所を表す語を変えることがよくあります。",
+      "formula": "Subject + said / told (+ object) + (that) + clause (時制を一つ過去へ)",
+      "examples": [
+        {
+          "en": "\"I am busy now.\" → He said (that) he was busy then.",
+          "ru": "「今忙しい」→ 彼はそのとき忙しいと言いました。（Present Simple → Past Simple。Now が then になりました。）"
+        },
+        {
+          "en": "\"I will call you tomorrow.\" → She told me she would call me the next day.",
+          "ru": "「明日電話するね」→ 彼女は次の日に電話すると私に言いました。（Will → Would。Tomorrow が the next day になりました。）"
+        },
+        {
+          "en": "\"I bought a car.\" → He said he had bought a car.",
+          "ru": "「車を買った」→ 彼は車を買ったと言いました。（Past Simple → Past Perfect。購入は会話より前だったため。）"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — Say と Tell",
+          "wrong": "❌ He said me that he was tired.",
+          "right": "✅ He told me that he was tired. / He said that he was tired.",
+          "note": "Tell には相手が必要です（誰に言った？ — me, him, us）。Say は、誰に言ったかを言わないときに使います（または to を付けます：said to me）。"
+        },
+        {
+          "title": "ミス2 — 間接疑問文の語順",
+          "wrong": "❌ She asked where was I going.",
+          "right": "✅ She asked where I was going.",
+          "note": "間接話法では、疑問文はふつうの平叙文になります。語順は通常の順（主語 + 述語）になり、助動詞（do, does, did）は消えます。"
+        },
+        {
+          "title": "ミス3 — 時を表す語（Time markers）を変えていない",
+          "wrong": "❌ He said he arrived yesterday.",
+          "right": "✅ He said he had arrived the day before.",
+          "note": "時間がたってから人の言葉を伝えるなら、「yesterday」（昨日）はもう当てはまりません — the day before に変え、たいてい backshift もします。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "変化の表と比較",
+      "triggers": [
+        {
+          "text": "Present Simple (do) → Past Simple (did)"
+        },
+        {
+          "text": "Present Continuous (am doing) → Past Continuous (was doing)"
+        },
+        {
+          "text": "Present Perfect (have done) → Past Perfect (had done)"
+        },
+        {
+          "text": "Past Simple (did) → Past Perfect (had done)"
+        },
+        {
+          "text": "Will → Would"
+        },
+        {
+          "text": "Can → Could"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Direct Speech",
+          "examples": [
+            {
+              "en": "Have you finished the report?",
+              "ru": "「レポートは終わった？」（これは質問です。イントネーションは疑問。動詞が主語の前にあります。私たちは会話のその瞬間にいます。）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Reported Speech",
+          "examples": [
+            {
+              "en": "My boss asked if I had finished the report.",
+              "ru": "上司に、レポートを終えたかどうか聞かれました。（もう質問ではなく、質問されたという事実を伝えています。「if」が現れます。時制は過去にずれました：Have → Had。）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "gerund-and-infinitive": {
+    "explain": {
+      "type": "explain",
+      "title": "Gerund & Infinitive — 「名詞」の役割をする2つの動詞の形",
+      "description": "動名詞（-ing）も不定詞（to + V）も「何をする？」に答えます。どちらを選ぶかは、前にどんな語があるかで決まります。",
+      "focusNote": "動名詞は、プロセスや習慣的な動作として受け取られることが多いです。不定詞は、目的、具体的な意図、未来の動作として受け取られることが多いです。",
+      "formula": "Gerund: V + -ing\nInfinitive: to + V",
+      "examples": [
+        {
+          "en": "I enjoy reading books.",
+          "ru": "私は本を読むのが好きです。（プロセスそのものが楽しい。）"
+        },
+        {
+          "en": "I decided to read this book.",
+          "ru": "私はこの本を読むことにしました。（意図、未来への目的。）"
+        },
+        {
+          "en": "Smoking is bad for health.",
+          "ru": "喫煙は健康に悪いです。（主語の役割をする動作 — たいてい動名詞。）"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "ミス1 — 動名詞を取る動詞の後に「To」を使う",
+          "wrong": "❌ I finished to do my homework.",
+          "right": "✅ I finished doing my homework.",
+          "note": "finish（そして avoid、suggest、enjoy）の後には必ず動名詞が来ます。例外リストとして覚えるしかありません。"
+        },
+        {
+          "title": "ミス2 — 前置詞の後に不定詞を使う",
+          "wrong": "❌ Thank you for to help me.",
+          "right": "✅ Thank you for helping me.",
+          "note": "黄金ルールを覚えましょう：どんな前置詞（of, in, at, for, about, without）の後にも、必ず動名詞だけが来ます。不定詞は前置詞と相性がよくありません。"
+        },
+        {
+          "title": "ミス3 — 「look forward to」の混同",
+          "wrong": "❌ I look forward to see you.",
+          "right": "✅ I look forward to seeing you.",
+          "note": "ここでの to は不定詞の一部ではなく、前置詞です。前置詞の後には動名詞が必要でしたね。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "変化の表と比較",
+      "triggers": [
+        {
+          "text": "Gerund: avoid, imagine, keep, mind, suggest, finish, fancy, give up."
+        },
+        {
+          "text": "Infinitive: agree, decide, hope, learn, plan, promise, want, would like."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Gerund (-ing)",
+          "examples": [
+            {
+              "en": "I enjoy reading books.",
+              "ru": "プロセスが好き：活動としての読書。"
+            },
+            {
+              "en": "Thank you for helping me.",
+              "ru": "前置詞 for の後には動名詞が必要です。"
+            }
+          ]
+        },
+        "right": {
+          "title": "Infinitive (to + V)",
+          "examples": [
+            {
+              "en": "I decided to read this book.",
+              "ru": "決定／目的：不定詞はたいてい意図を表します。"
+            },
+            {
+              "en": "I want to learn English.",
+              "ru": "want の後にはふつう to + V を使います。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

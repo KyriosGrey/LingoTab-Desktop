@@ -1,0 +1,1447 @@
+{
+  "present-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Simple — 항상 또는 규칙적으로 사실인 것",
+      "description": "사실, 습관과 일상, 변하지 않는 상태, 특정 순간에 묶이지 않은 일에 대해 말할 때 사용합니다",
+      "focusNote": "초점은 “now”가 아니라 일반적인 사실이나 반복에 있습니다.",
+      "formula": "Subject + base verb (+ s / es)",
+      "examples": [
+        {
+          "en": "I work remotely.",
+          "ru": "저는 원격으로 일해요."
+        },
+        {
+          "en": "I do not work on weekends.",
+          "ru": "저는 주말에는 일하지 않아요."
+        },
+        {
+          "en": "Do you work remotely?",
+          "ru": "원격으로 일하세요?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — 3인칭에서 -s 빠뜨리기",
+          "wrong": "❌ She play every day",
+          "right": "✅ She plays every day",
+          "note": "평서문에서 he / she / it의 동사에는 항상 -s / -es가 붙습니다."
+        },
+        {
+          "title": "실수 2 — 일반동사와 am / is / are 함께 쓰기",
+          "wrong": "❌ I am work here",
+          "right": "✅ I work here",
+          "note": "Present Simple은 Continuous나 수동태가 아니면 to be를 쓰지 않습니다."
+        },
+        {
+          "title": "실수 3 — “now”와 함께 쓰기",
+          "wrong": "❌ I work now",
+          "right": "✅ I am working now",
+          "note": "now / at the moment / right now가 있으면 → 거의 항상 Simple이 아니라 Continuous입니다."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Trigger & Contrast — Present Simple이 필요할 때",
+      "triggers": [
+        {
+          "text": "Present Simple은 기본 시제입니다."
+        },
+        {
+          "text": "Continuous나 Perfect를 쓸 이유가 없다면 Simple입니다."
+        },
+        {
+          "text": "❌ 지금 / 일시적 → Present Continuous"
+        },
+        {
+          "text": "❌ 미래에 마감이 있음 → Future Perfect / Simple"
+        },
+        {
+          "text": "❌ 어떤 시점까지의 경험 / 결과가 있음 → Present Perfect"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "저는 집에서 일해요. (평소 제 상황)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home today.",
+              "ru": "저는 오늘 집에서 일하고 있어요. (일시적, 지금)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Continuous — 지금 또는 현재 기간에 진행 중인 동작",
+      "description": "바로 지금 하고 있는 동작, 일시적인 상황, 변화나 추세, 가까운 미래에 계획된 동작에 대해 말할 때 사용합니다",
+      "focusNote": "초점은 사실이나 결과가 아니라 과정에 있습니다.",
+      "formula": "Subject + am / is / are + verb-ing",
+      "examples": [
+        {
+          "en": "I am working from home today.",
+          "ru": "저는 오늘 집에서 일하고 있어요."
+        },
+        {
+          "en": "I am not working right now.",
+          "ru": "저는 지금 일하고 있지 않아요."
+        },
+        {
+          "en": "Are you working right now?",
+          "ru": "지금 일하고 있어요?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — 사실인데 Present Continuous 쓰기",
+          "wrong": "❌ I am working here for five years",
+          "right": "✅ I have been working here for five years",
+          "note": "현재까지 이어진 기간에는 Continuous를 쓰지 않습니다."
+        },
+        {
+          "title": "실수 2 — 상태동사를 Continuous로 쓰기",
+          "wrong": "❌ She is liking the game",
+          "right": "✅ She likes the game",
+          "note": "Stative verbs는 보통 Continuous로 쓰지 않습니다."
+        },
+        {
+          "title": "실수 3 — 일시적인 의미 없이 Continuous 쓰기",
+          "wrong": "❌ I am working in marketing",
+          "right": "✅ I work in marketing",
+          "note": "변하지 않는 정보라면 → Present Simple"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Present Continuous가 필요할 때",
+      "triggers": [
+        {
+          "text": "now"
+        },
+        {
+          "text": "right now"
+        },
+        {
+          "text": "at the moment"
+        },
+        {
+          "text": "today (“지금, 일시적으로”라는 의미로)"
+        },
+        {
+          "text": "currently"
+        },
+        {
+          "text": "these days"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "저는 집에서 일해요. (평소)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home this week.",
+              "ru": "저는 이번 주에 집에서 일하고 있어요. (일시적)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect — 현재와 연결된 과거의 동작",
+      "description": "지금의 결과가 중요할 때, 경험에 대해 말할 때, 과거의 불분명한 시점에 일어났을 때, 기간이 아직 끝나지 않았을 때 사용합니다",
+      "focusNote": "초점은 “언제”가 아니라 “그것이 지금 무엇을 의미하는지”에 있습니다.",
+      "formula": "Subject + have / has + past participle (V3)",
+      "examples": [
+        {
+          "en": "I have finished the task.",
+          "ru": "과제를 끝냈어요. (지금의 결과가 중요: 과제가 완료됨.)"
+        },
+        {
+          "en": "I have not finished the task yet",
+          "ru": "아직 과제를 끝내지 못했어요. (Yet은 결과를 기다리고 있음을 강조합니다.)"
+        },
+        {
+          "en": "Have you finished the task?",
+          "ru": "과제 끝냈어요? (현재 시점의 결과에 대한 질문.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — 정확한 시간과 Present Perfect 쓰기",
+          "wrong": "❌ I have finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "과거의 구체적인 시점이 있으면 → Past Simple."
+        },
+        {
+          "title": "실수 2 — 결과인데 Past Simple 쓰기",
+          "wrong": "❌ Did you finish the task?",
+          "right": "✅ Have you finished the task?",
+          "note": "Past Simple은 사건에 대한 것. Present Perfect는 지금의 상태에 대한 것."
+        },
+        {
+          "title": "실수 3 — 잘못된 동사 형태",
+          "wrong": "❌ I have finish / I have finisheded",
+          "right": "✅ I have finished",
+          "note": "have / has 뒤에는 V3만 옵니다."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Present Perfect가 필요할 때",
+      "triggers": [
+        {
+          "text": "정확한 시간을 말하지 않을 때"
+        },
+        {
+          "text": "결과가 바로 지금 중요할 때"
+        },
+        {
+          "text": "경험에 대해 말할 때 (ever / never)"
+        },
+        {
+          "text": "기간이 아직 이어지고 있을 때 (today, this week)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I finished the task yesterday.",
+              "ru": "어제 과제를 끝냈어요. (언제인지가 중요)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have finished the task.",
+              "ru": "과제를 끝냈어요. (지금의 결과가 중요)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect Continuous — 과거에 시작되어 지금도 계속되는 (또는 방금 끝난) 동작",
+      "description": "현재와 연결된 과정의 길이를 강조하고 싶을 때 사용합니다.",
+      "focusNote": "초점은 무언가가 얼마나 오래 이어지고 있는지, 또는 긴 과정의 눈에 보이는 결과에 있습니다.",
+      "formula": "Subject + have / has + been + V-ing",
+      "examples": [
+        {
+          "en": "I have been waiting for you for two hours!",
+          "ru": "벌써 두 시간째 당신을 기다리고 있어요! (그리고 아직도 기다리는 중이에요.)"
+        },
+        {
+          "en": "She has not been feeling well lately.",
+          "ru": "그녀는 요즘 몸이 좋지 않아요."
+        },
+        {
+          "en": "How long have you been learning English?",
+          "ru": "영어를 공부한 지 얼마나 됐어요?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — “얼마나 오래”인데 Present Continuous 쓰기",
+          "wrong": "❌ I am living here for five years.",
+          "right": "✅ I have been living here for five years.",
+          "note": "기간(얼마나 오래?)을 말할 때는 일반 Present Continuous(am living)를 쓸 수 없습니다."
+        },
+        {
+          "title": "실수 2 — Stative Verbs(상태동사)와 함께 쓰기",
+          "wrong": "❌ I have been having this car since 2020",
+          "right": "✅ I have had this car since 2020.",
+          "note": "have(소유의 의미), know, like, want 같은 동사는 Continuous와 어울리지 않습니다. 그냥 Present Perfect를 씁니다."
+        },
+        {
+          "title": "실수 3 — have/has 혼동",
+          "wrong": "❌ He have been working since morning.",
+          "right": "✅ He has been working since morning.",
+          "note": "he/she/it에는 항상 has를 쓴다는 것을 잊지 마세요."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Present Perfect Continuous가 필요할 때",
+      "triggers": [
+        {
+          "text": "for , since, all day, lately/recently"
+        },
+        {
+          "text": "How long?"
+        },
+        {
+          "text": "visible result in the present"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have read this book.",
+              "ru": "이 책을 읽었어요. (결과: 줄거리를 알고, 다 읽었어요.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect Continuous",
+          "examples": [
+            {
+              "en": "I have been reading this book all day.",
+              "ru": "하루 종일 이 책을 읽고 있어요. (과정에 강조: 아직 읽는 중이거나, 오랜 시간을 들인 뒤 방금 내려놓았어요.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Simple — 과거에 일어나서 끝난 사실이나 사건",
+      "description": "완료된 동작, 구체적인 사건, 과거의 연속된 사건에 대해 말할 때 사용합니다",
+      "focusNote": "초점은 동작의 사실에 있으며, 과정이나 어떤 시점까지의 결과가 아닙니다.",
+      "formula": "Subject + V2 / V-ed",
+      "examples": [
+        {
+          "en": "I finished the task yesterday.",
+          "ru": "어제 과제를 끝냈어요."
+        },
+        {
+          "en": "I did not finish the task yesterday.",
+          "ru": "어제 과제를 끝내지 못했어요."
+        },
+        {
+          "en": "Did you finish the task yesterday?",
+          "ru": "어제 과제 끝냈어요?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — 과거형 두 번 쓰기",
+          "wrong": "❌ I did finished the task",
+          "right": "✅ I did finish the task",
+          "note": "did 뒤의 동사는 항상 원형입니다."
+        },
+        {
+          "title": "실수 2 — 과정인데 Past Simple 쓰기",
+          "wrong": "❌ I worked when you called",
+          "right": "✅ I was working when you called",
+          "note": "그 순간에 무슨 일이 진행 중이었는지가 중요하면 Past Continuous가 필요합니다."
+        },
+        {
+          "title": "실수 3 — 어떤 시점까지의 결과인데 Past Simple 쓰기",
+          "wrong": "❌ I finished the task before you arrived",
+          "right": "✅ I had finished the task before you arrived",
+          "note": "과거의 다른 시점까지 동작이 이미 완료되었다는 것이 중요하면 → Past Perfect."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — Past Simple이 맞을 때",
+      "triggers": [
+        {
+          "text": "동작이 완전히 과거의 일일 때"
+        },
+        {
+          "text": "사건 자체의 사실이 중요할 때"
+        },
+        {
+          "text": "이야기를 차례대로 들려줄 때"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I watched a movie yesterday.",
+              "ru": "어제 영화를 봤어요. (사실)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was watching a movie when you called.",
+              "ru": "당신이 전화했을 때 저는 영화를 보고 있었어요. (과정)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Continuous — 과거의 특정 순간에 진행 중이던 과정",
+      "description": "과거의 어느 시점에 진행 중이던 동작에 대해 말할 때 사용합니다.",
+      "focusNote": "초점은 결과가 아니라 그 순간에 무슨 일이 일어나고 있었는지에 있습니다. 다른 동작의 배경이나, 사건이 아닌 상황 묘사로 자주 쓰입니다.",
+      "formula": "Subject + was / were + verb-ing",
+      "examples": [
+        {
+          "en": "She was playing the game when I called her.",
+          "ru": "제가 전화했을 때 그녀는 게임을 하고 있었어요."
+        },
+        {
+          "en": "I was not working when you called.",
+          "ru": "당신이 전화했을 때 저는 일하고 있지 않았어요."
+        },
+        {
+          "en": "Were you working when I texted you?",
+          "ru": "제가 문자 보냈을 때 일하고 있었어요?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — Past Simple과 혼동",
+          "wrong": "❌ I worked when he arrived",
+          "right": "✅ I was working when he arrived",
+          "note": "Past Simple은 사건. Past Continuous는 배경 / 과정"
+        },
+        {
+          "title": "실수 2 — 구체적인 시점 없이 쓰기",
+          "wrong": "❌ I was working yesterday",
+          "right": "✅ I worked yesterday",
+          "note": "Past Continuous는 단순한 날짜보다 특정 순간이나 맥락과 함께 쓸 때 더 잘 맞습니다."
+        },
+        {
+          "title": "실수 3 — 상태동사 잘못 쓰기",
+          "wrong": "❌ I was knowing the answer",
+          "right": "✅ I knew the answer",
+          "note": "Stative verbs (know, like, believe, want) → Continuous로는 거의 쓰지 않습니다."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Past Continuous가 필요할 때",
+      "triggers": [
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "at that moment"
+        },
+        {
+          "text": "at 7 p.m. yesterday"
+        },
+        {
+          "text": "as"
+        },
+        {
+          "text": "배경 묘사 (music was playing, people were talking)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I answered the phone.",
+              "ru": "전화를 받았어요. (사건)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was working when you called.",
+              "ru": "당신이 전화했을 때 저는 일하고 있었어요. (전화 온 순간의 과정)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect — 과거의 다른 시점보다 먼저 일어나서 끝난 동작",
+      "description": "과거에서 더 이전을 돌아볼 때, 한 사건이 다른 사건보다 먼저 일어났음을 보여 줄 때, 과거 상황의 이유를 설명할 때 사용합니다",
+      "focusNote": "초점은 과정이 아니라 그보다 앞선 결과에 있습니다.",
+      "formula": "Subject + had + past participle (V3)",
+      "examples": [
+        {
+          "en": "I had finished the task before the meeting started.",
+          "ru": "회의가 시작되기 전에 과제를 끝냈어요. (완료가 다른 사건보다 먼저 일어났습니다.)"
+        },
+        {
+          "en": "I had not finished the task when the meeting started.",
+          "ru": "회의가 시작되었을 때 저는 과제를 끝내지 못한 상태였어요."
+        },
+        {
+          "en": "Had you finished the task before the meeting started?",
+          "ru": "회의가 시작되기 전에 과제를 끝냈었어요?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — 두 번째 시점 없이 Past Perfect 쓰기",
+          "wrong": "❌ I had finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "Past Perfect는 거의 항상 과거의 두 시점이 필요합니다."
+        },
+        {
+          "title": "실수 2 — 이유인데 Past Simple 쓰기",
+          "wrong": "❌ I was late because I missed the bus",
+          "right": "✅ I was late because I had missed the bus",
+          "note": "무엇이 원인이었는지 보여 주는 것이 중요하면 Past Perfect가 더 정확합니다."
+        },
+        {
+          "title": "실수 3 — 과거형 두 번 쓰기",
+          "wrong": "❌ I had did the task",
+          "right": "✅ I had done the task",
+          "note": "had 뒤에는 항상 V3입니다."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Past Perfect가 필요할 때",
+      "triggers": [
+        {
+          "text": "과거에 두 사건이 있을 때"
+        },
+        {
+          "text": "어느 것이 먼저 일어났는지 보여 줘야 할 때"
+        },
+        {
+          "text": "과거의 어떤 시점까지의 결과가 중요할 때"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I was late because I missed the bus.",
+              "ru": "버스를 놓쳐서 늦었어요. (단순한 사실)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "I was late because I had missed the bus.",
+              "ru": "이미 버스를 놓쳤기 때문에 늦었어요. (이유를 강조)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect Continuous — 과거의 특정 시점까지 시작되어 이어지던 긴 동작",
+      "description": "다른 사건 전에 동작이 얼마나 오래 이어졌는지 보여 주고 싶을 때 사용합니다. 그 동작은 아직 이어지고 있었거나, 눈에 보이는 결과를 남기고 방금 끝난 경우가 많습니다.",
+      "focusNote": "머릿속 공식: 과거의 시점 X까지 나는 이미 얼마 동안 Y를 하고 있었다. 초점은 사실이 아니라 과정과 그 길이에 있습니다.",
+      "formula": "Subject + had + been + V-ing",
+      "examples": [
+        {
+          "en": "I had been working for three hours before the meeting started.",
+          "ru": "회의가 시작될 때까지 저는 벌써 세 시간째 일하고 있었어요. (일하는 과정의 길이를 강조합니다.)"
+        },
+        {
+          "en": "I had not been working long when the meeting started.",
+          "ru": "회의가 시작되었을 때 저는 일한 지 얼마 되지 않았어요."
+        },
+        {
+          "en": "Had you been working long before the meeting started?",
+          "ru": "회의가 시작되기 전에 오래 일하고 있었어요?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — “been”이나 “-ing” 빠뜨리기",
+          "wrong": "❌ I had working there for years.",
+          "right": "✅ I had been working there for years.",
+          "note": "Continuous에는 been과 어미 -ing 두 가지가 모두 필요합니다."
+        },
+        {
+          "title": "실수 2 — Stative Verbs(상태동사)와 함께 쓰기",
+          "wrong": "❌ I had been knowing him for a long time.",
+          "right": "✅ I had known him for a long time.",
+          "note": "know, love, want, believe 같은 동사는 Continuous로 쓰지 않습니다. 기간이 있더라도 그냥 Past Perfect를 씁니다."
+        },
+        {
+          "title": "실수 3 — 과거와의 연결이 없음",
+          "wrong": "❌ I have been waiting for an hour before he came.",
+          "right": "✅ I had been waiting for an hour before he came.",
+          "note": "기준점이 과거(came)라면, 기다림의 “꼬리”도 Present가 아니라 Past Perfect Continuous여야 합니다."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Past Perfect Continuous가 필요할 때",
+      "triggers": [
+        {
+          "text": "과거에 두 사건이 있을 때"
+        },
+        {
+          "text": "그중 하나가 두 번째 사건이 일어나기 전까지 얼마 동안 이어졌을 때"
+        },
+        {
+          "text": "기간을 나타내는 말이 자주 있음: for(~ 동안), since(~ 이후로), all day"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "He was tired because he had cleaned the house.",
+              "ru": "그는 집을 청소해서 피곤했어요. (결과가 중요: 집이 깨끗하고 일이 끝났어요.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect Continuous",
+          "examples": [
+            {
+              "en": "He was tired because he had been cleaning the house all morning.",
+              "ru": "그는 아침 내내 집을 청소하고 있어서 피곤했어요. (오래 이어진 고된 과정에 강조.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Simple — 미래에 대한 결정, 예측 또는 사실",
+      "description": "말하는 순간에 내린 결정, 약속, 예측(의견, 기대), 계획 없는 미래의 사실에 대해 말할 때 사용합니다.",
+      "focusNote": "초점은 동작의 사실에 있으며, 과정이나 어떤 시점까지의 결과가 아닙니다.",
+      "formula": "Subject + will + base verb",
+      "examples": [
+        {
+          "en": "I will finish the task tomorrow.",
+          "ru": "내일 과제를 끝낼게요."
+        },
+        {
+          "en": "I will not finish the task today.",
+          "ru": "오늘은 과제를 끝내지 않을 거예요."
+        },
+        {
+          "en": "Will you finish the task tomorrow?",
+          "ru": "내일 과제 끝낼 거예요?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — 계획인데 Future Simple 쓰기",
+          "wrong": "❌ I will meet him at 6 p.m.",
+          "right": "✅ I am meeting him at 6 p.m.",
+          "note": "Future Simple은 일정이나 계획에 관한 것이 아닙니다."
+        },
+        {
+          "title": "실수 2 — if / when (미래)에서 will 쓰기",
+          "wrong": "❌ If you will finish the task, call me",
+          "right": "✅ If you finish the task, call me",
+          "note": "time / condition clauses에서는 미래를 will이 아니라 Present Simple로 나타냅니다."
+        },
+        {
+          "title": "실수 3 — 어떤 시점까지의 결과인데 will 쓰기",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "마감이 있다면 — Future Perfect를 생각해 보세요."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — Future Simple이 맞을 때",
+      "triggers": [
+        {
+          "text": "바로 지금 결정을 내렸을 때"
+        },
+        {
+          "text": "약속하거나 반응할 때"
+        },
+        {
+          "text": "계획이 아니라 예측일 때"
+        },
+        {
+          "text": "과정이나 결과에 강조가 없을 때"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will call you later.",
+              "ru": "나중에 다시 전화할게요. (즉흥적인 결정)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am calling you at 6 p.m.",
+              "ru": "오후 6시에 전화할게요. (계획된 일)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Continuous — 미래의 특정 시점에 진행 중일 동작",
+      "description": "미래의 구체적인 시점의 과정을 묘사하고, 계획된 배경에 대해 말하고, 다른 사람의 계획을 정중하게 묻고, 결과가 아니라 바쁨을 강조합니다",
+      "focusNote": "초점은 사실이나 결과가 아니라 과정에 있습니다.",
+      "formula": "Subject + will be + verb-ing",
+      "examples": [
+        {
+          "en": "I will be working at 7 p.m.",
+          "ru": "오후 7시에는 일하고 있을 거예요."
+        },
+        {
+          "en": "I will not be working tomorrow evening.",
+          "ru": "내일 저녁에는 일하지 않을 거예요."
+        },
+        {
+          "en": "Will you be working at 7 p.m.?",
+          "ru": "오후 7시에 일하고 있을 거예요?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — 결정인데 Future Continuous 쓰기",
+          "wrong": "❌ I will be calling him now",
+          "right": "✅ I will call him now",
+          "note": "즉흥적인 결정 → Continuous가 아니라 Future Simple."
+        },
+        {
+          "title": "실수 2 — 결과인데 Future Continuous 쓰기",
+          "wrong": "❌ I will be finishing the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "마감이 있고 결과가 중요하면 → Future Perfect"
+        },
+        {
+          "title": "실수 3 — 미래의 시점 없이 Future Continuous 쓰기",
+          "wrong": "❌ I will be working",
+          "right": "✅ I will work / I will be working tomorrow evening",
+          "note": "Future Continuous는 거의 항상 시간 기준점이 필요합니다."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Future Continuous가 필요할 때",
+      "triggers": [
+        {
+          "text": "at 5 p.m. tomorrow"
+        },
+        {
+          "text": "this time tomorrow"
+        },
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "during the meeting"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will work tomorrow evening.",
+              "ru": "내일 저녁에 일할 거예요. (사실 / 결정)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "I will be working tomorrow evening.",
+              "ru": "내일 저녁에는 일하고 있을 거예요. (과정, 바쁨)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect — 미래의 어떤 시점까지의 완료",
+      "description": "미래의 특정 시점까지 동작이 완전히 끝나 있을 때 사용합니다.",
+      "focusNote": "미래에서 뒤를 돌아보며 이미 완성된 결과를 본다고 생각해 보세요. 중요한 것은 언제 할지가 아니라, 월요일까지 결과가 이미 있다는 것입니다. 미래에 시점이 있고, 그때까지 동작이 완료됩니다.",
+      "formula": "Subject + will have + past participle (V3)",
+      "examples": [
+        {
+          "en": "She will have completed the level by tonight",
+          "ru": "그녀는 오늘 밤까지 그 레벨을 깨 놓을 거예요."
+        },
+        {
+          "en": "We will not have finished the migration by Friday.",
+          "ru": "우리는 금요일까지 마이그레이션을 끝내지 못할 거예요."
+        },
+        {
+          "en": "Will you have prepared everything by 6 p.m.?",
+          "ru": "오후 6시까지 다 준비해 놓을 거예요?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — Future Simple과 혼동",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "by tomorrow = 마감 → 그 시점까지의 결과가 필요합니다."
+        },
+        {
+          "title": "실수 2 — 잘못된 동사 형태",
+          "wrong": "❌ will have finish",
+          "right": "✅ will have finished",
+          "note": "have 뒤에는 세 번째 형태(V3)가 오며, 원형도 Past Simple도 아닙니다."
+        },
+        {
+          "title": "실수 3 — 미래의 시점 없이 쓰기",
+          "wrong": "❌ I will have finished the task",
+          "right": "✅ I will finish the task",
+          "note": "by / before / when / time이 없으면 Future Perfect는 대부분 필요 없습니다."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Future Perfect가 필요할 때",
+      "triggers": [
+        {
+          "text": "by (by Monday, by 2030)"
+        },
+        {
+          "text": "before"
+        },
+        {
+          "text": "by the time"
+        },
+        {
+          "text": "when (미래의 시점이라는 의미로)"
+        },
+        {
+          "text": "in two hours (과정이 아니라 마감에 대한 이야기라면)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will finish the design tomorrow.",
+              "ru": "내일 디자인을 끝낼게요. (동작에 초점)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect",
+          "examples": [
+            {
+              "en": "I will have finished the design by tomorrow morning.",
+              "ru": "내일 아침까지는 디자인이 이미 완성되어 있을 거예요. (결과에 초점)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect Continuous — 미래의 특정 시점까지 이어지고 있을 동작",
+      "description": "미래로 이동해서 뒤를 돌아보고, 그 날짜까지 과정이 얼마나 오래(경력, 기간) 이어졌는지 세어 보는 것과 같습니다.",
+      "focusNote": "초점은 특정 시점까지의 동작의 “경력”에 있습니다.",
+      "formula": "will have been + verb-ing",
+      "examples": [
+        {
+          "en": "By next year, I will have been living in Moscow for 10 years.",
+          "ru": "내년이면 모스크바에 산 지 10년이 돼요."
+        },
+        {
+          "en": "I will not have been working here long enough to get a bonus by July.",
+          "ru": "7월까지는 보너스를 받을 만큼 여기서 오래 일하지 못했을 거예요."
+        },
+        {
+          "en": "How long will you have been studying by the time you graduate?",
+          "ru": "졸업할 때쯤이면 공부한 지 얼마나 되는 거예요?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — “when/before/by the time” 뒤에 Future 쓰기",
+          "wrong": "❌ By the time I will arrive, she will have been waiting for an hour.",
+          "right": "✅ By the time I arrive, she will have been waiting for an hour",
+          "note": "“when”, “before”, “by the time”이 있는 부분에는 미래 시제(will)를 쓰지 않습니다. Present Simple을 씁니다."
+        },
+        {
+          "title": "실수 2 — 상태동사(Stative Verbs)",
+          "wrong": "❌ I will have been being a teacher for 20 years.",
+          "right": "✅ I will have been a teacher for 20 years.",
+          "note": "상태동사(be, know, have, etc.)는 절대 Continuous로 쓰지 않습니다. 대신 Future Perfect를 씁니다."
+        },
+        {
+          "title": "실수 3 — “been” 빠뜨리기",
+          "wrong": "❌ Next month they will have working together for a year.",
+          "right": "✅ Next month they will have been working together for a year.",
+          "note": "공식이 길어서, “been”은 이 구조에 꼭 필요한 “접착제”입니다."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Future Perfect Continuous가 필요할 때",
+      "triggers": [
+        {
+          "text": "필수 조합: By...(~까지) + for...(~ 동안)"
+        },
+        {
+          "text": "By the time...(~할 때쯤이면)"
+        },
+        {
+          "text": "Next year / Next month..."
+        },
+        {
+          "text": "when/before/after"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "At 5 PM tomorrow, I will be working.",
+              "ru": "내일 5시에 저는 일하고 있을 거예요. (내일 특정 시점의 단순한 과정.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect Continuous",
+          "examples": [
+            {
+              "en": "By 5 PM tomorrow, I will have been working for 8 hours.",
+              "ru": "내일 오후 5시면 (벌써) 8시간째 일하고 있는 거예요. (그 시점까지의 과정의 길이가 중요합니다.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "conditionals": {
+    "explain": {
+      "type": "explain",
+      "title": "Conditionals — 서로 다른 현실을 만드는 조건",
+      "description": "조건문은 조건(If...)과 결과, 두 부분으로 된 조립 세트입니다. 조건의 유형은 상황이 얼마나 현실적인지에 따라 달라집니다.",
+      "focusNote": "0형과 1형: 현실 세계(사실과 계획). 2형과 3형: 상상의 세계(꿈과 후회).",
+      "formula": "If + Present Simple, will + V\nIf + Past Simple, would + V\nIf + Past Perfect, would have + V3",
+      "examples": [
+        {
+          "en": "If I have time, I will help you.",
+          "ru": "시간이 있으면 도와줄게요. (그리고 아마 시간이 있을 거예요.)"
+        },
+        {
+          "en": "If I had time, I would help you.",
+          "ru": "지금 시간이 있다면 도와줄 텐데요. (하지만 시간이 없고 너무 바빠요.)"
+        },
+        {
+          "en": "If I had had time, I would have helped you.",
+          "ru": "그때 시간이 있었다면 도와줬을 텐데요. (하지만 시간이 없어서 돕지 못했어요.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — If 부분에 “Will” 쓰기 (가장 흔한 실수!)",
+          "wrong": "❌ If it will rain, we won't go.",
+          "right": "✅ If it rains, we won't go.",
+          "note": "영어에서는 조건 자체가 이미 미래를 가리킵니다. If 바로 뒤에 will을 쓰는 것은 문법적으로 불필요합니다. Present Simple을 씁니다."
+        },
+        {
+          "title": "실수 2 — 2형과 3형 혼동",
+          "wrong": "❌ If I would be rich, I would buy a car.",
+          "right": "✅ If I were rich, I would buy a car.",
+          "note": "Would는 절대 If 부분에 오지 않습니다. 결과 부분에만 옵니다. 조건에는 과거 시제를 씁니다(현재에 대해서는 Past Simple, 과거에 대해서는 Past Perfect)."
+        },
+        {
+          "title": "실수 3 — 3형에서 “have” 빠뜨리기",
+          "wrong": "❌ If I had known, I would bought it.",
+          "right": "✅ If I had known, I would have bought it.",
+          "note": "3형은 “중포병”입니다. 결과 공식이 길어요: would + have + V3. have가 없으면 구조가 무너집니다."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "변화 표와 비교",
+      "triggers": [
+        {
+          "text": "If + Present Simple → will + V (미래에 현실적 / 가능성 있음)"
+        },
+        {
+          "text": "If + Past Simple → would + V (지금은 비현실적 / 꿈)"
+        },
+        {
+          "text": "If + Past Perfect → would have + V3 (과거에 대한 후회)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "2nd Conditional (unreal now)",
+          "examples": [
+            {
+              "en": "If I spoke French, I would live in Paris.",
+              "ru": "지금 저는 프랑스어를 못하고 여기에 살아요. (지금 없는 것을 꿈꿉니다.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "3rd Conditional (unreal past)",
+          "examples": [
+            {
+              "en": "If I had spoken French, I would have moved to Paris.",
+              "ru": "그때 프랑스어를 몰라서 이사하지 않았어요. (이미 일어난 일을 후회합니다.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "passive-voice": {
+    "explain": {
+      "type": "explain",
+      "title": "Passive Voice — 동작이 대상에게 “가해질” 때",
+      "description": "누가 동작을 했는지 중요하지 않을 때, 또는 대상 자체가 행위자보다 중요할 때 수동태를 씁니다.",
+      "focusNote": "초점은 “누가” 했는지가 아니라 “무엇이” 일어났는지에 있습니다.",
+      "formula": "Subject + be (알맞은 시제로) + V3 (Past Participle)",
+      "examples": [
+        {
+          "en": "The house was built in 1990.",
+          "ru": "그 집은 1990년에 지어졌어요. (누가 지었는지는 중요하지 않고, 집 자체가 중요합니다.)"
+        },
+        {
+          "en": "The emails are sent every morning.",
+          "ru": "이메일은 매일 아침 발송돼요."
+        },
+        {
+          "en": "New project will be finished soon.",
+          "ru": "새 프로젝트는 곧 완료될 거예요."
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — 동사 “be” 빠뜨리기",
+          "wrong": "❌ This book written by Orwell.",
+          "right": "✅ This book was written by Orwell.",
+          "note": "연결 동사 “be”가 없으면 그냥 단어의 나열일 뿐입니다. 동사 “be”가 시제(is/was/will be)를 나타냅니다."
+        },
+        {
+          "title": "실수 2 — 잘못된 동사 형태",
+          "wrong": "❌ The window was broke.",
+          "right": "✅ The window was broken.",
+          "note": "수동태에서는 항상 동사의 세 번째 형태(V3)만 씁니다."
+        },
+        {
+          "title": "실수 3 — 불필요한 passive (자동사의 경우)",
+          "wrong": "❌ The accident was happened yesterday.",
+          "right": "✅ The accident happened yesterday.",
+          "note": "happen(일어나다), arrive(도착하다), sleep(자다) 같은 동사에는 수동태가 없습니다."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "수동태에서 시제 바꾸는 법",
+      "triggers": [
+        {
+          "text": "Present Simple → am/is/are + V3 → The cake is eaten."
+        },
+        {
+          "text": "Past Simple → was/were + V3 → The cake was eaten."
+        },
+        {
+          "text": "Future Simple → will be + V3 → The cake will be eaten."
+        },
+        {
+          "text": "Present Continuous → am/is/are + being + V3 → The cake is being eaten now."
+        },
+        {
+          "text": "Past Continuous → was/were + being + V3 → The room was being cleaned when I arrived."
+        },
+        {
+          "text": "Present Perfect → have/has been + V3 → The cake has been eaten."
+        },
+        {
+          "text": "Past Perfect Passive → had been + V3 → The room had been cleaned before they came."
+        },
+        {
+          "text": "Future Perfect Passive → will have been + V3 → The work will have been done."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "—",
+          "examples": []
+        },
+        "right": {
+          "title": "—",
+          "examples": [],
+          "note": "Future Continuous나 Perfect Continuous를 수동태로 만들려고 하면 너무 복잡해집니다. 이런 경우에는 보통 Simple/Perfect를 고르거나 표현을 바꿉니다."
+        }
+      }
+    }
+  },
+  "modal-verbs": {
+    "explain": {
+      "type": "explain",
+      "title": "Modal Verbs — 동작의 “맛”을 바꾸는 동사",
+      "description": "조동사는 인칭에 따라 변하지 않고(he/she에도 -s가 붙지 않음), 의문문에 do/does가 필요 없으며, 뒤에는 항상 “맨” 부정사(to 없는 동사)가 옵니다.",
+      "focusNote": "초점은 기능에 있습니다: 허락, 명령, 신체적 능력 또는 가능성.",
+      "formula": "Subject + Modal Verb + V (infinitive without \"to\")",
+      "examples": [
+        {
+          "en": "I can swim.",
+          "ru": "저는 수영할 수 있어요. (신체적 능력.)"
+        },
+        {
+          "en": "You should see a doctor.",
+          "ru": "병원에 가 보는 게 좋겠어요. (조언.)"
+        },
+        {
+          "en": "It might rain later.",
+          "ru": "나중에 비가 올지도 몰라요. (가능성.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — 조동사 뒤에 “to” 쓰기",
+          "wrong": "❌ I must to go now.",
+          "right": "✅ I must go now.",
+          "note": "대부분의 조동사(must, can, should, may, will) 뒤에 to를 쓰는 것은 금기입니다. 예외는 have to나 ought to 같은 준조동사입니다."
+        },
+        {
+          "title": "실수 2 — 3인칭에서 어미 “-s” 붙이기",
+          "wrong": "❌ He cans speak French.",
+          "right": "✅ He can speak French.",
+          "note": "조동사는 형태가 변하지 않습니다. 모든 대명사에 대해 한 가지 형태로 “굳어” 있어요: I can, You can, He can — 형태는 항상 같습니다."
+        },
+        {
+          "title": "실수 3 — “Must not” vs “Don’t have to”",
+          "wrong": "❌ You mustn't wear a tie, but you can if you want.",
+          "right": "✅ You don't have to wear a tie, but you can if you want.",
+          "note": "Mustn't = 엄격한 금지(안 돼! 위험해!). Don't have to = 필요 없음(꼭 안 해도 되지만, 원하면 해도 됨)."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "변화 표와 비교",
+      "triggers": [
+        {
+          "text": "Ability: Can, Could."
+        },
+        {
+          "text": "Obligation: Must, Have to."
+        },
+        {
+          "text": "Advice: Should, Ought to, Had better."
+        },
+        {
+          "text": "Possibility: May, Might, Could."
+        },
+        {
+          "text": "Permission: Can, May, Could."
+        },
+        {
+          "text": "Prohibition: Mustn't."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Internal Obligation",
+          "examples": [
+            {
+              "en": "I must call my mom.",
+              "ru": "엄마에게 전화해야 해요. (제 개인적인 바람이에요. 보고 싶거나 오랫동안 전화하지 않아서 스스로 그렇게 정했어요.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "External Obligation",
+          "examples": [
+            {
+              "en": "I have to call my client.",
+              "ru": "고객에게 전화해야 해요. (제 업무예요. 규정이나 약속이 있어요. 개인적인 바람이 아니라 의무예요.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "reported-speech": {
+    "explain": {
+      "type": "explain",
+      "title": "Reported Speech — 인용하지 않고 다른 사람의 말 전하기 (자기 말로)",
+      "description": "다른 사람의 말을 전할 때는 보통 그 말이 이미 나온 뒤입니다. 그래서 시간을 “한 걸음 뒤로” 옮깁니다(Backshift): 현재는 과거가 되고, 과거는 “대과거”(Past Perfect)가 됩니다. 관점도 바뀌어서 “나”는 “그/그녀”가 되고, “여기”는 “거기”가 됩니다.",
+      "focusNote": "초점: 의미를 전하기 때문에, 시제를 뒤로 옮기고 시간/장소 표현을 바꾸는 경우가 많습니다.",
+      "formula": "Subject + said / told (+ object) + (that) + clause (시제를 한 단계 과거로)",
+      "examples": [
+        {
+          "en": "\"I am busy now.\" → He said (that) he was busy then.",
+          "ru": "“나 지금 바빠.” → 그는 그때 바쁘다고 말했어요. (Present Simple → Past Simple. Now가 then이 되었습니다.)"
+        },
+        {
+          "en": "\"I will call you tomorrow.\" → She told me she would call me the next day.",
+          "ru": "“내일 전화할게.” → 그녀는 다음 날 전화하겠다고 저에게 말했어요. (Will → Would. Tomorrow가 the next day가 되었습니다.)"
+        },
+        {
+          "en": "\"I bought a car.\" → He said he had bought a car.",
+          "ru": "“나 차 샀어.” → 그는 차를 샀다고 말했어요. (Past Simple → Past Perfect. 구매가 대화보다 먼저였기 때문입니다.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — Say vs Tell",
+          "wrong": "❌ He said me that he was tired.",
+          "right": "✅ He told me that he was tired. / He said that he was tired.",
+          "note": "Tell은 듣는 사람이 필요합니다(누구에게 말했나? — me, him, us). Say는 누구에게 말했는지 밝히지 않을 때 씁니다(또는 to를 붙입니다: said to me)."
+        },
+        {
+          "title": "실수 2 — 간접 의문문의 어순",
+          "wrong": "❌ She asked where was I going.",
+          "right": "✅ She asked where I was going.",
+          "note": "간접 화법에서 질문은 일반 평서문이 됩니다. 어순은 정순(주어 + 동사)이 되고, 조동사(do, does, did)는 사라집니다."
+        },
+        {
+          "title": "실수 3 — 시간 표현(Time markers)을 바꾸지 않음",
+          "wrong": "❌ He said he arrived yesterday.",
+          "right": "✅ He said he had arrived the day before.",
+          "note": "시간이 지난 뒤에 말을 전한다면 “yesterday”(어제)는 더 이상 맞지 않습니다 — the day before로 바꾸고, 보통 backshift도 합니다."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "변화 표와 비교",
+      "triggers": [
+        {
+          "text": "Present Simple (do) → Past Simple (did)"
+        },
+        {
+          "text": "Present Continuous (am doing) → Past Continuous (was doing)"
+        },
+        {
+          "text": "Present Perfect (have done) → Past Perfect (had done)"
+        },
+        {
+          "text": "Past Simple (did) → Past Perfect (had done)"
+        },
+        {
+          "text": "Will → Would"
+        },
+        {
+          "text": "Can → Could"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Direct Speech",
+          "examples": [
+            {
+              "en": "Have you finished the report?",
+              "ru": "“보고서 다 끝냈어요?” (이것은 질문입니다. 억양이 의문형이에요. 동사가 주어 앞에 옵니다. 우리는 대화가 일어나는 그 순간에 있어요.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Reported Speech",
+          "examples": [
+            {
+              "en": "My boss asked if I had finished the report.",
+              "ru": "상사가 제가 보고서를 끝냈는지 물었어요. (더 이상 질문이 아니라, 질문했다는 사실을 전하는 것입니다. “if”가 나타납니다. 시제가 뒤로 옮겨졌어요: Have → Had.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "gerund-and-infinitive": {
+    "explain": {
+      "type": "explain",
+      "title": "Gerund & Infinitive — “명사” 역할을 하는 두 가지 동사 형태",
+      "description": "동명사(-ing)와 부정사(to + V) 모두 “무엇을 하다?”에 답합니다. 어느 것을 쓸지는 앞에 어떤 단어가 오느냐에 달려 있습니다.",
+      "focusNote": "동명사는 과정이나 습관적인 동작으로 받아들여지는 경우가 많습니다. 부정사는 목적, 구체적인 의도, 미래의 동작으로 받아들여지는 경우가 많습니다.",
+      "formula": "Gerund: V + -ing\nInfinitive: to + V",
+      "examples": [
+        {
+          "en": "I enjoy reading books.",
+          "ru": "저는 책 읽는 것을 즐겨요. (과정 자체가 즐거움을 줍니다.)"
+        },
+        {
+          "en": "I decided to read this book.",
+          "ru": "저는 이 책을 읽기로 했어요. (의도, 미래의 목적.)"
+        },
+        {
+          "en": "Smoking is bad for health.",
+          "ru": "흡연은 건강에 해로워요. (주어 역할을 하는 동작 — 주로 동명사.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "실수 1 — 동명사를 쓰는 동사 뒤에 “To” 쓰기",
+          "wrong": "❌ I finished to do my homework.",
+          "right": "✅ I finished doing my homework.",
+          "note": "finish(그리고 avoid, suggest, enjoy) 뒤에는 항상 동명사가 옵니다. 예외 목록으로 그냥 외워야 합니다."
+        },
+        {
+          "title": "실수 2 — 전치사 뒤에 부정사 쓰기",
+          "wrong": "❌ Thank you for to help me.",
+          "right": "✅ Thank you for helping me.",
+          "note": "황금 규칙을 기억하세요: 어떤 전치사(of, in, at, for, about, without) 뒤에도 항상 동명사만 옵니다. 부정사는 전치사와 어울리지 않습니다."
+        },
+        {
+          "title": "실수 3 — “look forward to” 표현 혼동",
+          "wrong": "❌ I look forward to see you.",
+          "right": "✅ I look forward to seeing you.",
+          "note": "여기서 to는 부정사의 일부가 아니라 전치사입니다. 그리고 이미 알다시피, 전치사 뒤에는 동명사가 필요합니다."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "변화 표와 비교",
+      "triggers": [
+        {
+          "text": "Gerund: avoid, imagine, keep, mind, suggest, finish, fancy, give up."
+        },
+        {
+          "text": "Infinitive: agree, decide, hope, learn, plan, promise, want, would like."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Gerund (-ing)",
+          "examples": [
+            {
+              "en": "I enjoy reading books.",
+              "ru": "과정이 좋아요: 활동으로서의 독서."
+            },
+            {
+              "en": "Thank you for helping me.",
+              "ru": "전치사 for 뒤에는 동명사가 필요합니다."
+            }
+          ]
+        },
+        "right": {
+          "title": "Infinitive (to + V)",
+          "examples": [
+            {
+              "en": "I decided to read this book.",
+              "ru": "결정/목적: 부정사는 주로 의도를 나타냅니다."
+            },
+            {
+              "en": "I want to learn English.",
+              "ru": "want 뒤에는 보통 to + V를 씁니다."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

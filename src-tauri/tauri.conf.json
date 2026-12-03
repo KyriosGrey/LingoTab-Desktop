@@ -1,0 +1,29 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "LingoTab",
+  "version": "1.0.0",
+  "identifier": "com.lingotab.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src https://upload.wikimedia.org https://api.dictionaryapi.dev; connect-src 'self' ipc: http://ipc.localhost https://translate.googleapis.com https://api.mymemory.translated.net https://en.wiktionary.org https://commons.wikimedia.org https://api.dictionaryapi.dev https://api.tatoeba.org https://api.wiktapi.dev"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}

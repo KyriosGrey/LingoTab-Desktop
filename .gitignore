@@ -1,0 +1,32 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# LingoTab Desktop
+# Готовая программа вместе с личными данными (data) — не для репозитория; exe выкладывается в Releases.
+release/
+# Промежуточные картинки скрипта иконок (scripts-make-icons.ps1).
+design/icons-out/
+# Резервные копии файлов, которые делаются перед правками.
+*.bak-*

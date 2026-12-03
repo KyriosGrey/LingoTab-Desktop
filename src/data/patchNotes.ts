@@ -1,0 +1,56 @@
+// История обновлений программы. Новые версии добавляются в начало списка.
+// Текст записи хранится по языкам интерфейса; если для языка записи нет, показывается английская.
+type Localized<T> = { en: T } & Record<string, T>;
+
+export interface PatchNote {
+  version: string
+  // Год и месяц выпуска, например "2026-11".
+  date: string
+  // Короткий абзац перед списком, необязательный.
+  intro?: Localized<string>
+  // Список «Новое».
+  changes: Localized<string[]>
+}
+
+const PATCH_NOTES: PatchNote[] = [
+  {
+    version: "1.0.0",
+    date: "2026-11",
+    intro: {
+      en: "Everything the browser extension can do is now in a standalone app (pronunciation, meanings and examples, translation into 100+ languages, your own translations, Learning, Learned and Hidden lists, import and export, review, Smart Sentences, history, themes, interface language).",
+      ru: "Все возможности браузерного расширения теперь в отдельной программе (произношение, значения и примеры, перевод на 100+ языков, свои переводы, списки «Изучаю», «Выучил» и «Скрытые», импорт и экспорт, повторение, Smart Sentences, история, темы, язык интерфейса).",
+      uk: "Усі можливості браузерного розширення тепер в окремій програмі (вимова, значення і приклади, переклад понад 100 мовами, власні переклади, списки «Вивчаю», «Вивчено» і «Приховані», імпорт і експорт, повторення, Smart Sentences, історія, теми, мова інтерфейсу).",
+    },
+    changes: {
+      en: [
+        "A pop-up card in the corner of the screen on a schedule (spoiler, Next, word marks, timer, swipe away).",
+        "Runs from the tray (pause cards, start with Windows).",
+        "Do not disturb (no cards during games, videos, presentations and Focus).",
+        "Card position and size (drag it anywhere on the screen, separate window scale).",
+        "Your own word lists (files in the app folder, AI prompt).",
+        "Works offline (translations, meanings and examples are saved to disk).",
+        "Portable app (everything is kept in its folder, no installation needed).",
+      ],
+      ru: [
+        "Карточка-уведомление в углу экрана по расписанию (спойлер, «Дальше», отметки слов, таймер, смахивание).",
+        "Работа из трея (пауза карточек, автозапуск вместе с Windows).",
+        "Режим «Не мешать» (карточка не появляется в играх, видео, презентациях и при фокусировке).",
+        "Место и масштаб карточки (перетаскивание в любое место экрана, отдельный масштаб окна).",
+        "Свои списки слов (файлы в папке программы, запрос для ИИ).",
+        "Работа без интернета (переводы, значения и примеры сохраняются на диск).",
+        "Переносная программа (всё хранится в её папке, установка не нужна).",
+      ],
+      uk: [
+        "Картка-сповіщення в куті екрана за розкладом (спойлер, «Далі», позначки слів, таймер, змахування).",
+        "Робота з трею (пауза карток, автозапуск разом із Windows).",
+        "Режим «Не заважати» (картка не з’являється в іграх, відео, презентаціях і під час фокусування).",
+        "Місце і масштаб картки (перетягування в будь-яке місце екрана, окремий масштаб вікна).",
+        "Власні списки слів (файли в папці програми, запит для ШІ).",
+        "Робота без інтернету (переклади, значення і приклади зберігаються на диск).",
+        "Портативна програма (усе зберігається в її папці, встановлення не потрібне).",
+      ],
+    },
+  },
+];
+
+export default PATCH_NOTES;

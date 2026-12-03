@@ -1,0 +1,1447 @@
+{
+  "present-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Simple — те, що правдиве завжди або регулярно",
+      "description": "Вживається, коли ми говоримо про факти, звички й рутину, постійні стани, речі, які не прив’язані до конкретного моменту",
+      "focusNote": "Фокус не на “зараз”, а на загальній істині / повторюваності.",
+      "formula": "Subject + base verb (+ s / es)",
+      "examples": [
+        {
+          "en": "I work remotely.",
+          "ru": "Я працюю віддалено."
+        },
+        {
+          "en": "I do not work on weekends.",
+          "ru": "Я не працюю у вихідні."
+        },
+        {
+          "en": "Do you work remotely?",
+          "ru": "Ти працюєш віддалено?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — немає -s у 3-й особі",
+          "wrong": "❌ She play every day",
+          "right": "✅ She plays every day",
+          "note": "У стверджувальних реченнях для he / she / it дієслово завжди із -s / -es."
+        },
+        {
+          "title": "Помилка 2 — am / is / are зі звичайним дієсловом",
+          "wrong": "❌ I am work here",
+          "right": "✅ I work here",
+          "note": "Present Simple не використовує to be, якщо це не Continuous і не пасив."
+        },
+        {
+          "title": "Помилка 3 — вживання з “now”",
+          "wrong": "❌ I work now",
+          "right": "✅ I am working now",
+          "note": "Якщо є now / at the moment / right now → це майже завжди Continuous, а не Simple."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Trigger & Contrast — коли потрібен Present Simple",
+      "triggers": [
+        {
+          "text": "Present Simple — це час за замовчуванням."
+        },
+        {
+          "text": "Якщо немає причини вмикати Continuous чи Perfect — ти в Simple."
+        },
+        {
+          "text": "❌ Зараз / тимчасово → Present Continuous"
+        },
+        {
+          "text": "❌ Є дедлайн у майбутньому → Future Perfect / Simple"
+        },
+        {
+          "text": "❌ Є досвід / результат на певний момент → Present Perfect"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "Я працюю з дому. (це моя звичайна ситуація)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home today.",
+              "ru": "Я сьогодні працюю з дому. (тимчасово, зараз)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Continuous — дія, що відбувається зараз або в поточний період",
+      "description": "Вживається, коли ми говоримо про дію просто зараз, тимчасову ситуацію, зміну чи тренд, заплановану дію найближчим часом",
+      "focusNote": "Фокус на процесі, а не на факті чи результаті.",
+      "formula": "Subject + am / is / are + verb-ing",
+      "examples": [
+        {
+          "en": "I am working from home today.",
+          "ru": "Я сьогодні працюю з дому."
+        },
+        {
+          "en": "I am not working right now.",
+          "ru": "Я зараз не працюю."
+        },
+        {
+          "en": "Are you working right now?",
+          "ru": "Ти зараз працюєш?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — Present Continuous замість факту",
+          "wrong": "❌ I am working here for five years",
+          "right": "✅ I have been working here for five years",
+          "note": "Continuous не вживається для тривалості до теперішнього моменту."
+        },
+        {
+          "title": "Помилка 2 — Continuous із дієсловами стану",
+          "wrong": "❌ She is liking the game",
+          "right": "✅ She likes the game",
+          "note": "Stative verbs зазвичай не вживаються в Continuous."
+        },
+        {
+          "title": "Помилка 3 — Continuous без значення тимчасовості",
+          "wrong": "❌ I am working in marketing",
+          "right": "✅ I work in marketing",
+          "note": "Якщо це постійна інформація → Present Simple"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Коли потрібен Present Continuous",
+      "triggers": [
+        {
+          "text": "now"
+        },
+        {
+          "text": "right now"
+        },
+        {
+          "text": "at the moment"
+        },
+        {
+          "text": "today (у значенні “зараз, тимчасово”)"
+        },
+        {
+          "text": "currently"
+        },
+        {
+          "text": "these days"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "Я працюю з дому. (зазвичай)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home this week.",
+              "ru": "Я цього тижня працюю з дому. (тимчасово)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect — дія в минулому, пов’язана з теперішнім",
+      "description": "Вживається, коли важливий результат зараз, коли ми говоримо про досвід, коли дія відбулася в невизначений момент у минулому, коли період часу ще не закінчився",
+      "focusNote": "Фокус не на тому, коли, а на тому, що це означає зараз.",
+      "formula": "Subject + have / has + past participle (V3)",
+      "examples": [
+        {
+          "en": "I have finished the task.",
+          "ru": "Завдання виконано. (Результат важливий зараз: завдання готове.)"
+        },
+        {
+          "en": "I have not finished the task yet",
+          "ru": "Завдання ще не виконано. (Yet підкреслює очікування результату.)"
+        },
+        {
+          "en": "Have you finished the task?",
+          "ru": "Завдання вже виконано? (Питання про результат на поточний момент.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — Present Perfect із точним часом",
+          "wrong": "❌ I have finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "Якщо є конкретний момент у минулому → Past Simple."
+        },
+        {
+          "title": "Помилка 2 — Past Simple замість результату",
+          "wrong": "❌ Did you finish the task?",
+          "right": "✅ Have you finished the task?",
+          "note": "Past Simple — про подію. Present Perfect — про стан зараз."
+        },
+        {
+          "title": "Помилка 3 — неправильна форма дієслова",
+          "wrong": "❌ I have finish / I have finisheded",
+          "right": "✅ I have finished",
+          "note": "Після have / has — тільки V3."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Коли потрібен Present Perfect",
+      "triggers": [
+        {
+          "text": "ти не називаєш точного часу"
+        },
+        {
+          "text": "результат важливий просто зараз"
+        },
+        {
+          "text": "ідеться про досвід (ever / never)"
+        },
+        {
+          "text": "період ще триває (today, this week)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I finished the task yesterday.",
+              "ru": "Завдання виконано вчора. (коли — важливо)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have finished the task.",
+              "ru": "Завдання виконано. (результат важливий зараз)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect Continuous — дія, яка почалася в минулому й триває просто зараз (або щойно закінчилася)",
+      "description": "Вживається, коли нам важливо підкреслити тривалість процесу, пов’язаного з теперішнім моментом.",
+      "focusNote": "Фокус на тому, як довго щось відбувається, або на видимому результаті довгого процесу.",
+      "formula": "Subject + have / has + been + V-ing",
+      "examples": [
+        {
+          "en": "I have been waiting for you for two hours!",
+          "ru": "Я чекаю на тебе вже дві години! (І досі продовжую чекати.)"
+        },
+        {
+          "en": "She has not been feeling well lately.",
+          "ru": "Вона останнім часом погано почувається"
+        },
+        {
+          "en": "How long have you been learning English?",
+          "ru": "Як довго ти вже вчиш англійську?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — Present Continuous замість \"як довго\"",
+          "wrong": "❌ I am living here for five years.",
+          "right": "✅ I have been living here for five years.",
+          "note": "Якщо ми вказуємо період (як довго?), звичайний Present Continuous (am living) вживати не можна."
+        },
+        {
+          "title": "Помилка 2 — Вживання зі Stative Verbs (дієслова стану)",
+          "wrong": "❌ I have been having this car since 2020",
+          "right": "✅ I have had this car since 2020.",
+          "note": "Дієслова на кшталт have (у значенні володіння), know, like, want не дружать із Continuous. Використовуємо просто Present Perfect."
+        },
+        {
+          "title": "Помилка 3 — Плутанина have/has",
+          "wrong": "❌ He have been working since morning.",
+          "right": "✅ He has been working since morning.",
+          "note": "Не забувай, що для he/she/it ми завжди використовуємо has."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Коли потрібен Present Perfect Continuous",
+      "triggers": [
+        {
+          "text": "for , since, all day, lately/recently"
+        },
+        {
+          "text": "How long?"
+        },
+        {
+          "text": "visible result in the present"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have read this book.",
+              "ru": "Цю книжку прочитано. (Результат: я знаю сюжет, книжку дочитано.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect Continuous",
+          "examples": [
+            {
+              "en": "I have been reading this book all day.",
+              "ru": "Я читаю цю книжку весь день. (Акцент на процесі: я все ще читаю або щойно відклав книжку, витративши багато часу.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Simple — факт або подія, що відбулася й закінчилася в минулому",
+      "description": "Вживається, коли ми говоримо про завершену дію, конкретну подію, ланцюжок подій у минулому",
+      "focusNote": "Фокус на факті дії, а не на процесі й не на результаті на певний момент.",
+      "formula": "Subject + V2 / V-ed",
+      "examples": [
+        {
+          "en": "I finished the task yesterday.",
+          "ru": "Завдання виконано вчора."
+        },
+        {
+          "en": "I did not finish the task yesterday.",
+          "ru": "Учора завдання не було виконано."
+        },
+        {
+          "en": "Did you finish the task yesterday?",
+          "ru": "Завдання виконали вчора?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — подвійний минулий час",
+          "wrong": "❌ I did finished the task",
+          "right": "✅ I did finish the task",
+          "note": "Після did дієслово завжди в базовій формі."
+        },
+        {
+          "title": "Помилка 2 — Past Simple замість процесу",
+          "wrong": "❌ I worked when you called",
+          "right": "✅ I was working when you called",
+          "note": "Якщо важливо, що відбувалося в той момент, потрібен Past Continuous."
+        },
+        {
+          "title": "Помилка 3 — Past Simple замість результату на певний момент",
+          "wrong": "❌ I finished the task before you arrived",
+          "right": "✅ I had finished the task before you arrived",
+          "note": "Якщо важливо, що дію вже було завершено до іншого моменту в минулому → Past Perfect."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — коли Past Simple правильний",
+      "triggers": [
+        {
+          "text": "дія повністю в минулому"
+        },
+        {
+          "text": "важливий сам факт події"
+        },
+        {
+          "text": "ти розповідаєш історію крок за кроком"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I watched a movie yesterday.",
+              "ru": "Учора я подивився фільм. (факт)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was watching a movie when you called.",
+              "ru": "Я дивився фільм, коли ти зателефонував. (процес)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Continuous — процес у конкретний момент у минулому",
+      "description": "Вживається, коли ми говоримо про дію, яка тривала в певний момент у минулому.",
+      "focusNote": "Фокус не на результаті, а на тому, що відбувалося в той момент. Часто вживається як тло для іншої дії або як опис ситуації, а не події.",
+      "formula": "Subject + was / were + verb-ing",
+      "examples": [
+        {
+          "en": "She was playing the game when I called her.",
+          "ru": "Вона грала в гру, коли я їй зателефонував."
+        },
+        {
+          "en": "I was not working when you called.",
+          "ru": "Я не працював, коли ти зателефонував."
+        },
+        {
+          "en": "Were you working when I texted you?",
+          "ru": "Ти працював, коли я тобі написав?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — плутанина з Past Simple",
+          "wrong": "❌ I worked when he arrived",
+          "right": "✅ I was working when he arrived",
+          "note": "Past Simple — подія. Past Continuous — тло / процес"
+        },
+        {
+          "title": "Помилка 2 — вживання без конкретного моменту",
+          "wrong": "❌ I was working yesterday",
+          "right": "✅ I worked yesterday",
+          "note": "Past Continuous краще працює з моментом або контекстом, а не просто з датою."
+        },
+        {
+          "title": "Помилка 3 — дієслово стану не на своєму місці",
+          "wrong": "❌ I was knowing the answer",
+          "right": "✅ I knew the answer",
+          "note": "Stative verbs (know, like, believe, want) → майже ніколи не вживаються в Continuous."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Коли потрібен Past Continuous",
+      "triggers": [
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "at that moment"
+        },
+        {
+          "text": "at 7 p.m. yesterday"
+        },
+        {
+          "text": "as"
+        },
+        {
+          "text": "опис тла (music was playing, people were talking)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I answered the phone.",
+              "ru": "Я відповів на дзвінок. (подія)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was working when you called.",
+              "ru": "Я працював, коли ти зателефонував. (процес у момент дзвінка)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect — дія, яка відбулася й завершилася до іншого моменту в минулому",
+      "description": "Вживається, коли ми дивимося з минулого назад, показуємо, що одна подія відбулася раніше за іншу, пояснюємо причину ситуації в минулому",
+      "focusNote": "Фокус не на процесі, а на попередньому результаті.",
+      "formula": "Subject + had + past participle (V3)",
+      "examples": [
+        {
+          "en": "I had finished the task before the meeting started.",
+          "ru": "Завдання було виконано до початку зустрічі. (Завершення відбулося раніше за іншу подію.)"
+        },
+        {
+          "en": "I had not finished the task when the meeting started.",
+          "ru": "На початок зустрічі завдання ще не було виконано."
+        },
+        {
+          "en": "Had you finished the task before the meeting started?",
+          "ru": "Завдання вже було виконано до початку зустрічі?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — Past Perfect без другої точки",
+          "wrong": "❌ I had finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "Past Perfect майже завжди потребує двох моментів у минулому."
+        },
+        {
+          "title": "Помилка 2 — Past Simple замість причини",
+          "wrong": "❌ I was late because I missed the bus",
+          "right": "✅ I was late because I had missed the bus",
+          "note": "Якщо важливо показати, що було причиною, Past Perfect точніший."
+        },
+        {
+          "title": "Помилка 3 — подвійний минулий час",
+          "wrong": "❌ I had did the task",
+          "right": "✅ I had done the task",
+          "note": "Після had — завжди V3."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Коли потрібен Past Perfect",
+      "triggers": [
+        {
+          "text": "у минулому є дві події"
+        },
+        {
+          "text": "треба показати, яка відбулася раніше"
+        },
+        {
+          "text": "важливий результат на момент у минулому"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I was late because I missed the bus.",
+              "ru": "Я запізнився, бо пропустив автобус. (просто факт)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "I was late because I had missed the bus.",
+              "ru": "Я запізнився, бо вже пропустив автобус. (причину підкреслено)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect Continuous — тривала дія, яка почалася й тривала до певного моменту в минулому",
+      "description": "Вживається, коли нам важливо показати, як довго тривала дія до іншої події. Часто ця дія або ще тривала, або щойно закінчилася з видимим результатом.",
+      "focusNote": "Уявна формула: на момент X у минулому я вже якийсь час робив Y. Фокус не на факті, а на процесі та його тривалості.",
+      "formula": "Subject + had + been + V-ing",
+      "examples": [
+        {
+          "en": "I had been working for three hours before the meeting started.",
+          "ru": "Я працював уже три години на той момент, коли почалася зустріч. (Підкреслюємо тривалість процесу роботи.)"
+        },
+        {
+          "en": "I had not been working long when the meeting started.",
+          "ru": "Я працював недовго, коли почалася зустріч."
+        },
+        {
+          "en": "Had you been working long before the meeting started?",
+          "ru": "Ти довго працював до початку зустрічі?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — Забуте \"been\" або \"-ing\"",
+          "wrong": "❌ I had working there for years.",
+          "right": "✅ I had been working there for years.",
+          "note": "Для Continuous нам потрібні обидва елементи: і been, і закінчення -ing."
+        },
+        {
+          "title": "Помилка 2 — Вживання зі Stative Verbs (дієслова стану)",
+          "wrong": "❌ I had been knowing him for a long time.",
+          "right": "✅ I had known him for a long time.",
+          "note": "Дієслова на кшталт know, love, want, believe не вживаються в Continuous. Навіть якщо є тривалість, використовуємо простий Past Perfect."
+        },
+        {
+          "title": "Помилка 3 — Немає зв’язку з минулим",
+          "wrong": "❌ I have been waiting for an hour before he came.",
+          "right": "✅ I had been waiting for an hour before he came.",
+          "note": "Якщо точка відліку в минулому (came), то й \"хвіст\" очікування має бути в Past Perfect Continuous, а не в Present."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Коли потрібен Past Perfect Continuous",
+      "triggers": [
+        {
+          "text": "є дві події в минулому;"
+        },
+        {
+          "text": "одна з них тривала якийсь час до настання другої;"
+        },
+        {
+          "text": "часто є вказівка на період: for (протягом), since (відтоді), all day."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "He was tired because he had cleaned the house.",
+              "ru": "Він був утомлений, бо прибрав будинок. (Важливий результат: у будинку чисто, роботу закінчено.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect Continuous",
+          "examples": [
+            {
+              "en": "He was tired because he had been cleaning the house all morning.",
+              "ru": "Він був утомлений, бо прибирав будинок увесь ранок. (Акцент на виснажливому процесі, який тривав довго.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Simple — рішення, прогноз або факт про майбутнє",
+      "description": "Вживається, коли ми говоримо про рішення, ухвалене в момент мовлення, обіцянку, прогноз (думку, очікування), факт про майбутнє без плану.",
+      "focusNote": "Фокус на факті дії, а не на процесі й не на результаті на певний момент.",
+      "formula": "Subject + will + base verb",
+      "examples": [
+        {
+          "en": "I will finish the task tomorrow.",
+          "ru": "Я закінчу завдання завтра."
+        },
+        {
+          "en": "I will not finish the task today.",
+          "ru": "Я не закінчу завдання сьогодні"
+        },
+        {
+          "en": "Will you finish the task tomorrow?",
+          "ru": "Ти закінчиш завдання завтра?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — Future Simple замість плану",
+          "wrong": "❌ I will meet him at 6 p.m.",
+          "right": "✅ I am meeting him at 6 p.m.",
+          "note": "Future Simple — не про розклад і плани."
+        },
+        {
+          "title": "Помилка 2 — will в if / when (future)",
+          "wrong": "❌ If you will finish the task, call me",
+          "right": "✅ If you finish the task, call me",
+          "note": "У time / condition clauses майбутнє виражається через Present Simple, а не will."
+        },
+        {
+          "title": "Помилка 3 — will замість результату на певний момент",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "Якщо є дедлайн — подумай про Future Perfect."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — коли Future Simple правильний",
+      "triggers": [
+        {
+          "text": "рішення ухвалено просто зараз"
+        },
+        {
+          "text": "ти даєш обіцянку чи реагуєш"
+        },
+        {
+          "text": "це прогноз, а не план"
+        },
+        {
+          "text": "немає акценту на процесі чи результаті"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will call you later.",
+              "ru": "Я передзвоню пізніше. (спонтанне рішення)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am calling you at 6 p.m.",
+              "ru": "Я телефоную тобі о 6 вечора. (заплановано)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Continuous — дія, яка відбуватиметься в певний момент у майбутньому",
+      "description": "описуємо процес у конкретний момент у майбутньому, говоримо про заплановане тло, ввічливо питаємо про чиїсь плани, підкреслюємо зайнятість, а не результат",
+      "focusNote": "Фокус на процесі, а не на факті чи результаті.",
+      "formula": "Subject + will be + verb-ing",
+      "examples": [
+        {
+          "en": "I will be working at 7 p.m.",
+          "ru": "Я працюватиму о 7 вечора."
+        },
+        {
+          "en": "I will not be working tomorrow evening.",
+          "ru": "Я не працюватиму завтра ввечері."
+        },
+        {
+          "en": "Will you be working at 7 p.m.?",
+          "ru": "Ти працюватимеш о 7 вечора?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — Future Continuous замість рішення",
+          "wrong": "❌ I will be calling him now",
+          "right": "✅ I will call him now",
+          "note": "Спонтанне рішення → Future Simple, а не Continuous."
+        },
+        {
+          "title": "Помилка 2 — Future Continuous замість результату",
+          "wrong": "❌ I will be finishing the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "Якщо є дедлайн і важливий результат → Future Perfect"
+        },
+        {
+          "title": "Помилка 3 — Future Continuous без майбутнього моменту",
+          "wrong": "❌ I will be working",
+          "right": "✅ I will work / I will be working tomorrow evening",
+          "note": "Future Continuous майже завжди потребує часового орієнтира."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Коли потрібен Future Continuous",
+      "triggers": [
+        {
+          "text": "at 5 p.m. tomorrow"
+        },
+        {
+          "text": "this time tomorrow"
+        },
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "during the meeting"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will work tomorrow evening.",
+              "ru": "Я працюватиму завтра ввечері. (факт / рішення)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "I will be working tomorrow evening.",
+              "ru": "Я працюватиму завтра ввечері. (процес, зайнятість)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect — завершеність на момент у майбутньому",
+      "description": "Вживається, коли дію буде повністю завершено до певного моменту в майбутньому.",
+      "focusNote": "Подумки дивися з майбутнього назад на вже готовий результат. Важливо не коли я робитиму, а те, що до понеділка результат уже є. Є точка в майбутньому — до неї дію завершено.",
+      "formula": "Subject + will have + past participle (V3)",
+      "examples": [
+        {
+          "en": "She will have completed the level by tonight",
+          "ru": "Вона пройде рівень до сьогоднішнього вечора."
+        },
+        {
+          "en": "We will not have finished the migration by Friday.",
+          "ru": "Ми не встигнемо завершити міграцію до п’ятниці."
+        },
+        {
+          "en": "Will you have prepared everything by 6 p.m.?",
+          "ru": "Ти все підготуєш до 6 вечора?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — плутанина з Future Simple",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "by tomorrow = дедлайн → потрібен результат на певний момент."
+        },
+        {
+          "title": "Помилка 2 — неправильна форма дієслова",
+          "wrong": "❌ will have finish",
+          "right": "✅ will have finished",
+          "note": "Після have — третя форма, не базова й не Past Simple."
+        },
+        {
+          "title": "Помилка 3 — вживання без майбутньої точки",
+          "wrong": "❌ I will have finished the task",
+          "right": "✅ I will finish the task",
+          "note": "Без by / before / when / time Future Perfect найчастіше не потрібен."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Коли потрібен Future Perfect",
+      "triggers": [
+        {
+          "text": "by (by Monday, by 2030)"
+        },
+        {
+          "text": "before"
+        },
+        {
+          "text": "by the time"
+        },
+        {
+          "text": "when (у значенні майбутнього моменту)"
+        },
+        {
+          "text": "in two hours (якщо йдеться про дедлайн, а не процес)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will finish the design tomorrow.",
+              "ru": "Я закінчу дизайн завтра. (фокус на дії)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect",
+          "examples": [
+            {
+              "en": "I will have finished the design by tomorrow morning.",
+              "ru": "До завтрашнього ранку дизайн уже буде готовий. (фокус на результаті)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect Continuous — дія, яка триватиме до певного моменту в майбутньому",
+      "description": "Ми ніби переміщуємося в майбутнє, озираємося назад і рахуємо, як довго (стаж, тривалість) уже йде процес на цю дату.",
+      "focusNote": "Фокус на «стажі» дії на конкретний момент.",
+      "formula": "will have been + verb-ing",
+      "examples": [
+        {
+          "en": "By next year, I will have been living in Moscow for 10 years.",
+          "ru": "Наступного року буде (виповниться) 10 років, як я живу в Москві."
+        },
+        {
+          "en": "I will not have been working here long enough to get a bonus by July.",
+          "ru": "До липня я ще не пропрацюю тут достатньо довго, щоб отримати бонус."
+        },
+        {
+          "en": "How long will you have been studying by the time you graduate?",
+          "ru": "Як довго ти вже навчатимешся на той момент, коли отримаєш диплом?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — Вживання Future після \"when/before/by the time\"",
+          "wrong": "❌ By the time I will arrive, she will have been waiting for an hour.",
+          "right": "✅ By the time I arrive, she will have been waiting for an hour",
+          "note": "У частинах речення з \"when\", \"before\", \"by the time\" майбутній час (will) не ставиться. Використовуємо Present Simple."
+        },
+        {
+          "title": "Помилка 2 — Дієслова стану (Stative Verbs)",
+          "wrong": "❌ I will have been being a teacher for 20 years.",
+          "right": "✅ I will have been a teacher for 20 years.",
+          "note": "Дієслова стану (be, know, have, etc.) ніколи не вживаються в Continuous. Замість цього беремо Future Perfect."
+        },
+        {
+          "title": "Помилка 3 — Пропущене \"been\"",
+          "wrong": "❌ Next month they will have working together for a year.",
+          "right": "✅ Next month they will have been working together for a year.",
+          "note": "Формула довга, і \"been\" — обов’язковий «клей» для цієї конструкції."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Коли потрібен Future Perfect Continuous",
+      "triggers": [
+        {
+          "text": "обов’язкова зв’язка: By... (до такого-то часу) + for... (протягом такого-то терміну);"
+        },
+        {
+          "text": "By the time... (на той момент, коли...);"
+        },
+        {
+          "text": "Next year / Next month..."
+        },
+        {
+          "text": "when/before/after"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "At 5 PM tomorrow, I will be working.",
+              "ru": "Завтра о 5 я працюватиму. (Просто процес у конкретний момент завтра.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect Continuous",
+          "examples": [
+            {
+              "en": "By 5 PM tomorrow, I will have been working for 8 hours.",
+              "ru": "На 5 вечора завтра я працюватиму (уже) 8 годин. (Нам важлива тривалість процесу на цю точку.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "conditionals": {
+    "explain": {
+      "type": "explain",
+      "title": "Conditionals — умови, які будують різні реальності",
+      "description": "Умовні речення — це конструктор із двох частин: Умова (If...) і Результат. Тип умови залежить від того, наскільки ситуація реальна.",
+      "focusNote": "0 і 1 тип: Реальний світ (факти й плани). 2 і 3 тип: Уявний світ (мрії та жалі).",
+      "formula": "If + Present Simple, will + V\nIf + Past Simple, would + V\nIf + Past Perfect, would have + V3",
+      "examples": [
+        {
+          "en": "If I have time, I will help you.",
+          "ru": "Якщо в мене буде час — а він, найімовірніше, буде — я допоможу"
+        },
+        {
+          "en": "If I had time, I would help you.",
+          "ru": "Якби в мене зараз був час — але його немає, і я страшенно зайнятий"
+        },
+        {
+          "en": "If I had had time, I would have helped you.",
+          "ru": "Якби в мене тоді, у минулому, був час — але його не було, і допомоги не вийшло"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — \"Will\" у частині з IF (Найчастіша!)",
+          "wrong": "❌ If it will rain, we won't go.",
+          "right": "✅ If it rains, we won't go.",
+          "note": "В англійській мові умова сама по собі вже вказує на майбутнє. Вживати will одразу після If — граматична надмірність. Використовуємо Present Simple."
+        },
+        {
+          "title": "Помилка 2 — Плутанина 2-го і 3-го типу",
+          "wrong": "❌ If I would be rich, I would buy a car.",
+          "right": "✅ If I were rich, I would buy a car.",
+          "note": "Would ніколи не ставиться в частині з If. Воно живе лише в частині з результатом. Для умови використовуємо минулий час (Past Simple для теперішнього або Past Perfect для минулого)."
+        },
+        {
+          "title": "Помилка 3 — Забуте \"have\" у 3-му типі",
+          "wrong": "❌ If I had known, I would bought it.",
+          "right": "✅ If I had known, I would have bought it.",
+          "note": "3-й тип — це «важка артилерія». Формула результату довга: would + have + V3. Без have конструкція розвалюється."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Таблиця зсувів і порівняння",
+      "triggers": [
+        {
+          "text": "If + Present Simple → will + V (реально/ймовірно в майбутньому)"
+        },
+        {
+          "text": "If + Past Simple → would + V (нереально зараз / мрія)"
+        },
+        {
+          "text": "If + Past Perfect → would have + V3 (жаль про минуле)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "2nd Conditional (unreal now)",
+          "examples": [
+            {
+              "en": "If I spoke French, I would live in Paris.",
+              "ru": "Я не розмовляю французькою зараз і живу тут. (Мріємо про те, чого немає зараз)"
+            }
+          ]
+        },
+        "right": {
+          "title": "3rd Conditional (unreal past)",
+          "examples": [
+            {
+              "en": "If I had spoken French, I would have moved to Paris.",
+              "ru": "Я не знав французької тоді, тому не переїхав. (Шкодуємо про те, що вже сталося)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "passive-voice": {
+    "explain": {
+      "type": "explain",
+      "title": "Passive Voice — коли дія відбувається НАД об’єктом",
+      "description": "Ми використовуємо пасив, коли нам неважливо, хто виконав дію, або коли сам об’єкт важливіший за виконавця.",
+      "focusNote": "Фокус на тому, ЩО сталося, а не ХТО це зробив.",
+      "formula": "Subject + be (у потрібному часі) + V3 (Past Participle)",
+      "examples": [
+        {
+          "en": "The house was built in 1990.",
+          "ru": "Будинок було збудовано в 1990 році. (Ким — неважливо, важливий сам будинок.)"
+        },
+        {
+          "en": "The emails are sent every morning.",
+          "ru": "Листи надсилаються щоранку."
+        },
+        {
+          "en": "New project will be finished soon.",
+          "ru": "Новий проєкт буде скоро завершено."
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — Пропущене дієслово \"be\"",
+          "wrong": "❌ This book written by Orwell.",
+          "right": "✅ This book was written by Orwell.",
+          "note": "Без дієслова-зв’язки \"be\" це просто набір слів. Дієслово \"be\" показує час (is/was/will be)."
+        },
+        {
+          "title": "Помилка 2 — Неправильна форма дієслова",
+          "wrong": "❌ The window was broke.",
+          "right": "✅ The window was broken.",
+          "note": "У пасивному стані завжди вживається тільки 3-тя форма дієслова (V3)."
+        },
+        {
+          "title": "Помилка 3 — Зайвий passive (з неперехідними дієсловами)",
+          "wrong": "❌ The accident was happened yesterday.",
+          "right": "✅ The accident happened yesterday.",
+          "note": "Дієслова на кшталт happen (траплятися), arrive (прибувати), sleep (спати) не мають пасивної форми."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Як змінювати часи в пасиві",
+      "triggers": [
+        {
+          "text": "Present Simple → am/is/are + V3 → The cake is eaten."
+        },
+        {
+          "text": "Past Simple → was/were + V3 → The cake was eaten."
+        },
+        {
+          "text": "Future Simple → will be + V3 → The cake will be eaten."
+        },
+        {
+          "text": "Present Continuous → am/is/are + being + V3 → The cake is being eaten now."
+        },
+        {
+          "text": "Past Continuous → was/were + being + V3 → The room was being cleaned when I arrived."
+        },
+        {
+          "text": "Present Perfect → have/has been + V3 → The cake has been eaten."
+        },
+        {
+          "text": "Past Perfect Passive → had been + V3 → The room had been cleaned before they came."
+        },
+        {
+          "text": "Future Perfect Passive → will have been + V3 → The work will have been done."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "—",
+          "examples": []
+        },
+        "right": {
+          "title": "—",
+          "examples": [],
+          "note": "Якщо намагаєшся поставити в пасив Future Continuous або будь-який Perfect Continuous, вийде надто громіздко. У таких випадках зазвичай обирають Simple/Perfect або змінюють формулювання."
+        }
+      }
+    }
+  },
+  "modal-verbs": {
+    "explain": {
+      "type": "explain",
+      "title": "Modal Verbs — дієслова, які змінюють «смак» дії",
+      "description": "Модальні дієслова не змінюються за особами (жодних -s у he/she), їм не потрібні допоміжні дієслова do/does для питання, і вони завжди вимагають після себе «голого» інфінітива (дієслова без частки to).",
+      "focusNote": "Фокус на функції: дозвіл, наказ, фізична здатність або ймовірність.",
+      "formula": "Subject + Modal Verb + V (infinitive without \"to\")",
+      "examples": [
+        {
+          "en": "I can swim.",
+          "ru": "Я вмію плавати. (Фізична здатність.)"
+        },
+        {
+          "en": "You should see a doctor.",
+          "ru": "Тобі варто сходити до лікаря. (Порада.)"
+        },
+        {
+          "en": "It might rain later.",
+          "ru": "Можливо, пізніше піде дощ. (Імовірність.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — Вживання \"to\" після модального дієслова",
+          "wrong": "❌ I must to go now.",
+          "right": "✅ I must go now.",
+          "note": "Після більшості модальних дієслів (must, can, should, may, will) частка to — табу. Виняток — напівмодальні дієслова на кшталт have to або ought to."
+        },
+        {
+          "title": "Помилка 2 — Закінчення \"-s\" у 3-й особі",
+          "wrong": "❌ He cans speak French.",
+          "right": "✅ He can speak French.",
+          "note": "Модальні дієслова не мають форм. Вони «застигли» в одному вигляді для всіх займенників: I can, You can, He can — форма завжди однакова."
+        },
+        {
+          "title": "Помилка 3 — \"Must not\" vs \"Don’t have to\"",
+          "wrong": "❌ You mustn't wear a tie, but you can if you want.",
+          "right": "✅ You don't have to wear a tie, but you can if you want.",
+          "note": "Mustn't = сувора заборона (не можна! небезпечно!). Don't have to = немає потреби (не обов’язково, але якщо хочеш — можна)."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Таблиця зсувів і порівняння",
+      "triggers": [
+        {
+          "text": "Ability: Can, Could."
+        },
+        {
+          "text": "Obligation: Must, Have to."
+        },
+        {
+          "text": "Advice: Should, Ought to, Had better."
+        },
+        {
+          "text": "Possibility: May, Might, Could."
+        },
+        {
+          "text": "Permission: Can, May, Could."
+        },
+        {
+          "text": "Prohibition: Mustn't."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Internal Obligation",
+          "examples": [
+            {
+              "en": "I must call my mom.",
+              "ru": "Мені треба зателефонувати мамі. (Це моє особисте бажання. Я сам так вирішив, бо сумую або давно не телефонував.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "External Obligation",
+          "examples": [
+            {
+              "en": "I have to call my client.",
+              "ru": "Мені треба зателефонувати клієнтові. (Це моя робота. Є протокол або домовленість. Це не моє особисте бажання, а обов’язок.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "reported-speech": {
+    "explain": {
+      "type": "explain",
+      "title": "Reported Speech — передавання чужих слів без цитування (своїми словами)",
+      "description": "Коли ми переказуємо чиїсь слова, ми зазвичай робимо це вже після того, як їх було сказано. Тому ми робимо «крок назад» у часі (Backshift): теперішнє стає минулим, а минуле — «передминулим» (Past Perfect). Також змінюється точка зору: «я» перетворюється на «він/вона», а «тут» стає «там».",
+      "focusNote": "Фокус: переказуємо зміст, тому часто зсуваємо час назад і змінюємо вказівники часу/місця.",
+      "formula": "Subject + said / told (+ object) + (that) + clause (зсув часу назад)",
+      "examples": [
+        {
+          "en": "\"I am busy now.\" → He said (that) he was busy then.",
+          "ru": "«Я зайнятий зараз». → Він сказав, що він зайнятий тоді. (Present Simple → Past Simple. Now перетворилося на then.)"
+        },
+        {
+          "en": "\"I will call you tomorrow.\" → She told me she would call me the next day.",
+          "ru": "«Я зателефоную тобі завтра». → Вона сказала мені, що зателефонує наступного дня. (Will → Would. Tomorrow стало the next day.)"
+        },
+        {
+          "en": "\"I bought a car.\" → He said he had bought a car.",
+          "ru": "«Я купив машину». → Він сказав, що купив машину. (Past Simple → Past Perfect, бо купівля була раніше за розмову.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — Say vs Tell",
+          "wrong": "❌ He said me that he was tired.",
+          "right": "✅ He told me that he was tired. / He said that he was tired.",
+          "note": "Tell потребує адресата (кому сказали? — me, him, us). Say вживається, коли ми не називаємо, кому саме це говорилося (або додаємо to: said to me)."
+        },
+        {
+          "title": "Помилка 2 — Порядок слів у непрямому питанні",
+          "wrong": "❌ She asked where was I going.",
+          "right": "✅ She asked where I was going.",
+          "note": "У непрямій мові питання перетворюється на звичайне ствердження. Порядок слів стає прямим (Підмет + Присудок). Допоміжні дієслова (do, does, did) зникають."
+        },
+        {
+          "title": "Помилка 3 — Не змінено вказівники (Time markers)",
+          "wrong": "❌ He said he arrived yesterday.",
+          "right": "✅ He said he had arrived the day before.",
+          "note": "Якщо ми переказуємо слова через якийсь час, \"yesterday\" (учора) вже не актуальне — змінюємо на the day before і часто робимо backshift."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Таблиця зсувів і порівняння",
+      "triggers": [
+        {
+          "text": "Present Simple (do) → Past Simple (did)"
+        },
+        {
+          "text": "Present Continuous (am doing) → Past Continuous (was doing)"
+        },
+        {
+          "text": "Present Perfect (have done) → Past Perfect (had done)"
+        },
+        {
+          "text": "Past Simple (did) → Past Perfect (had done)"
+        },
+        {
+          "text": "Will → Would"
+        },
+        {
+          "text": "Can → Could"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Direct Speech",
+          "examples": [
+            {
+              "en": "Have you finished the report?",
+              "ru": "«Ти закінчив звіт?» (Це питання. Інтонація питальна. Дієслово стоїть перед підметом. Ми перебуваємо в моменті розмови.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Reported Speech",
+          "examples": [
+            {
+              "en": "My boss asked if I had finished the report.",
+              "ru": "Мій бос запитав, чи закінчив я звіт. (Це вже не питання, а переказ факту питання. З’являється \"if\". Час зсунувся назад: Have → Had.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "gerund-and-infinitive": {
+    "explain": {
+      "type": "explain",
+      "title": "Gerund & Infinitive — дві форми дієслова в ролі «іменника»",
+      "description": "І Герундій (-ing), і Інфінітив (to + V) відповідають на питання «Що робити?». Вибір залежить від того, яке слово стоїть перед ними.",
+      "focusNote": "Герундій часто сприймається як процес або звична дія. Інфінітив часто сприймається як мета, конкретний намір або майбутня дія.",
+      "formula": "Gerund: V + -ing\nInfinitive: to + V",
+      "examples": [
+        {
+          "en": "I enjoy reading books.",
+          "ru": "Я насолоджуюся читанням книжок. (Процес приносить задоволення.)"
+        },
+        {
+          "en": "I decided to read this book.",
+          "ru": "Я вирішив прочитати цю книжку. (Намір, мета на майбутнє.)"
+        },
+        {
+          "en": "Smoking is bad for health.",
+          "ru": "Куріння шкодить здоров’ю. (Дія в ролі підмета — частіше герундій.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Помилка 1 — \"To\" після дієслів, що потребують герундія",
+          "wrong": "❌ I finished to do my homework.",
+          "right": "✅ I finished doing my homework.",
+          "note": "Після дієслова finish (а також avoid, suggest, enjoy) завжди йде герундій. Це треба просто запам’ятати як список-виняток."
+        },
+        {
+          "title": "Помилка 2 — Вживання інфінітива після прийменників",
+          "wrong": "❌ Thank you for to help me.",
+          "right": "✅ Thank you for helping me.",
+          "note": "Запам’ятай золоте правило: після будь-якого прийменника (of, in, at, for, about, without) завжди йде тільки герундій. Інфінітив із прийменниками не дружить."
+        },
+        {
+          "title": "Помилка 3 — Плутанина з виразом \"look forward to\"",
+          "wrong": "❌ I look forward to see you.",
+          "right": "✅ I look forward to seeing you.",
+          "note": "Тут to — це не частина інфінітива, а прийменник. А ми вже знаємо: після прийменника потрібен герундій."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Таблиця зсувів і порівняння",
+      "triggers": [
+        {
+          "text": "Gerund: avoid, imagine, keep, mind, suggest, finish, fancy, give up."
+        },
+        {
+          "text": "Infinitive: agree, decide, hope, learn, plan, promise, want, would like."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Gerund (-ing)",
+          "examples": [
+            {
+              "en": "I enjoy reading books.",
+              "ru": "Мені подобається процес: читання як діяльність."
+            },
+            {
+              "en": "Thank you for helping me.",
+              "ru": "Після прийменника for потрібен герундій."
+            }
+          ]
+        },
+        "right": {
+          "title": "Infinitive (to + V)",
+          "examples": [
+            {
+              "en": "I decided to read this book.",
+              "ru": "Рішення/мета: інфінітив часто про намір."
+            },
+            {
+              "en": "I want to learn English.",
+              "ru": "Після want зазвичай вживається to + V."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

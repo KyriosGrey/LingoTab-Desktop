@@ -1,0 +1,1447 @@
+{
+  "present-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Simple — 总是成立或经常发生的事",
+      "description": "用于谈论事实、习惯和日常、长期状态，以及不与某个具体时刻挂钩的事情",
+      "focusNote": "重点不在“now”，而在普遍事实 / 重复性。",
+      "formula": "Subject + base verb (+ s / es)",
+      "examples": [
+        {
+          "en": "I work remotely.",
+          "ru": "我远程工作。"
+        },
+        {
+          "en": "I do not work on weekends.",
+          "ru": "我周末不工作。"
+        },
+        {
+          "en": "Do you work remotely?",
+          "ru": "你远程工作吗？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 第三人称漏掉 -s",
+          "wrong": "❌ She play every day",
+          "right": "✅ She plays every day",
+          "note": "在肯定句中，he / she / it 后的动词总是要加 -s / -es。"
+        },
+        {
+          "title": "错误 2 — am / is / are 加普通动词",
+          "wrong": "❌ I am work here",
+          "right": "✅ I work here",
+          "note": "Present Simple 不用 to be，除非是 Continuous 或被动语态。"
+        },
+        {
+          "title": "错误 3 — 和“now”连用",
+          "wrong": "❌ I work now",
+          "right": "✅ I am working now",
+          "note": "如果有 now / at the moment / right now → 几乎总是 Continuous，而不是 Simple。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Trigger & Contrast — 什么时候用 Present Simple",
+      "triggers": [
+        {
+          "text": "Present Simple 是默认时态。"
+        },
+        {
+          "text": "如果没有理由用 Continuous 或 Perfect，那就用 Simple。"
+        },
+        {
+          "text": "❌ 现在 / 暂时 → Present Continuous"
+        },
+        {
+          "text": "❌ 有将来的截止时间 → Future Perfect / Simple"
+        },
+        {
+          "text": "❌ 到某一时刻的经历 / 结果 → Present Perfect"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "我在家工作。（这是我的常态）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home today.",
+              "ru": "我今天在家工作。（暂时的，现在）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Continuous — 现在或当前这段时间正在进行的动作",
+      "description": "用于谈论此刻正在发生的动作、暂时的情况、变化或趋势，以及近期已安排好的动作",
+      "focusNote": "重点在过程，而不是事实或结果。",
+      "formula": "Subject + am / is / are + verb-ing",
+      "examples": [
+        {
+          "en": "I am working from home today.",
+          "ru": "我今天在家工作。"
+        },
+        {
+          "en": "I am not working right now.",
+          "ru": "我现在没在工作。"
+        },
+        {
+          "en": "Are you working right now?",
+          "ru": "你现在在工作吗？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 用 Present Continuous 表示持续到现在的事实",
+          "wrong": "❌ I am working here for five years",
+          "right": "✅ I have been working here for five years",
+          "note": "Continuous 不用来表示持续到现在为止的时长。"
+        },
+        {
+          "title": "错误 2 — 状态动词用 Continuous",
+          "wrong": "❌ She is liking the game",
+          "right": "✅ She likes the game",
+          "note": "Stative verbs 通常不用于 Continuous。"
+        },
+        {
+          "title": "错误 3 — 没有暂时含义却用 Continuous",
+          "wrong": "❌ I am working in marketing",
+          "right": "✅ I work in marketing",
+          "note": "如果是长期不变的信息 → Present Simple"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "什么时候用 Present Continuous",
+      "triggers": [
+        {
+          "text": "now"
+        },
+        {
+          "text": "right now"
+        },
+        {
+          "text": "at the moment"
+        },
+        {
+          "text": "today（表示“现在、暂时”）"
+        },
+        {
+          "text": "currently"
+        },
+        {
+          "text": "these days"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "我在家工作。（平时如此）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home this week.",
+              "ru": "我这周在家工作。（暂时的）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect — 与现在有关的过去动作",
+      "description": "用于强调现在的结果、谈论经历、动作发生在过去某个不确定的时间，或时间段还没有结束的情况",
+      "focusNote": "重点不在“什么时候”，而在“这对现在意味着什么”。",
+      "formula": "Subject + have / has + past participle (V3)",
+      "examples": [
+        {
+          "en": "I have finished the task.",
+          "ru": "我完成了任务。（现在的结果很重要：任务已经完成。）"
+        },
+        {
+          "en": "I have not finished the task yet",
+          "ru": "我还没完成任务。（yet 强调在等待结果。）"
+        },
+        {
+          "en": "Have you finished the task?",
+          "ru": "你完成任务了吗？（询问到目前为止的结果。）"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — Present Perfect 和具体时间连用",
+          "wrong": "❌ I have finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "如果有过去的具体时间点 → Past Simple。"
+        },
+        {
+          "title": "错误 2 — 用 Past Simple 表示结果",
+          "wrong": "❌ Did you finish the task?",
+          "right": "✅ Have you finished the task?",
+          "note": "Past Simple 讲的是事件，Present Perfect 讲的是现在的状态。"
+        },
+        {
+          "title": "错误 3 — 动词形式错误",
+          "wrong": "❌ I have finish / I have finisheded",
+          "right": "✅ I have finished",
+          "note": "have / has 后面只能用 V3。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "什么时候用 Present Perfect",
+      "triggers": [
+        {
+          "text": "你没有说出具体时间"
+        },
+        {
+          "text": "结果此刻很重要"
+        },
+        {
+          "text": "谈论经历（ever / never）"
+        },
+        {
+          "text": "时间段还在继续（today, this week）"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I finished the task yesterday.",
+              "ru": "我昨天完成了任务。（什么时候很重要）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have finished the task.",
+              "ru": "我完成了任务。（现在的结果很重要）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect Continuous — 从过去开始、一直持续到现在（或刚刚结束）的动作",
+      "description": "当我们想强调一个与现在相关的过程持续了多久时使用。",
+      "focusNote": "重点在某件事持续了多久，或长时间过程留下的可见结果。",
+      "formula": "Subject + have / has + been + V-ing",
+      "examples": [
+        {
+          "en": "I have been waiting for you for two hours!",
+          "ru": "我已经等你两个小时了！（而且还在等。）"
+        },
+        {
+          "en": "She has not been feeling well lately.",
+          "ru": "她最近一直不太舒服。"
+        },
+        {
+          "en": "How long have you been learning English?",
+          "ru": "你学英语多久了？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 用 Present Continuous 表示“多久”",
+          "wrong": "❌ I am living here for five years.",
+          "right": "✅ I have been living here for five years.",
+          "note": "如果说明了时间段（多久？），就不能用普通的 Present Continuous（am living）。"
+        },
+        {
+          "title": "错误 2 — 和 Stative Verbs（状态动词）连用",
+          "wrong": "❌ I have been having this car since 2020",
+          "right": "✅ I have had this car since 2020.",
+          "note": "have（表示拥有）、know、like、want 这类动词不和 Continuous 搭配，直接用 Present Perfect。"
+        },
+        {
+          "title": "错误 3 — have/has 混用",
+          "wrong": "❌ He have been working since morning.",
+          "right": "✅ He has been working since morning.",
+          "note": "别忘了，he/she/it 后面总是用 has。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "什么时候用 Present Perfect Continuous",
+      "triggers": [
+        {
+          "text": "for , since, all day, lately/recently"
+        },
+        {
+          "text": "How long?"
+        },
+        {
+          "text": "visible result in the present"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have read this book.",
+              "ru": "我读完了这本书。（结果：我知道情节，书已经读完了。）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect Continuous",
+          "examples": [
+            {
+              "en": "I have been reading this book all day.",
+              "ru": "我一整天都在读这本书。（强调过程：我还在读，或者花了很多时间后刚把它放下。）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Simple — 过去发生并已结束的事实或事件",
+      "description": "用于谈论已完成的动作、具体事件，以及过去的一连串事件",
+      "focusNote": "重点在动作这个事实，而不是过程，也不是到某一时刻的结果。",
+      "formula": "Subject + V2 / V-ed",
+      "examples": [
+        {
+          "en": "I finished the task yesterday.",
+          "ru": "我昨天完成了任务。"
+        },
+        {
+          "en": "I did not finish the task yesterday.",
+          "ru": "我昨天没完成任务。"
+        },
+        {
+          "en": "Did you finish the task yesterday?",
+          "ru": "你昨天完成任务了吗？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 双重过去式",
+          "wrong": "❌ I did finished the task",
+          "right": "✅ I did finish the task",
+          "note": "did 后面的动词总是用原形。"
+        },
+        {
+          "title": "错误 2 — 用 Past Simple 表示过程",
+          "wrong": "❌ I worked when you called",
+          "right": "✅ I was working when you called",
+          "note": "如果重要的是当时正在发生什么，就要用 Past Continuous。"
+        },
+        {
+          "title": "错误 3 — 用 Past Simple 表示到某一时刻的结果",
+          "wrong": "❌ I finished the task before you arrived",
+          "right": "✅ I had finished the task before you arrived",
+          "note": "如果重要的是动作在过去另一时刻之前已经完成 → Past Perfect。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — 什么时候用 Past Simple 是对的",
+      "triggers": [
+        {
+          "text": "动作完全发生在过去"
+        },
+        {
+          "text": "重要的是事件本身"
+        },
+        {
+          "text": "你在一步一步地讲故事"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I watched a movie yesterday.",
+              "ru": "我昨天看了一部电影。（事实）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was watching a movie when you called.",
+              "ru": "你打电话来的时候，我正在看电影。（过程）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Continuous — 过去某一具体时刻正在进行的过程",
+      "description": "用于谈论在过去某一时刻正在进行中的动作。",
+      "focusNote": "重点不在结果，而在那一刻正在发生什么。常用作另一个动作的背景，或用来描述情境而不是事件。",
+      "formula": "Subject + was / were + verb-ing",
+      "examples": [
+        {
+          "en": "She was playing the game when I called her.",
+          "ru": "我给她打电话的时候，她正在玩游戏。"
+        },
+        {
+          "en": "I was not working when you called.",
+          "ru": "你打电话来的时候，我没在工作。"
+        },
+        {
+          "en": "Were you working when I texted you?",
+          "ru": "我给你发消息的时候，你在工作吗？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 和 Past Simple 混淆",
+          "wrong": "❌ I worked when he arrived",
+          "right": "✅ I was working when he arrived",
+          "note": "Past Simple 是事件，Past Continuous 是背景 / 过程"
+        },
+        {
+          "title": "错误 2 — 没有具体时刻却使用",
+          "wrong": "❌ I was working yesterday",
+          "right": "✅ I worked yesterday",
+          "note": "Past Continuous 更适合配合某个时刻或情境，而不只是一个日期。"
+        },
+        {
+          "title": "错误 3 — 状态动词用错",
+          "wrong": "❌ I was knowing the answer",
+          "right": "✅ I knew the answer",
+          "note": "Stative verbs（know, like, believe, want）→ 几乎从不用于 Continuous。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "什么时候用 Past Continuous",
+      "triggers": [
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "at that moment"
+        },
+        {
+          "text": "at 7 p.m. yesterday"
+        },
+        {
+          "text": "as"
+        },
+        {
+          "text": "描述背景（music was playing, people were talking）"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I answered the phone.",
+              "ru": "我接了电话。（事件）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was working when you called.",
+              "ru": "你打电话来的时候，我正在工作。（来电那一刻的过程）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect — 在过去另一时刻之前已经发生并完成的动作",
+      "description": "用于从过去往回看：表示一件事发生在另一件事之前，或解释过去某种情况的原因",
+      "focusNote": "重点不在过程，而在之前已有的结果。",
+      "formula": "Subject + had + past participle (V3)",
+      "examples": [
+        {
+          "en": "I had finished the task before the meeting started.",
+          "ru": "会议开始前，我已经完成了任务。（完成发生在另一事件之前。）"
+        },
+        {
+          "en": "I had not finished the task when the meeting started.",
+          "ru": "会议开始时，我还没完成任务。"
+        },
+        {
+          "en": "Had you finished the task before the meeting started?",
+          "ru": "会议开始前，你完成任务了吗？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 没有第二个时间点却用 Past Perfect",
+          "wrong": "❌ I had finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "Past Perfect 几乎总是需要过去的两个时间点。"
+        },
+        {
+          "title": "错误 2 — 用 Past Simple 表示原因",
+          "wrong": "❌ I was late because I missed the bus",
+          "right": "✅ I was late because I had missed the bus",
+          "note": "如果要强调是什么原因，用 Past Perfect 更准确。"
+        },
+        {
+          "title": "错误 3 — 双重过去式",
+          "wrong": "❌ I had did the task",
+          "right": "✅ I had done the task",
+          "note": "had 后面总是用 V3。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "什么时候用 Past Perfect",
+      "triggers": [
+        {
+          "text": "过去有两个事件"
+        },
+        {
+          "text": "需要表明哪个先发生"
+        },
+        {
+          "text": "到过去某一时刻的结果很重要"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I was late because I missed the bus.",
+              "ru": "我迟到了，因为我错过了公交车。（只是陈述事实）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "I was late because I had missed the bus.",
+              "ru": "我迟到了，因为我之前已经错过了公交车。（强调原因）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect Continuous — 开始于过去并一直持续到过去某一时刻的长时间动作",
+      "description": "当我们想表明一个动作在另一事件之前持续了多久时使用。这个动作往往还在继续，或者刚刚结束并留下可见的结果。",
+      "focusNote": "心里的公式：到过去的 X 时刻，我已经做 Y 有一段时间了。重点不在事实，而在过程和它的持续时间。",
+      "formula": "Subject + had + been + V-ing",
+      "examples": [
+        {
+          "en": "I had been working for three hours before the meeting started.",
+          "ru": "会议开始前，我已经工作了三个小时。（强调工作过程的持续时间。）"
+        },
+        {
+          "en": "I had not been working long when the meeting started.",
+          "ru": "会议开始时，我还没工作多久。"
+        },
+        {
+          "en": "Had you been working long before the meeting started?",
+          "ru": "会议开始前，你已经工作很久了吗？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 漏掉“been”或“-ing”",
+          "wrong": "❌ I had working there for years.",
+          "right": "✅ I had been working there for years.",
+          "note": "Continuous 两个部分都需要：been 和词尾 -ing。"
+        },
+        {
+          "title": "错误 2 — 和 Stative Verbs（状态动词）连用",
+          "wrong": "❌ I had been knowing him for a long time.",
+          "right": "✅ I had known him for a long time.",
+          "note": "know、love、want、believe 这类动词不用于 Continuous。即使有持续时间，也用普通的 Past Perfect。"
+        },
+        {
+          "title": "错误 3 — 没有和过去衔接",
+          "wrong": "❌ I have been waiting for an hour before he came.",
+          "right": "✅ I had been waiting for an hour before he came.",
+          "note": "如果参照点在过去（came），那么等待的这段“尾巴”也要用 Past Perfect Continuous，而不是 Present。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "什么时候用 Past Perfect Continuous",
+      "triggers": [
+        {
+          "text": "过去有两个事件；"
+        },
+        {
+          "text": "其中一个在第二个发生之前持续了一段时间；"
+        },
+        {
+          "text": "常有时间段的提示：for（持续）、since（自从）、all day。"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "He was tired because he had cleaned the house.",
+              "ru": "他很累，因为他打扫了房子。（结果重要：房子干净了，活干完了。）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect Continuous",
+          "examples": [
+            {
+              "en": "He was tired because he had been cleaning the house all morning.",
+              "ru": "他很累，因为他整个上午都在打扫房子。（强调持续很久、让人疲惫的过程。）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Simple — 关于将来的决定、预测或事实",
+      "description": "用于谈论说话时当场做出的决定、承诺、预测（看法、期待），以及没有计划的将来事实。",
+      "focusNote": "重点在动作这个事实，而不是过程，也不是到某一时刻的结果。",
+      "formula": "Subject + will + base verb",
+      "examples": [
+        {
+          "en": "I will finish the task tomorrow.",
+          "ru": "我明天会完成任务。"
+        },
+        {
+          "en": "I will not finish the task today.",
+          "ru": "我今天完成不了任务。"
+        },
+        {
+          "en": "Will you finish the task tomorrow?",
+          "ru": "你明天会完成任务吗？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 用 Future Simple 表示计划",
+          "wrong": "❌ I will meet him at 6 p.m.",
+          "right": "✅ I am meeting him at 6 p.m.",
+          "note": "Future Simple 不用于日程和计划。"
+        },
+        {
+          "title": "错误 2 — 在 if / when 中用 will（future）",
+          "wrong": "❌ If you will finish the task, call me",
+          "right": "✅ If you finish the task, call me",
+          "note": "在 time / condition clauses 中，将来用 Present Simple 表示，而不是 will。"
+        },
+        {
+          "title": "错误 3 — 用 will 表示到某一时刻的结果",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "如果有截止时间，想想 Future Perfect。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — 什么时候用 Future Simple 是对的",
+      "triggers": [
+        {
+          "text": "决定是当场做出的"
+        },
+        {
+          "text": "你在做出承诺或回应"
+        },
+        {
+          "text": "这是预测，不是计划"
+        },
+        {
+          "text": "不强调过程或结果"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will call you later.",
+              "ru": "我待会儿给你打电话。（临时决定）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am calling you at 6 p.m.",
+              "ru": "我晚上 6 点给你打电话。（已安排好）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Continuous — 将来某一时刻正在进行的动作",
+      "description": "描述将来某一具体时刻的过程、谈论已安排好的背景、礼貌地询问别人的计划、强调“正忙着”而不是结果",
+      "focusNote": "重点在过程，而不是事实或结果。",
+      "formula": "Subject + will be + verb-ing",
+      "examples": [
+        {
+          "en": "I will be working at 7 p.m.",
+          "ru": "晚上 7 点我会在工作。"
+        },
+        {
+          "en": "I will not be working tomorrow evening.",
+          "ru": "明天晚上我不会在工作。"
+        },
+        {
+          "en": "Will you be working at 7 p.m.?",
+          "ru": "晚上 7 点你会在工作吗？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 用 Future Continuous 表示决定",
+          "wrong": "❌ I will be calling him now",
+          "right": "✅ I will call him now",
+          "note": "临时决定 → Future Simple，不是 Continuous。"
+        },
+        {
+          "title": "错误 2 — 用 Future Continuous 表示结果",
+          "wrong": "❌ I will be finishing the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "如果有截止时间且结果重要 → Future Perfect"
+        },
+        {
+          "title": "错误 3 — 没有将来时间点却用 Future Continuous",
+          "wrong": "❌ I will be working",
+          "right": "✅ I will work / I will be working tomorrow evening",
+          "note": "Future Continuous 几乎总是需要一个时间参照。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "什么时候用 Future Continuous",
+      "triggers": [
+        {
+          "text": "at 5 p.m. tomorrow"
+        },
+        {
+          "text": "this time tomorrow"
+        },
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "during the meeting"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will work tomorrow evening.",
+              "ru": "我明天晚上会工作。（事实 / 决定）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "I will be working tomorrow evening.",
+              "ru": "明天晚上我会在工作。（过程，正忙着）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect — 到将来某一时刻已经完成",
+      "description": "用于表示动作将在将来某一时刻之前全部完成。",
+      "focusNote": "想象自己站在将来，回头看已经完成的结果。重要的不是我什么时候做，而是到周一结果已经有了。将来有一个时间点，到那时动作已经完成。",
+      "formula": "Subject + will have + past participle (V3)",
+      "examples": [
+        {
+          "en": "She will have completed the level by tonight",
+          "ru": "今晚之前她会通过这一关。"
+        },
+        {
+          "en": "We will not have finished the migration by Friday.",
+          "ru": "周五之前我们完成不了迁移。"
+        },
+        {
+          "en": "Will you have prepared everything by 6 p.m.?",
+          "ru": "晚上 6 点前你能把一切都准备好吗？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 和 Future Simple 混淆",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "by tomorrow = 截止时间 → 需要的是到那一刻的结果。"
+        },
+        {
+          "title": "错误 2 — 动词形式错误",
+          "wrong": "❌ will have finish",
+          "right": "✅ will have finished",
+          "note": "have 后面用第三种形式（V3），不是原形，也不是 Past Simple。"
+        },
+        {
+          "title": "错误 3 — 没有将来时间点却使用",
+          "wrong": "❌ I will have finished the task",
+          "right": "✅ I will finish the task",
+          "note": "没有 by / before / when / time 时，通常不需要 Future Perfect。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "什么时候用 Future Perfect",
+      "triggers": [
+        {
+          "text": "by (by Monday, by 2030)"
+        },
+        {
+          "text": "before"
+        },
+        {
+          "text": "by the time"
+        },
+        {
+          "text": "when（表示将来的某一时刻）"
+        },
+        {
+          "text": "in two hours（如果说的是截止时间，而不是过程）"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will finish the design tomorrow.",
+              "ru": "我明天会完成设计。（重点在动作）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect",
+          "examples": [
+            {
+              "en": "I will have finished the design by tomorrow morning.",
+              "ru": "到明天早上，设计就已经完成了。（重点在结果）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect Continuous — 会一直持续到将来某一时刻的动作",
+      "description": "我们好像移动到将来，再回头计算：到那个日期，这个过程已经进行了多久（资历、时长）。",
+      "focusNote": "重点在到某一具体时刻，动作的“资历”有多长。",
+      "formula": "will have been + verb-ing",
+      "examples": [
+        {
+          "en": "By next year, I will have been living in Moscow for 10 years.",
+          "ru": "到明年，我在莫斯科就住满 10 年了。"
+        },
+        {
+          "en": "I will not have been working here long enough to get a bonus by July.",
+          "ru": "到 7 月，我在这里工作的时间还不够长，拿不到奖金。"
+        },
+        {
+          "en": "How long will you have been studying by the time you graduate?",
+          "ru": "到你毕业的时候，你将已经学了多久？"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 在“when/before/by the time”后用将来时",
+          "wrong": "❌ By the time I will arrive, she will have been waiting for an hour.",
+          "right": "✅ By the time I arrive, she will have been waiting for an hour",
+          "note": "在带“when”“before”“by the time”的分句里不用将来时（will），而用 Present Simple。"
+        },
+        {
+          "title": "错误 2 — 状态动词（Stative Verbs）",
+          "wrong": "❌ I will have been being a teacher for 20 years.",
+          "right": "✅ I will have been a teacher for 20 years.",
+          "note": "状态动词（be, know, have, etc.）从不用于 Continuous，改用 Future Perfect。"
+        },
+        {
+          "title": "错误 3 — 漏掉“been”",
+          "wrong": "❌ Next month they will have working together for a year.",
+          "right": "✅ Next month they will have been working together for a year.",
+          "note": "公式很长，“been”是这个结构里必不可少的“胶水”。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "什么时候用 Future Perfect Continuous",
+      "triggers": [
+        {
+          "text": "必备搭配：By...（到某个时间）+ for...（持续多长时间）；"
+        },
+        {
+          "text": "By the time...（到……的时候）；"
+        },
+        {
+          "text": "Next year / Next month..."
+        },
+        {
+          "text": "when/before/after"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "At 5 PM tomorrow, I will be working.",
+              "ru": "明天 5 点我会在工作。（只是明天某一具体时刻的过程。）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect Continuous",
+          "examples": [
+            {
+              "en": "By 5 PM tomorrow, I will have been working for 8 hours.",
+              "ru": "到明天下午 5 点，我就（已经）工作 8 个小时了。（重要的是到这个时间点过程持续了多久。）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "conditionals": {
+    "explain": {
+      "type": "explain",
+      "title": "Conditionals — 构建不同现实的条件句",
+      "description": "条件句由两部分组成：条件（If...）和结果。用哪种条件句，取决于情况有多真实。",
+      "focusNote": "0 类和 1 类：真实世界（事实和计划）。2 类和 3 类：想象世界（梦想和遗憾）。",
+      "formula": "If + Present Simple, will + V\nIf + Past Simple, would + V\nIf + Past Perfect, would have + V3",
+      "examples": [
+        {
+          "en": "If I have time, I will help you.",
+          "ru": "如果我有时间（很可能会有），我就帮你。"
+        },
+        {
+          "en": "If I had time, I would help you.",
+          "ru": "如果我现在有时间就好了（可惜没有，我忙得要命），我就会帮你。"
+        },
+        {
+          "en": "If I had had time, I would have helped you.",
+          "ru": "如果我当时有时间（可惜没有，所以我没帮上），我就会帮你了。"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — If 从句里用“will”（最常见！）",
+          "wrong": "❌ If it will rain, we won't go.",
+          "right": "✅ If it rains, we won't go.",
+          "note": "在英语中，条件本身就已经指向将来。在 If 后面直接用 will 是语法上的多余，要用 Present Simple。"
+        },
+        {
+          "title": "错误 2 — 混淆第 2 类和第 3 类",
+          "wrong": "❌ If I would be rich, I would buy a car.",
+          "right": "✅ If I were rich, I would buy a car.",
+          "note": "would 从不放在 If 从句里，它只出现在结果部分。条件部分用过去时（表示现在用 Past Simple，表示过去用 Past Perfect）。"
+        },
+        {
+          "title": "错误 3 — 第 3 类漏掉“have”",
+          "wrong": "❌ If I had known, I would bought it.",
+          "right": "✅ If I had known, I would have bought it.",
+          "note": "第 3 类是“重型武器”，结果部分的公式很长：would + have + V3。少了 have，结构就散架了。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "时态变化表与对比",
+      "triggers": [
+        {
+          "text": "If + Present Simple → will + V（将来真实 / 可能发生）"
+        },
+        {
+          "text": "If + Past Simple → would + V（现在不真实 / 梦想）"
+        },
+        {
+          "text": "If + Past Perfect → would have + V3（对过去的遗憾）"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "2nd Conditional (unreal now)",
+          "examples": [
+            {
+              "en": "If I spoke French, I would live in Paris.",
+              "ru": "如果我会说法语，我就会住在巴黎。（我现在不会说法语，住在这里。我们在幻想现在没有的东西。）"
+            }
+          ]
+        },
+        "right": {
+          "title": "3rd Conditional (unreal past)",
+          "examples": [
+            {
+              "en": "If I had spoken French, I would have moved to Paris.",
+              "ru": "如果我当时会说法语，我就搬去巴黎了。（我那时不会法语，所以没搬。我们在为已经发生的事遗憾。）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "passive-voice": {
+    "explain": {
+      "type": "explain",
+      "title": "Passive Voice — 动作施加“在”对象身上",
+      "description": "当我们不在乎是谁做了这个动作，或者对象本身比执行者更重要时，就用被动语态。",
+      "focusNote": "重点在发生了“什么”，而不是“谁”做的。",
+      "formula": "Subject + be (用相应的时态) + V3 (Past Participle)",
+      "examples": [
+        {
+          "en": "The house was built in 1990.",
+          "ru": "这栋房子建于 1990 年。（谁建的不重要，重要的是房子本身。）"
+        },
+        {
+          "en": "The emails are sent every morning.",
+          "ru": "邮件每天早上发出。"
+        },
+        {
+          "en": "New project will be finished soon.",
+          "ru": "新项目很快就会完成。"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 漏掉动词“be”",
+          "wrong": "❌ This book written by Orwell.",
+          "right": "✅ This book was written by Orwell.",
+          "note": "没有系动词“be”，这只是一堆单词。动词“be”表示时态（is/was/will be）。"
+        },
+        {
+          "title": "错误 2 — 动词形式错误",
+          "wrong": "❌ The window was broke.",
+          "right": "✅ The window was broken.",
+          "note": "被动语态里总是只用动词的第三种形式（V3）。"
+        },
+        {
+          "title": "错误 3 — 多余的 passive（不及物动词）",
+          "wrong": "❌ The accident was happened yesterday.",
+          "right": "✅ The accident happened yesterday.",
+          "note": "happen（发生）、arrive（到达）、sleep（睡觉）这类动词没有被动形式。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "被动语态中如何变换时态",
+      "triggers": [
+        {
+          "text": "Present Simple → am/is/are + V3 → The cake is eaten."
+        },
+        {
+          "text": "Past Simple → was/were + V3 → The cake was eaten."
+        },
+        {
+          "text": "Future Simple → will be + V3 → The cake will be eaten."
+        },
+        {
+          "text": "Present Continuous → am/is/are + being + V3 → The cake is being eaten now."
+        },
+        {
+          "text": "Past Continuous → was/were + being + V3 → The room was being cleaned when I arrived."
+        },
+        {
+          "text": "Present Perfect → have/has been + V3 → The cake has been eaten."
+        },
+        {
+          "text": "Past Perfect Passive → had been + V3 → The room had been cleaned before they came."
+        },
+        {
+          "text": "Future Perfect Passive → will have been + V3 → The work will have been done."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "—",
+          "examples": []
+        },
+        "right": {
+          "title": "—",
+          "examples": [],
+          "note": "如果想把 Future Continuous 或任何 Perfect Continuous 变成被动语态，会显得太笨重。这种情况下通常改用 Simple/Perfect，或者换一种说法。"
+        }
+      }
+    }
+  },
+  "modal-verbs": {
+    "explain": {
+      "type": "explain",
+      "title": "Modal Verbs — 改变动作“味道”的动词",
+      "description": "情态动词不随人称变化（he/she 后不加 -s），疑问句不需要助动词 do/does，后面总是接“光杆”不定式（不带 to 的动词原形）。",
+      "focusNote": "重点在功能：许可、命令、身体能力或可能性。",
+      "formula": "Subject + Modal Verb + V (infinitive without \"to\")",
+      "examples": [
+        {
+          "en": "I can swim.",
+          "ru": "我会游泳。（身体能力。）"
+        },
+        {
+          "en": "You should see a doctor.",
+          "ru": "你应该去看医生。（建议。）"
+        },
+        {
+          "en": "It might rain later.",
+          "ru": "待会儿可能会下雨。（可能性。）"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 情态动词后用“to”",
+          "wrong": "❌ I must to go now.",
+          "right": "✅ I must go now.",
+          "note": "大多数情态动词（must, can, should, may, will）后面绝不能加 to。例外是半情态动词，比如 have to 或 ought to。"
+        },
+        {
+          "title": "错误 2 — 第三人称加“-s”",
+          "wrong": "❌ He cans speak French.",
+          "right": "✅ He can speak French.",
+          "note": "情态动词没有词形变化。它们对所有代词都“冻结”成同一个样子：I can、You can、He can，形式始终不变。"
+        },
+        {
+          "title": "错误 3 — “Must not” vs “Don’t have to”",
+          "wrong": "❌ You mustn't wear a tie, but you can if you want.",
+          "right": "✅ You don't have to wear a tie, but you can if you want.",
+          "note": "Mustn't = 严格禁止（不行！危险！）。Don't have to = 没有必要（不是必须的，但想的话也可以）。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "时态变化表与对比",
+      "triggers": [
+        {
+          "text": "Ability: Can, Could."
+        },
+        {
+          "text": "Obligation: Must, Have to."
+        },
+        {
+          "text": "Advice: Should, Ought to, Had better."
+        },
+        {
+          "text": "Possibility: May, Might, Could."
+        },
+        {
+          "text": "Permission: Can, May, Could."
+        },
+        {
+          "text": "Prohibition: Mustn't."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Internal Obligation",
+          "examples": [
+            {
+              "en": "I must call my mom.",
+              "ru": "我必须给妈妈打电话。（这是我自己的意愿。我自己决定的，因为想她了，或者很久没打了。）"
+            }
+          ]
+        },
+        "right": {
+          "title": "External Obligation",
+          "examples": [
+            {
+              "en": "I have to call my client.",
+              "ru": "我得给客户打电话。（这是我的工作。有流程或约定。这不是我个人的意愿，而是义务。）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "reported-speech": {
+    "explain": {
+      "type": "explain",
+      "title": "Reported Speech — 不直接引用，用自己的话转述别人的话",
+      "description": "转述别人的话时，通常是在话说完之后。所以我们在时间上“退后一步”（Backshift）：现在变成过去，过去变成“过去的过去”（Past Perfect）。视角也会变化：“我”变成“他/她”，“这里”变成“那里”。",
+      "focusNote": "重点：转述的是意思，所以常常把时态往后退，并改变时间/地点的指示词。",
+      "formula": "Subject + said / told (+ object) + (that) + clause (时态后移)",
+      "examples": [
+        {
+          "en": "\"I am busy now.\" → He said (that) he was busy then.",
+          "ru": "“我现在很忙。”→ 他说他那时很忙。（Present Simple → Past Simple。now 变成了 then。）"
+        },
+        {
+          "en": "\"I will call you tomorrow.\" → She told me she would call me the next day.",
+          "ru": "“我明天给你打电话。”→ 她告诉我，她第二天会给我打电话。（Will → Would。tomorrow 变成了 the next day。）"
+        },
+        {
+          "en": "\"I bought a car.\" → He said he had bought a car.",
+          "ru": "“我买了一辆车。”→ 他说他买了一辆车。（Past Simple → Past Perfect，因为买车发生在谈话之前。）"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — Say vs Tell",
+          "wrong": "❌ He said me that he was tired.",
+          "right": "✅ He told me that he was tired. / He said that he was tired.",
+          "note": "tell 需要对象（对谁说？—— me, him, us）。不说明对谁说时用 say（或者加上 to：said to me）。"
+        },
+        {
+          "title": "错误 2 — 间接疑问句的语序",
+          "wrong": "❌ She asked where was I going.",
+          "right": "✅ She asked where I was going.",
+          "note": "在间接引语中，问句变成普通陈述句，语序变为正常语序（主语 + 谓语），助动词（do, does, did）消失。"
+        },
+        {
+          "title": "错误 3 — 没有改变指示词（Time markers）",
+          "wrong": "❌ He said he arrived yesterday.",
+          "right": "✅ He said he had arrived the day before.",
+          "note": "如果是过了一段时间才转述，“yesterday”（昨天）已经不适用了，要改成 the day before，并且常常要做 backshift。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "时态变化表与对比",
+      "triggers": [
+        {
+          "text": "Present Simple (do) → Past Simple (did)"
+        },
+        {
+          "text": "Present Continuous (am doing) → Past Continuous (was doing)"
+        },
+        {
+          "text": "Present Perfect (have done) → Past Perfect (had done)"
+        },
+        {
+          "text": "Past Simple (did) → Past Perfect (had done)"
+        },
+        {
+          "text": "Will → Would"
+        },
+        {
+          "text": "Can → Could"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Direct Speech",
+          "examples": [
+            {
+              "en": "Have you finished the report?",
+              "ru": "“你写完报告了吗？”（这是一个问句。语调是疑问的。动词在主语前面。我们处在对话发生的那一刻。）"
+            }
+          ]
+        },
+        "right": {
+          "title": "Reported Speech",
+          "examples": [
+            {
+              "en": "My boss asked if I had finished the report.",
+              "ru": "老板问我是否写完了报告。（这已经不是问句，而是转述“有人问过”这一事实。出现了“if”。时态往后退了：Have → Had。）"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "gerund-and-infinitive": {
+    "explain": {
+      "type": "explain",
+      "title": "Gerund & Infinitive — 充当“名词”的两种动词形式",
+      "description": "动名词（-ing）和不定式（to + V）都回答“做什么？”这个问题。选哪一个取决于它们前面是什么词。",
+      "focusNote": "动名词常被理解为过程或习惯性的动作。不定式常被理解为目的、具体的打算或将来的动作。",
+      "formula": "Gerund: V + -ing\nInfinitive: to + V",
+      "examples": [
+        {
+          "en": "I enjoy reading books.",
+          "ru": "我喜欢读书。（过程本身带来乐趣。）"
+        },
+        {
+          "en": "I decided to read this book.",
+          "ru": "我决定读这本书。（打算，将来的目标。）"
+        },
+        {
+          "en": "Smoking is bad for health.",
+          "ru": "吸烟有害健康。（动作充当主语时，多用动名词。）"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "错误 1 — 要求接动名词的动词后用了“to”",
+          "wrong": "❌ I finished to do my homework.",
+          "right": "✅ I finished doing my homework.",
+          "note": "finish（以及 avoid、suggest、enjoy）后面总是接动名词。这需要当作例外清单记住。"
+        },
+        {
+          "title": "错误 2 — 介词后用不定式",
+          "wrong": "❌ Thank you for to help me.",
+          "right": "✅ Thank you for helping me.",
+          "note": "记住黄金法则：任何介词（of, in, at, for, about, without）后面都只能接动名词。不定式和介词合不来。"
+        },
+        {
+          "title": "错误 3 — 搞混“look forward to”",
+          "wrong": "❌ I look forward to see you.",
+          "right": "✅ I look forward to seeing you.",
+          "note": "这里的 to 不是不定式的一部分，而是介词。我们已经知道：介词后面要接动名词。"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "时态变化表与对比",
+      "triggers": [
+        {
+          "text": "Gerund: avoid, imagine, keep, mind, suggest, finish, fancy, give up."
+        },
+        {
+          "text": "Infinitive: agree, decide, hope, learn, plan, promise, want, would like."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Gerund (-ing)",
+          "examples": [
+            {
+              "en": "I enjoy reading books.",
+              "ru": "我喜欢的是过程：把阅读当作一种活动。"
+            },
+            {
+              "en": "Thank you for helping me.",
+              "ru": "介词 for 后面要用动名词。"
+            }
+          ]
+        },
+        "right": {
+          "title": "Infinitive (to + V)",
+          "examples": [
+            {
+              "en": "I decided to read this book.",
+              "ru": "决定/目标：不定式常与打算有关。"
+            },
+            {
+              "en": "I want to learn English.",
+              "ru": "want 后面通常用 to + V。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1447 @@
+{
+  "present-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Simple — जो हमेशा या नियमित रूप से सच हो",
+      "description": "इसका उपयोग तब होता है जब हम तथ्यों, आदतों और दिनचर्या, स्थायी स्थितियों, और ऐसी बातों के बारे में बात करते हैं जो किसी खास पल से जुड़ी नहीं हैं",
+      "focusNote": "फ़ोकस “अभी” पर नहीं, बल्कि सामान्य सच्चाई / दोहराव पर है।",
+      "formula": "Subject + base verb (+ s / es)",
+      "examples": [
+        {
+          "en": "I work remotely.",
+          "ru": "मैं रिमोटली काम करता हूँ।"
+        },
+        {
+          "en": "I do not work on weekends.",
+          "ru": "मैं वीकेंड पर काम नहीं करता।"
+        },
+        {
+          "en": "Do you work remotely?",
+          "ru": "क्या आप रिमोटली काम करते हैं?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — तीसरे पुरुष में -s न लगाना",
+          "wrong": "❌ She play every day",
+          "right": "✅ She plays every day",
+          "note": "he / she / it वाले सकारात्मक वाक्यों में क्रिया के साथ हमेशा -s / -es लगता है।"
+        },
+        {
+          "title": "गलती 2 — सामान्य क्रिया के साथ am / is / are",
+          "wrong": "❌ I am work here",
+          "right": "✅ I work here",
+          "note": "Present Simple में to be का उपयोग नहीं होता, जब तक Continuous या passive न हो।"
+        },
+        {
+          "title": "गलती 3 — “now” के साथ उपयोग",
+          "wrong": "❌ I work now",
+          "right": "✅ I am working now",
+          "note": "अगर now / at the moment / right now है → तो यह लगभग हमेशा Continuous है, Simple नहीं।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Trigger & Contrast — Present Simple कब चाहिए",
+      "triggers": [
+        {
+          "text": "Present Simple डिफ़ॉल्ट काल है।"
+        },
+        {
+          "text": "अगर Continuous या Perfect लगाने की कोई वजह नहीं है — तो आप Simple में हैं।"
+        },
+        {
+          "text": "❌ अभी / अस्थायी → Present Continuous"
+        },
+        {
+          "text": "❌ भविष्य में कोई डेडलाइन है → Future Perfect / Simple"
+        },
+        {
+          "text": "❌ किसी पल तक का अनुभव / परिणाम है → Present Perfect"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "मैं घर से काम करता हूँ। (यह मेरी सामान्य स्थिति है)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home today.",
+              "ru": "आज मैं घर से काम कर रहा हूँ। (अस्थायी, अभी)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Continuous — अभी या मौजूदा समय में हो रही क्रिया",
+      "description": "इसका उपयोग तब होता है जब हम ठीक इसी पल हो रही क्रिया, किसी अस्थायी स्थिति, किसी बदलाव या ट्रेंड, या निकट भविष्य की योजना बनाई हुई क्रिया के बारे में बात करते हैं",
+      "focusNote": "फ़ोकस प्रक्रिया पर है, तथ्य या परिणाम पर नहीं।",
+      "formula": "Subject + am / is / are + verb-ing",
+      "examples": [
+        {
+          "en": "I am working from home today.",
+          "ru": "आज मैं घर से काम कर रहा हूँ।"
+        },
+        {
+          "en": "I am not working right now.",
+          "ru": "मैं अभी काम नहीं कर रहा हूँ।"
+        },
+        {
+          "en": "Are you working right now?",
+          "ru": "क्या आप अभी काम कर रहे हैं?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — तथ्य की जगह Present Continuous",
+          "wrong": "❌ I am working here for five years",
+          "right": "✅ I have been working here for five years",
+          "note": "वर्तमान पल तक की अवधि बताने के लिए Continuous का उपयोग नहीं होता।"
+        },
+        {
+          "title": "गलती 2 — अवस्था वाली क्रियाओं के साथ Continuous",
+          "wrong": "❌ She is liking the game",
+          "right": "✅ She likes the game",
+          "note": "Stative verbs आमतौर पर Continuous में इस्तेमाल नहीं होतीं।"
+        },
+        {
+          "title": "गलती 3 — अस्थायी अर्थ के बिना Continuous",
+          "wrong": "❌ I am working in marketing",
+          "right": "✅ I work in marketing",
+          "note": "अगर यह स्थायी जानकारी है → Present Simple"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Present Continuous कब चाहिए",
+      "triggers": [
+        {
+          "text": "now"
+        },
+        {
+          "text": "right now"
+        },
+        {
+          "text": "at the moment"
+        },
+        {
+          "text": "today (“अभी, अस्थायी रूप से” के अर्थ में)"
+        },
+        {
+          "text": "currently"
+        },
+        {
+          "text": "these days"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "मैं घर से काम करता हूँ। (आमतौर पर)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home this week.",
+              "ru": "इस हफ़्ते मैं घर से काम कर रहा हूँ। (अस्थायी)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect — अतीत की क्रिया जो वर्तमान से जुड़ी है",
+      "description": "इसका उपयोग तब होता है जब अभी का परिणाम मायने रखता है, जब हम अनुभव की बात करते हैं, जब क्रिया अतीत के किसी अनिश्चित पल में हुई, और जब समय की अवधि अभी खत्म नहीं हुई है",
+      "focusNote": "फ़ोकस इस पर नहीं कि कब, बल्कि इस पर है कि अभी इसका क्या मतलब है।",
+      "formula": "Subject + have / has + past participle (V3)",
+      "examples": [
+        {
+          "en": "I have finished the task.",
+          "ru": "मैंने काम पूरा कर लिया है। (परिणाम अभी मायने रखता है: काम तैयार है।)"
+        },
+        {
+          "en": "I have not finished the task yet",
+          "ru": "मैंने अभी तक काम पूरा नहीं किया है। (Yet बताता है कि परिणाम का इंतज़ार है।)"
+        },
+        {
+          "en": "Have you finished the task?",
+          "ru": "क्या आपने काम पूरा कर लिया है? (अभी तक के परिणाम के बारे में सवाल।)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — सटीक समय के साथ Present Perfect",
+          "wrong": "❌ I have finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "अगर अतीत का कोई खास पल बताया गया है → Past Simple।"
+        },
+        {
+          "title": "गलती 2 — परिणाम की जगह Past Simple",
+          "wrong": "❌ Did you finish the task?",
+          "right": "✅ Have you finished the task?",
+          "note": "Past Simple घटना के बारे में है। Present Perfect अभी की स्थिति के बारे में है।"
+        },
+        {
+          "title": "गलती 3 — क्रिया का गलत रूप",
+          "wrong": "❌ I have finish / I have finisheded",
+          "right": "✅ I have finished",
+          "note": "have / has के बाद — सिर्फ़ V3।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Present Perfect कब चाहिए",
+      "triggers": [
+        {
+          "text": "आप सटीक समय नहीं बताते"
+        },
+        {
+          "text": "परिणाम इसी समय मायने रखता है"
+        },
+        {
+          "text": "बात अनुभव की है (ever / never)"
+        },
+        {
+          "text": "अवधि अभी जारी है (today, this week)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I finished the task yesterday.",
+              "ru": "मैंने कल काम पूरा किया। (कब — यह मायने रखता है)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have finished the task.",
+              "ru": "मैंने काम पूरा कर लिया है। (परिणाम अभी मायने रखता है)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect Continuous — क्रिया जो अतीत में शुरू हुई और अभी भी चल रही है (या अभी-अभी खत्म हुई)",
+      "description": "इसका उपयोग तब होता है जब हमें वर्तमान पल से जुड़ी किसी प्रक्रिया की अवधि पर ज़ोर देना होता है।",
+      "focusNote": "फ़ोकस इस पर है कि कोई चीज़ कितनी देर से हो रही है, या किसी लंबी प्रक्रिया के दिखाई देने वाले परिणाम पर।",
+      "formula": "Subject + have / has + been + V-ing",
+      "examples": [
+        {
+          "en": "I have been waiting for you for two hours!",
+          "ru": "मैं दो घंटे से आपका इंतज़ार कर रहा हूँ! (और अब भी इंतज़ार कर रहा हूँ)।"
+        },
+        {
+          "en": "She has not been feeling well lately.",
+          "ru": "पिछले कुछ समय से उसकी तबीयत ठीक नहीं है।"
+        },
+        {
+          "en": "How long have you been learning English?",
+          "ru": "आप कितने समय से अंग्रेज़ी सीख रहे हैं?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — “कितने समय से” के लिए Present Continuous",
+          "wrong": "❌ I am living here for five years.",
+          "right": "✅ I have been living here for five years.",
+          "note": "अगर हम अवधि बताते हैं (कितने समय से?), तो सामान्य Present Continuous (am living) का उपयोग नहीं कर सकते।"
+        },
+        {
+          "title": "गलती 2 — Stative Verbs (अवस्था वाली क्रियाओं) के साथ उपयोग",
+          "wrong": "❌ I have been having this car since 2020",
+          "right": "✅ I have had this car since 2020.",
+          "note": "have (मालिक होने के अर्थ में), know, like, want जैसी क्रियाएँ Continuous के साथ नहीं चलतीं। बस Present Perfect का उपयोग करें।"
+        },
+        {
+          "title": "गलती 3 — have/has में गड़बड़ी",
+          "wrong": "❌ He have been working since morning.",
+          "right": "✅ He has been working since morning.",
+          "note": "याद रखें: he/she/it के साथ हम हमेशा has का उपयोग करते हैं।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Present Perfect Continuous कब चाहिए",
+      "triggers": [
+        {
+          "text": "for , since, all day, lately/recently"
+        },
+        {
+          "text": "How long?"
+        },
+        {
+          "text": "visible result in the present"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have read this book.",
+              "ru": "मैंने यह किताब पढ़ ली है। (परिणाम: मुझे कहानी पता है, मैंने इसे पूरा कर लिया)।"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect Continuous",
+          "examples": [
+            {
+              "en": "I have been reading this book all day.",
+              "ru": "मैं पूरे दिन से यह किताब पढ़ रहा हूँ। (ज़ोर प्रक्रिया पर: मैं अब भी पढ़ रहा हूँ या बहुत समय लगाने के बाद अभी-अभी इसे रखा है)।"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Simple — तथ्य या घटना जो अतीत में हुई और खत्म हो गई",
+      "description": "इसका उपयोग तब होता है जब हम अतीत की किसी पूरी हो चुकी क्रिया, किसी खास घटना, या घटनाओं के क्रम के बारे में बात करते हैं",
+      "focusNote": "फ़ोकस क्रिया के तथ्य पर है, न कि प्रक्रिया पर और न ही किसी पल तक के परिणाम पर।",
+      "formula": "Subject + V2 / V-ed",
+      "examples": [
+        {
+          "en": "I finished the task yesterday.",
+          "ru": "मैंने कल काम पूरा किया।"
+        },
+        {
+          "en": "I did not finish the task yesterday.",
+          "ru": "मैंने कल काम पूरा नहीं किया।"
+        },
+        {
+          "en": "Did you finish the task yesterday?",
+          "ru": "क्या आपने कल काम पूरा किया?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — दोहरा भूतकाल",
+          "wrong": "❌ I did finished the task",
+          "right": "✅ I did finish the task",
+          "note": "did के बाद क्रिया हमेशा मूल रूप में होती है।"
+        },
+        {
+          "title": "गलती 2 — प्रक्रिया की जगह Past Simple",
+          "wrong": "❌ I worked when you called",
+          "right": "✅ I was working when you called",
+          "note": "अगर यह मायने रखता है कि उस पल क्या हो रहा था, तो Past Continuous चाहिए।"
+        },
+        {
+          "title": "गलती 3 — किसी पल तक के परिणाम की जगह Past Simple",
+          "wrong": "❌ I finished the task before you arrived",
+          "right": "✅ I had finished the task before you arrived",
+          "note": "अगर यह मायने रखता है कि अतीत के किसी दूसरे पल तक क्रिया पूरी हो चुकी थी → Past Perfect।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — Past Simple कब सही है",
+      "triggers": [
+        {
+          "text": "क्रिया पूरी तरह अतीत में है"
+        },
+        {
+          "text": "घटना का तथ्य ही मायने रखता है"
+        },
+        {
+          "text": "आप कहानी कदम-दर-कदम सुना रहे हैं"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I watched a movie yesterday.",
+              "ru": "मैंने कल एक फ़िल्म देखी। (तथ्य)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was watching a movie when you called.",
+              "ru": "जब आपने फ़ोन किया, मैं फ़िल्म देख रहा था। (प्रक्रिया)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Continuous — अतीत के किसी खास पल में चल रही प्रक्रिया",
+      "description": "इसका उपयोग तब होता है जब हम ऐसी क्रिया की बात करते हैं जो अतीत के किसी निश्चित पल में चल रही थी।",
+      "focusNote": "फ़ोकस परिणाम पर नहीं, बल्कि इस पर है कि उस पल क्या हो रहा था। अक्सर इसका उपयोग किसी दूसरी क्रिया की पृष्ठभूमि के रूप में या किसी घटना की बजाय स्थिति का वर्णन करने के लिए होता है।",
+      "formula": "Subject + was / were + verb-ing",
+      "examples": [
+        {
+          "en": "She was playing the game when I called her.",
+          "ru": "जब मैंने उसे फ़ोन किया, वह गेम खेल रही थी।"
+        },
+        {
+          "en": "I was not working when you called.",
+          "ru": "जब आपने फ़ोन किया, मैं काम नहीं कर रहा था।"
+        },
+        {
+          "en": "Were you working when I texted you?",
+          "ru": "जब मैंने आपको मैसेज किया, क्या आप काम कर रहे थे?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — Past Simple से गड़बड़ी",
+          "wrong": "❌ I worked when he arrived",
+          "right": "✅ I was working when he arrived",
+          "note": "Past Simple — घटना। Past Continuous — पृष्ठभूमि / प्रक्रिया"
+        },
+        {
+          "title": "गलती 2 — किसी खास पल के बिना उपयोग",
+          "wrong": "❌ I was working yesterday",
+          "right": "✅ I worked yesterday",
+          "note": "Past Continuous किसी पल या संदर्भ के साथ बेहतर काम करता है, सिर्फ़ तारीख के साथ नहीं।"
+        },
+        {
+          "title": "गलती 3 — अवस्था वाली क्रिया का गलत उपयोग",
+          "wrong": "❌ I was knowing the answer",
+          "right": "✅ I knew the answer",
+          "note": "Stative verbs (know, like, believe, want) → लगभग कभी Continuous में इस्तेमाल नहीं होतीं।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Past Continuous कब चाहिए",
+      "triggers": [
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "at that moment"
+        },
+        {
+          "text": "at 7 p.m. yesterday"
+        },
+        {
+          "text": "as"
+        },
+        {
+          "text": "पृष्ठभूमि का वर्णन (music was playing, people were talking)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I answered the phone.",
+              "ru": "मैंने फ़ोन उठाया। (घटना)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was working when you called.",
+              "ru": "जब आपने फ़ोन किया, मैं काम कर रहा था। (फ़ोन आने के पल की प्रक्रिया)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect — क्रिया जो अतीत के किसी दूसरे पल से पहले हुई और पूरी हो गई",
+      "description": "इसका उपयोग तब होता है जब हम अतीत से पीछे की ओर देखते हैं, दिखाते हैं कि एक घटना दूसरी से पहले हुई, या अतीत की किसी स्थिति का कारण समझाते हैं",
+      "focusNote": "फ़ोकस प्रक्रिया पर नहीं, बल्कि पहले से मौजूद परिणाम पर है।",
+      "formula": "Subject + had + past participle (V3)",
+      "examples": [
+        {
+          "en": "I had finished the task before the meeting started.",
+          "ru": "मीटिंग शुरू होने से पहले मैंने काम पूरा कर लिया था। (काम दूसरी घटना से पहले पूरा हुआ।)"
+        },
+        {
+          "en": "I had not finished the task when the meeting started.",
+          "ru": "जब मीटिंग शुरू हुई, तब तक मैंने काम पूरा नहीं किया था।"
+        },
+        {
+          "en": "Had you finished the task before the meeting started?",
+          "ru": "क्या आपने मीटिंग शुरू होने से पहले काम पूरा कर लिया था?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — दूसरे पल के बिना Past Perfect",
+          "wrong": "❌ I had finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "Past Perfect को लगभग हमेशा अतीत के दो पलों की ज़रूरत होती है।"
+        },
+        {
+          "title": "गलती 2 — कारण की जगह Past Simple",
+          "wrong": "❌ I was late because I missed the bus",
+          "right": "✅ I was late because I had missed the bus",
+          "note": "अगर यह दिखाना ज़रूरी है कि कारण क्या था, तो Past Perfect ज़्यादा सटीक है।"
+        },
+        {
+          "title": "गलती 3 — दोहरा भूतकाल",
+          "wrong": "❌ I had did the task",
+          "right": "✅ I had done the task",
+          "note": "had के बाद — हमेशा V3।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Past Perfect कब चाहिए",
+      "triggers": [
+        {
+          "text": "अतीत में दो घटनाएँ हैं"
+        },
+        {
+          "text": "दिखाना है कि कौन-सी पहले हुई"
+        },
+        {
+          "text": "अतीत के किसी पल तक का परिणाम मायने रखता है"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I was late because I missed the bus.",
+              "ru": "मुझे देर हो गई क्योंकि मेरी बस छूट गई। (सिर्फ़ तथ्य)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "I was late because I had missed the bus.",
+              "ru": "मुझे देर हो गई क्योंकि मेरी बस पहले ही छूट चुकी थी। (कारण पर ज़ोर)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect Continuous — लंबी क्रिया जो अतीत के किसी निश्चित पल तक शुरू होकर चलती रही",
+      "description": "इसका उपयोग तब होता है जब हमें दिखाना होता है कि कोई क्रिया दूसरी घटना से पहले कितनी देर तक चली। अक्सर यह क्रिया या तो अब भी चल रही थी, या दिखाई देने वाले परिणाम के साथ अभी-अभी खत्म हुई थी।",
+      "focusNote": "मन का सूत्र: अतीत के पल X तक मैं कुछ समय से Y कर रहा था। फ़ोकस तथ्य पर नहीं, बल्कि प्रक्रिया और उसकी अवधि पर है।",
+      "formula": "Subject + had + been + V-ing",
+      "examples": [
+        {
+          "en": "I had been working for three hours before the meeting started.",
+          "ru": "मीटिंग शुरू होने से पहले मैं तीन घंटे से काम कर रहा था। (काम की प्रक्रिया की अवधि पर ज़ोर)।"
+        },
+        {
+          "en": "I had not been working long when the meeting started.",
+          "ru": "जब मीटिंग शुरू हुई, तब मुझे काम करते हुए ज़्यादा देर नहीं हुई थी।"
+        },
+        {
+          "en": "Had you been working long before the meeting started?",
+          "ru": "क्या मीटिंग शुरू होने से पहले आप काफ़ी देर से काम कर रहे थे?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — “been” या “-ing” भूल जाना",
+          "wrong": "❌ I had working there for years.",
+          "right": "✅ I had been working there for years.",
+          "note": "Continuous के लिए हमें दोनों चीज़ें चाहिए: been भी और -ing अंत भी।"
+        },
+        {
+          "title": "गलती 2 — Stative Verbs (अवस्था वाली क्रियाओं) के साथ उपयोग",
+          "wrong": "❌ I had been knowing him for a long time.",
+          "right": "✅ I had known him for a long time.",
+          "note": "know, love, want, believe जैसी क्रियाएँ Continuous में इस्तेमाल नहीं होतीं। अवधि होने पर भी सामान्य Past Perfect का उपयोग करें।"
+        },
+        {
+          "title": "गलती 3 — अतीत से संबंध न होना",
+          "wrong": "❌ I have been waiting for an hour before he came.",
+          "right": "✅ I had been waiting for an hour before he came.",
+          "note": "अगर संदर्भ बिंदु अतीत में है (came), तो इंतज़ार की “पूँछ” भी Past Perfect Continuous में होनी चाहिए, Present में नहीं।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Past Perfect Continuous कब चाहिए",
+      "triggers": [
+        {
+          "text": "अतीत में दो घटनाएँ हैं;"
+        },
+        {
+          "text": "उनमें से एक दूसरी के होने से पहले कुछ समय तक चली;"
+        },
+        {
+          "text": "अक्सर अवधि बताई जाती है: for (दौरान), since (से), all day।"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "He was tired because he had cleaned the house.",
+              "ru": "वह थका हुआ था क्योंकि उसने घर साफ़ कर दिया था। (परिणाम मायने रखता है: घर साफ़ है, काम खत्म)।"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect Continuous",
+          "examples": [
+            {
+              "en": "He was tired because he had been cleaning the house all morning.",
+              "ru": "वह थका हुआ था क्योंकि वह पूरी सुबह से घर साफ़ कर रहा था। (ज़ोर थका देने वाली प्रक्रिया पर, जो लंबे समय तक चली)।"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Simple — भविष्य के बारे में फ़ैसला, अनुमान या तथ्य",
+      "description": "इसका उपयोग तब होता है जब हम बोलते समय लिए गए फ़ैसले, किसी वादे, किसी अनुमान (राय, उम्मीद), या बिना योजना के भविष्य के किसी तथ्य के बारे में बात करते हैं।",
+      "focusNote": "फ़ोकस क्रिया के तथ्य पर है, न कि प्रक्रिया पर और न ही किसी पल तक के परिणाम पर।",
+      "formula": "Subject + will + base verb",
+      "examples": [
+        {
+          "en": "I will finish the task tomorrow.",
+          "ru": "मैं कल काम पूरा कर दूँगा।"
+        },
+        {
+          "en": "I will not finish the task today.",
+          "ru": "मैं आज काम पूरा नहीं करूँगा।"
+        },
+        {
+          "en": "Will you finish the task tomorrow?",
+          "ru": "क्या आप कल काम पूरा करेंगे?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — योजना की जगह Future Simple",
+          "wrong": "❌ I will meet him at 6 p.m.",
+          "right": "✅ I am meeting him at 6 p.m.",
+          "note": "Future Simple शेड्यूल और योजनाओं के लिए नहीं है।"
+        },
+        {
+          "title": "गलती 2 — if / when (future) में will",
+          "wrong": "❌ If you will finish the task, call me",
+          "right": "✅ If you finish the task, call me",
+          "note": "time / condition clauses में भविष्य Present Simple से बताया जाता है, will से नहीं।"
+        },
+        {
+          "title": "गलती 3 — किसी पल तक के परिणाम की जगह will",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "अगर कोई डेडलाइन है — तो Future Perfect के बारे में सोचें।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — Future Simple कब सही है",
+      "triggers": [
+        {
+          "text": "फ़ैसला अभी-अभी लिया गया है"
+        },
+        {
+          "text": "आप कोई वादा कर रहे हैं या प्रतिक्रिया दे रहे हैं"
+        },
+        {
+          "text": "यह अनुमान है, योजना नहीं"
+        },
+        {
+          "text": "प्रक्रिया या परिणाम पर कोई ज़ोर नहीं है"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will call you later.",
+              "ru": "मैं आपको बाद में फ़ोन करूँगा। (अचानक लिया गया फ़ैसला)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am calling you at 6 p.m.",
+              "ru": "मैं आपको शाम 6 बजे फ़ोन कर रहा हूँ। (पहले से तय)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Continuous — क्रिया जो भविष्य के किसी निश्चित पल में चल रही होगी",
+      "description": "हम भविष्य के किसी खास पल की प्रक्रिया का वर्णन करते हैं, तय की हुई पृष्ठभूमि की बात करते हैं, किसी की योजनाओं के बारे में विनम्रता से पूछते हैं, और परिणाम की बजाय व्यस्तता पर ज़ोर देते हैं",
+      "focusNote": "फ़ोकस प्रक्रिया पर है, तथ्य या परिणाम पर नहीं।",
+      "formula": "Subject + will be + verb-ing",
+      "examples": [
+        {
+          "en": "I will be working at 7 p.m.",
+          "ru": "शाम 7 बजे मैं काम कर रहा होऊँगा।"
+        },
+        {
+          "en": "I will not be working tomorrow evening.",
+          "ru": "कल शाम मैं काम नहीं कर रहा होऊँगा।"
+        },
+        {
+          "en": "Will you be working at 7 p.m.?",
+          "ru": "क्या शाम 7 बजे आप काम कर रहे होंगे?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — फ़ैसले की जगह Future Continuous",
+          "wrong": "❌ I will be calling him now",
+          "right": "✅ I will call him now",
+          "note": "अचानक लिया गया फ़ैसला → Future Simple, Continuous नहीं।"
+        },
+        {
+          "title": "गलती 2 — परिणाम की जगह Future Continuous",
+          "wrong": "❌ I will be finishing the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "अगर डेडलाइन है और परिणाम मायने रखता है → Future Perfect"
+        },
+        {
+          "title": "गलती 3 — भविष्य के पल के बिना Future Continuous",
+          "wrong": "❌ I will be working",
+          "right": "✅ I will work / I will be working tomorrow evening",
+          "note": "Future Continuous को लगभग हमेशा समय के संकेत की ज़रूरत होती है।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Future Continuous कब चाहिए",
+      "triggers": [
+        {
+          "text": "at 5 p.m. tomorrow"
+        },
+        {
+          "text": "this time tomorrow"
+        },
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "during the meeting"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will work tomorrow evening.",
+              "ru": "मैं कल शाम काम करूँगा। (तथ्य / फ़ैसला)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "I will be working tomorrow evening.",
+              "ru": "कल शाम मैं काम कर रहा होऊँगा। (प्रक्रिया, व्यस्तता)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect — भविष्य के किसी पल तक पूरा हो जाना",
+      "description": "इसका उपयोग तब होता है जब क्रिया भविष्य के किसी निश्चित पल तक पूरी तरह खत्म हो चुकी होगी।",
+      "focusNote": "मन में भविष्य से पीछे की ओर, पहले से तैयार परिणाम को देखें। ज़रूरी यह नहीं कि मैं कब करूँगा, बल्कि यह कि सोमवार तक परिणाम तैयार होगा। भविष्य में एक बिंदु है — उस तक क्रिया पूरी हो चुकी है।",
+      "formula": "Subject + will have + past participle (V3)",
+      "examples": [
+        {
+          "en": "She will have completed the level by tonight",
+          "ru": "आज रात तक वह लेवल पूरा कर चुकी होगी।"
+        },
+        {
+          "en": "We will not have finished the migration by Friday.",
+          "ru": "शुक्रवार तक हम माइग्रेशन पूरा नहीं कर पाए होंगे।"
+        },
+        {
+          "en": "Will you have prepared everything by 6 p.m.?",
+          "ru": "क्या शाम 6 बजे तक आप सब कुछ तैयार कर चुके होंगे?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — Future Simple से गड़बड़ी",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "by tomorrow = डेडलाइन → उस पल तक परिणाम चाहिए।"
+        },
+        {
+          "title": "गलती 2 — क्रिया का गलत रूप",
+          "wrong": "❌ will have finish",
+          "right": "✅ will have finished",
+          "note": "have के बाद — तीसरा रूप, न मूल रूप और न Past Simple।"
+        },
+        {
+          "title": "गलती 3 — भविष्य के बिंदु के बिना उपयोग",
+          "wrong": "❌ I will have finished the task",
+          "right": "✅ I will finish the task",
+          "note": "by / before / when / time के बिना Future Perfect की ज़्यादातर ज़रूरत नहीं होती।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Future Perfect कब चाहिए",
+      "triggers": [
+        {
+          "text": "by (by Monday, by 2030)"
+        },
+        {
+          "text": "before"
+        },
+        {
+          "text": "by the time"
+        },
+        {
+          "text": "when (भविष्य के पल के अर्थ में)"
+        },
+        {
+          "text": "in two hours (अगर बात डेडलाइन की है, प्रक्रिया की नहीं)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will finish the design tomorrow.",
+              "ru": "मैं कल डिज़ाइन पूरा करूँगा। (फ़ोकस क्रिया पर)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect",
+          "examples": [
+            {
+              "en": "I will have finished the design by tomorrow morning.",
+              "ru": "कल सुबह तक डिज़ाइन तैयार हो चुका होगा। (फ़ोकस परिणाम पर)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect Continuous — क्रिया जो भविष्य के किसी निश्चित पल तक चलती रहेगी",
+      "description": "हम मानो भविष्य में पहुँचते हैं, पीछे मुड़कर देखते हैं और गिनते हैं कि उस तारीख तक प्रक्रिया कितने समय (अनुभव, अवधि) से चल रही है।",
+      "focusNote": "फ़ोकस किसी खास पल तक क्रिया के “कुल समय” पर है।",
+      "formula": "will have been + verb-ing",
+      "examples": [
+        {
+          "en": "By next year, I will have been living in Moscow for 10 years.",
+          "ru": "अगले साल तक मुझे मॉस्को में रहते हुए 10 साल हो (पूरे हो) जाएँगे।"
+        },
+        {
+          "en": "I will not have been working here long enough to get a bonus by July.",
+          "ru": "जुलाई तक मुझे यहाँ काम करते हुए इतना समय नहीं हुआ होगा कि बोनस मिल सके।"
+        },
+        {
+          "en": "How long will you have been studying by the time you graduate?",
+          "ru": "डिग्री मिलने तक आपको पढ़ाई करते हुए कितना समय हो चुका होगा?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — “when/before/by the time” के बाद Future का उपयोग",
+          "wrong": "❌ By the time I will arrive, she will have been waiting for an hour.",
+          "right": "✅ By the time I arrive, she will have been waiting for an hour",
+          "note": "वाक्य के जिन हिस्सों में “when”, “before”, “by the time” हो, वहाँ भविष्य काल (will) नहीं लगता। हम Present Simple का उपयोग करते हैं।"
+        },
+        {
+          "title": "गलती 2 — अवस्था वाली क्रियाएँ (Stative Verbs)",
+          "wrong": "❌ I will have been being a teacher for 20 years.",
+          "right": "✅ I will have been a teacher for 20 years.",
+          "note": "अवस्था वाली क्रियाएँ (be, know, have, etc.) कभी Continuous में इस्तेमाल नहीं होतीं। इसकी जगह Future Perfect लें।"
+        },
+        {
+          "title": "गलती 3 — “been” छोड़ देना",
+          "wrong": "❌ Next month they will have working together for a year.",
+          "right": "✅ Next month they will have been working together for a year.",
+          "note": "सूत्र लंबा है, और “been” इस संरचना का ज़रूरी “गोंद” है।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Future Perfect Continuous कब चाहिए",
+      "triggers": [
+        {
+          "text": "ज़रूरी जोड़ी: By... (किसी समय तक) + for... (किसी अवधि के दौरान);"
+        },
+        {
+          "text": "By the time... (जब तक...);"
+        },
+        {
+          "text": "Next year / Next month..."
+        },
+        {
+          "text": "when/before/after"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "At 5 PM tomorrow, I will be working.",
+              "ru": "कल 5 बजे मैं काम कर रहा होऊँगा। (कल के एक खास पल की बस एक प्रक्रिया)।"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect Continuous",
+          "examples": [
+            {
+              "en": "By 5 PM tomorrow, I will have been working for 8 hours.",
+              "ru": "कल शाम 5 बजे तक मुझे काम करते हुए (पूरे) 8 घंटे हो चुके होंगे। (हमारे लिए इस बिंदु तक प्रक्रिया की अवधि मायने रखती है)।"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "conditionals": {
+    "explain": {
+      "type": "explain",
+      "title": "Conditionals — शर्तें जो अलग-अलग वास्तविकताएँ बनाती हैं",
+      "description": "शर्त वाले वाक्य दो हिस्सों से बना एक ढाँचा हैं: शर्त (If...) और परिणाम। शर्त का प्रकार इस पर निर्भर करता है कि स्थिति कितनी वास्तविक है।",
+      "focusNote": "टाइप 0 और 1: वास्तविक दुनिया (तथ्य और योजनाएँ)। टाइप 2 और 3: काल्पनिक दुनिया (सपने और पछतावे)।",
+      "formula": "If + Present Simple, will + V\nIf + Past Simple, would + V\nIf + Past Perfect, would have + V3",
+      "examples": [
+        {
+          "en": "If I have time, I will help you.",
+          "ru": "अगर मेरे पास समय होगा — और शायद होगा — तो मैं मदद करूँगा"
+        },
+        {
+          "en": "If I had time, I would help you.",
+          "ru": "अगर अभी मेरे पास समय होता — लेकिन नहीं है, मैं बहुत व्यस्त हूँ"
+        },
+        {
+          "en": "If I had had time, I would have helped you.",
+          "ru": "अगर तब, अतीत में, मेरे पास समय होता — लेकिन नहीं था, और मैंने मदद नहीं की"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — IF वाले हिस्से में “Will” (सबसे आम!)",
+          "wrong": "❌ If it will rain, we won't go.",
+          "right": "✅ If it rains, we won't go.",
+          "note": "अंग्रेज़ी में शर्त अपने आप में ही भविष्य की ओर इशारा करती है। If के ठीक बाद will लगाना व्याकरण की दृष्टि से फ़ालतू है। हम Present Simple का उपयोग करते हैं।"
+        },
+        {
+          "title": "गलती 2 — टाइप 2 और टाइप 3 में गड़बड़ी",
+          "wrong": "❌ If I would be rich, I would buy a car.",
+          "right": "✅ If I were rich, I would buy a car.",
+          "note": "Would कभी If वाले हिस्से में नहीं आता। यह सिर्फ़ परिणाम वाले हिस्से में रहता है। शर्त के लिए हम भूतकाल का उपयोग करते हैं (वर्तमान के लिए Past Simple या अतीत के लिए Past Perfect)।"
+        },
+        {
+          "title": "गलती 3 — टाइप 3 में “have” भूल जाना",
+          "wrong": "❌ If I had known, I would bought it.",
+          "right": "✅ If I had known, I would have bought it.",
+          "note": "टाइप 3 “भारी तोपखाना” है। परिणाम का सूत्र लंबा है: would + have + V3। have के बिना संरचना बिखर जाती है।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "बदलावों की तालिका और तुलना",
+      "triggers": [
+        {
+          "text": "If + Present Simple → will + V (भविष्य में वास्तविक/संभावित)"
+        },
+        {
+          "text": "If + Past Simple → would + V (अभी अवास्तविक / सपना)"
+        },
+        {
+          "text": "If + Past Perfect → would have + V3 (अतीत पर पछतावा)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "2nd Conditional (unreal now)",
+          "examples": [
+            {
+              "en": "If I spoke French, I would live in Paris.",
+              "ru": "मैं अभी फ़्रेंच नहीं बोलता और यहीं रहता हूँ। (हम उसका सपना देखते हैं जो अभी नहीं है)"
+            }
+          ]
+        },
+        "right": {
+          "title": "3rd Conditional (unreal past)",
+          "examples": [
+            {
+              "en": "If I had spoken French, I would have moved to Paris.",
+              "ru": "तब मुझे फ़्रेंच नहीं आती थी, इसलिए मैं वहाँ नहीं गया। (हम उस पर पछताते हैं जो हो चुका है)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "passive-voice": {
+    "explain": {
+      "type": "explain",
+      "title": "Passive Voice — जब क्रिया वस्तु पर की जाती है",
+      "description": "हम passive का उपयोग तब करते हैं जब यह मायने नहीं रखता कि क्रिया किसने की, या जब वस्तु खुद करने वाले से ज़्यादा महत्वपूर्ण होती है।",
+      "focusNote": "फ़ोकस इस पर है कि क्या हुआ, न कि किसने किया।",
+      "formula": "Subject + be (सही काल में) + V3 (Past Participle)",
+      "examples": [
+        {
+          "en": "The house was built in 1990.",
+          "ru": "घर 1990 में बनाया गया था। (किसने — यह मायने नहीं रखता, घर ही मायने रखता है)।"
+        },
+        {
+          "en": "The emails are sent every morning.",
+          "ru": "ईमेल हर सुबह भेजे जाते हैं।"
+        },
+        {
+          "en": "New project will be finished soon.",
+          "ru": "नया प्रोजेक्ट जल्द ही पूरा कर लिया जाएगा।"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — क्रिया “be” छोड़ देना",
+          "wrong": "❌ This book written by Orwell.",
+          "right": "✅ This book was written by Orwell.",
+          "note": "जोड़ने वाली क्रिया “be” के बिना यह बस शब्दों का ढेर है। क्रिया “be” काल बताती है (is/was/will be)।"
+        },
+        {
+          "title": "गलती 2 — क्रिया का गलत रूप",
+          "wrong": "❌ The window was broke.",
+          "right": "✅ The window was broken.",
+          "note": "Passive voice में हमेशा सिर्फ़ क्रिया का तीसरा रूप (V3) इस्तेमाल होता है।"
+        },
+        {
+          "title": "गलती 3 — फ़ालतू passive (अकर्मक क्रियाओं के साथ)",
+          "wrong": "❌ The accident was happened yesterday.",
+          "right": "✅ The accident happened yesterday.",
+          "note": "happen (होना), arrive (पहुँचना), sleep (सोना) जैसी क्रियाओं का passive रूप नहीं होता।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Passive में काल कैसे बदलें",
+      "triggers": [
+        {
+          "text": "Present Simple → am/is/are + V3 → The cake is eaten."
+        },
+        {
+          "text": "Past Simple → was/were + V3 → The cake was eaten."
+        },
+        {
+          "text": "Future Simple → will be + V3 → The cake will be eaten."
+        },
+        {
+          "text": "Present Continuous → am/is/are + being + V3 → The cake is being eaten now."
+        },
+        {
+          "text": "Past Continuous → was/were + being + V3 → The room was being cleaned when I arrived."
+        },
+        {
+          "text": "Present Perfect → have/has been + V3 → The cake has been eaten."
+        },
+        {
+          "text": "Past Perfect Passive → had been + V3 → The room had been cleaned before they came."
+        },
+        {
+          "text": "Future Perfect Passive → will have been + V3 → The work will have been done."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "—",
+          "examples": []
+        },
+        "right": {
+          "title": "—",
+          "examples": [],
+          "note": "अगर आप Future Continuous या किसी भी Perfect Continuous को passive में बदलने की कोशिश करेंगे, तो वाक्य बहुत भारी हो जाएगा। ऐसे मामलों में आमतौर पर Simple/Perfect चुना जाता है या वाक्य को दूसरे तरीके से कहा जाता है।"
+        }
+      }
+    }
+  },
+  "modal-verbs": {
+    "explain": {
+      "type": "explain",
+      "title": "Modal Verbs — क्रियाएँ जो क्रिया का “स्वाद” बदल देती हैं",
+      "description": "Modal verbs पुरुष के अनुसार नहीं बदलतीं (he/she के साथ कोई -s नहीं), सवाल के लिए उन्हें सहायक क्रिया do/does की ज़रूरत नहीं होती, और उनके बाद हमेशा “खाली” infinitive (बिना to वाली क्रिया) आता है।",
+      "focusNote": "फ़ोकस काम पर है: अनुमति, आदेश, शारीरिक क्षमता या संभावना।",
+      "formula": "Subject + Modal Verb + V (infinitive without \"to\")",
+      "examples": [
+        {
+          "en": "I can swim.",
+          "ru": "मैं तैर सकता हूँ। (शारीरिक क्षमता)।"
+        },
+        {
+          "en": "You should see a doctor.",
+          "ru": "आपको डॉक्टर को दिखाना चाहिए। (सलाह)।"
+        },
+        {
+          "en": "It might rain later.",
+          "ru": "शायद बाद में बारिश हो। (संभावना)।"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — modal verb के बाद “to” लगाना",
+          "wrong": "❌ I must to go now.",
+          "right": "✅ I must go now.",
+          "note": "ज़्यादातर modal verbs (must, can, should, may, will) के बाद to मना है। अपवाद हैं have to या ought to जैसी semi-modal क्रियाएँ।"
+        },
+        {
+          "title": "गलती 2 — तीसरे पुरुष में “-s” लगाना",
+          "wrong": "❌ He cans speak French.",
+          "right": "✅ He can speak French.",
+          "note": "Modal verbs के अलग-अलग रूप नहीं होते। वे सभी सर्वनामों के लिए एक ही रूप में “जमी” हुई हैं: I can, You can, He can — रूप हमेशा एक जैसा।"
+        },
+        {
+          "title": "गलती 3 — “Must not” vs “Don’t have to”",
+          "wrong": "❌ You mustn't wear a tie, but you can if you want.",
+          "right": "✅ You don't have to wear a tie, but you can if you want.",
+          "note": "Mustn't = सख़्त मनाही (नहीं कर सकते! खतरनाक है!)। Don't have to = ज़रूरत नहीं (ज़रूरी नहीं, लेकिन चाहें तो कर सकते हैं)।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "बदलावों की तालिका और तुलना",
+      "triggers": [
+        {
+          "text": "Ability: Can, Could."
+        },
+        {
+          "text": "Obligation: Must, Have to."
+        },
+        {
+          "text": "Advice: Should, Ought to, Had better."
+        },
+        {
+          "text": "Possibility: May, Might, Could."
+        },
+        {
+          "text": "Permission: Can, May, Could."
+        },
+        {
+          "text": "Prohibition: Mustn't."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Internal Obligation",
+          "examples": [
+            {
+              "en": "I must call my mom.",
+              "ru": "मुझे माँ को फ़ोन करना चाहिए। (यह मेरी अपनी इच्छा है। मैंने खुद तय किया, क्योंकि मुझे उनकी याद आ रही है या काफ़ी समय से फ़ोन नहीं किया)।"
+            }
+          ]
+        },
+        "right": {
+          "title": "External Obligation",
+          "examples": [
+            {
+              "en": "I have to call my client.",
+              "ru": "मुझे अपने क्लाइंट को फ़ोन करना है। (यह मेरा काम है। कोई नियम या समझौता है। यह मेरी अपनी इच्छा नहीं, बल्कि ज़िम्मेदारी है)।"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "reported-speech": {
+    "explain": {
+      "type": "explain",
+      "title": "Reported Speech — किसी और की बात उद्धरण के बिना बताना (अपने शब्दों में)",
+      "description": "जब हम किसी की बात दोहराते हैं, तो आमतौर पर वह बात कहे जाने के बाद ऐसा करते हैं। इसलिए हम समय में “एक कदम पीछे” जाते हैं (Backshift): वर्तमान भूतकाल बन जाता है, और भूतकाल “पूर्ण भूतकाल” (Past Perfect) बन जाता है। नज़रिया भी बदलता है: “मैं” “वह” बन जाता है, और “यहाँ” “वहाँ” बन जाता है।",
+      "focusNote": "फ़ोकस: हम मतलब दोहराते हैं, इसलिए अक्सर काल को पीछे खिसकाते हैं और समय/जगह के संकेत बदलते हैं।",
+      "formula": "Subject + said / told (+ object) + (that) + clause (काल एक कदम पीछे)",
+      "examples": [
+        {
+          "en": "\"I am busy now.\" → He said (that) he was busy then.",
+          "ru": "“मैं अभी व्यस्त हूँ।” → उसने कहा कि वह उस समय व्यस्त था। (Present Simple → Past Simple। Now बदलकर then हो गया)।"
+        },
+        {
+          "en": "\"I will call you tomorrow.\" → She told me she would call me the next day.",
+          "ru": "“मैं आपको कल फ़ोन करूँगी।” → उसने मुझसे कहा कि वह अगले दिन फ़ोन करेगी। (Will → Would। Tomorrow बदलकर the next day हो गया)।"
+        },
+        {
+          "en": "\"I bought a car.\" → He said he had bought a car.",
+          "ru": "“मैंने एक कार खरीदी।” → उसने कहा कि उसने एक कार खरीदी थी। (Past Simple → Past Perfect, क्योंकि खरीदारी बातचीत से पहले हुई थी)।"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — Say vs Tell",
+          "wrong": "❌ He said me that he was tired.",
+          "right": "✅ He told me that he was tired. / He said that he was tired.",
+          "note": "Tell के साथ सुनने वाला चाहिए (किससे कहा? — me, him, us)। Say का उपयोग तब होता है जब हम यह नहीं बताते कि किससे कहा गया (या to जोड़ते हैं: said to me)।"
+        },
+        {
+          "title": "गलती 2 — अप्रत्यक्ष सवाल में शब्दों का क्रम",
+          "wrong": "❌ She asked where was I going.",
+          "right": "✅ She asked where I was going.",
+          "note": "अप्रत्यक्ष कथन में सवाल एक सामान्य कथन बन जाता है। शब्दों का क्रम सीधा हो जाता है (कर्ता + क्रिया)। सहायक क्रियाएँ (do, does, did) गायब हो जाती हैं।"
+        },
+        {
+          "title": "गलती 3 — संकेत न बदलना (Time markers)",
+          "wrong": "❌ He said he arrived yesterday.",
+          "right": "✅ He said he had arrived the day before.",
+          "note": "अगर हम कुछ समय बाद बात दोहराते हैं, तो “yesterday” (कल) अब सही नहीं — इसे the day before में बदलते हैं और अक्सर backshift भी करते हैं।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "बदलावों की तालिका और तुलना",
+      "triggers": [
+        {
+          "text": "Present Simple (do) → Past Simple (did)"
+        },
+        {
+          "text": "Present Continuous (am doing) → Past Continuous (was doing)"
+        },
+        {
+          "text": "Present Perfect (have done) → Past Perfect (had done)"
+        },
+        {
+          "text": "Past Simple (did) → Past Perfect (had done)"
+        },
+        {
+          "text": "Will → Would"
+        },
+        {
+          "text": "Can → Could"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Direct Speech",
+          "examples": [
+            {
+              "en": "Have you finished the report?",
+              "ru": "“क्या आपने रिपोर्ट पूरी कर ली?” (यह एक सवाल है। लहजा सवाल वाला है। क्रिया कर्ता से पहले आती है। हम बातचीत के पल में हैं)।"
+            }
+          ]
+        },
+        "right": {
+          "title": "Reported Speech",
+          "examples": [
+            {
+              "en": "My boss asked if I had finished the report.",
+              "ru": "मेरे बॉस ने पूछा कि क्या मैंने रिपोर्ट पूरी कर ली थी। (यह अब सवाल नहीं, बल्कि सवाल पूछे जाने के तथ्य का बयान है। “if” आ जाता है। काल पीछे खिसक गया: Have → Had)।"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "gerund-and-infinitive": {
+    "explain": {
+      "type": "explain",
+      "title": "Gerund & Infinitive — “संज्ञा” की भूमिका में क्रिया के दो रूप",
+      "description": "Gerund (-ing) और Infinitive (to + V) दोनों “क्या करना?” सवाल का जवाब देते हैं। चुनाव इस पर निर्भर करता है कि उनसे पहले कौन-सा शब्द है।",
+      "focusNote": "Gerund को अक्सर प्रक्रिया या आदत वाली क्रिया के रूप में समझा जाता है। Infinitive को अक्सर लक्ष्य, ठोस इरादे या भविष्य की क्रिया के रूप में समझा जाता है।",
+      "formula": "Gerund: V + -ing\nInfinitive: to + V",
+      "examples": [
+        {
+          "en": "I enjoy reading books.",
+          "ru": "मुझे किताबें पढ़ने में मज़ा आता है। (प्रक्रिया आनंद देती है)।"
+        },
+        {
+          "en": "I decided to read this book.",
+          "ru": "मैंने यह किताब पढ़ने का फ़ैसला किया। (इरादा, भविष्य का लक्ष्य)।"
+        },
+        {
+          "en": "Smoking is bad for health.",
+          "ru": "धूम्रपान सेहत के लिए हानिकारक है। (कर्ता की भूमिका में क्रिया — ज़्यादातर gerund)।"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "गलती 1 — gerund माँगने वाली क्रियाओं के बाद “To”",
+          "wrong": "❌ I finished to do my homework.",
+          "right": "✅ I finished doing my homework.",
+          "note": "finish क्रिया (और avoid, suggest, enjoy) के बाद हमेशा gerund आता है। इसे बस अपवादों की सूची की तरह याद कर लें।"
+        },
+        {
+          "title": "गलती 2 — prepositions के बाद infinitive का उपयोग",
+          "wrong": "❌ Thank you for to help me.",
+          "right": "✅ Thank you for helping me.",
+          "note": "सुनहरा नियम याद रखें: किसी भी preposition (of, in, at, for, about, without) के बाद हमेशा सिर्फ़ gerund आता है। Infinitive की prepositions से नहीं बनती।"
+        },
+        {
+          "title": "गलती 3 — “look forward to” वाक्यांश में गड़बड़ी",
+          "wrong": "❌ I look forward to see you.",
+          "right": "✅ I look forward to seeing you.",
+          "note": "यहाँ to infinitive का हिस्सा नहीं, बल्कि preposition है। और हम जानते हैं: preposition के बाद gerund चाहिए।"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "बदलावों की तालिका और तुलना",
+      "triggers": [
+        {
+          "text": "Gerund: avoid, imagine, keep, mind, suggest, finish, fancy, give up."
+        },
+        {
+          "text": "Infinitive: agree, decide, hope, learn, plan, promise, want, would like."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Gerund (-ing)",
+          "examples": [
+            {
+              "en": "I enjoy reading books.",
+              "ru": "मुझे प्रक्रिया पसंद है: पढ़ना एक गतिविधि के रूप में।"
+            },
+            {
+              "en": "Thank you for helping me.",
+              "ru": "preposition for के बाद gerund चाहिए।"
+            }
+          ]
+        },
+        "right": {
+          "title": "Infinitive (to + V)",
+          "examples": [
+            {
+              "en": "I decided to read this book.",
+              "ru": "फ़ैसला/लक्ष्य: infinitive अक्सर इरादे के बारे में होता है।"
+            },
+            {
+              "en": "I want to learn English.",
+              "ru": "want के बाद आमतौर पर to + V आता है।"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1447 @@
+{
+  "present-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Simple — what is always or regularly true",
+      "description": "Used when we talk about facts, habits and routines, permanent states, things that are not tied to a specific moment",
+      "focusNote": "The focus is not on “now”, but on a general truth / repetition.",
+      "formula": "Subject + base verb (+ s / es)",
+      "examples": [
+        {
+          "en": "I work remotely.",
+          "ru": "I work from home (as a rule)."
+        },
+        {
+          "en": "I do not work on weekends.",
+          "ru": "Weekends are my days off."
+        },
+        {
+          "en": "Do you work remotely?",
+          "ru": "Is remote work your usual setup?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — missing -s in the 3rd person",
+          "wrong": "❌ She play every day",
+          "right": "✅ She plays every day",
+          "note": "In statements with he / she / it, the verb always takes -s / -es."
+        },
+        {
+          "title": "Mistake 2 — am / is / are with a regular verb",
+          "wrong": "❌ I am work here",
+          "right": "✅ I work here",
+          "note": "Present Simple doesn’t use to be unless it’s Continuous or passive."
+        },
+        {
+          "title": "Mistake 3 — using it with “now”",
+          "wrong": "❌ I work now",
+          "right": "✅ I am working now",
+          "note": "If there’s now / at the moment / right now → it’s almost always Continuous, not Simple."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Trigger & Contrast — when you need Present Simple",
+      "triggers": [
+        {
+          "text": "Present Simple is the default tense."
+        },
+        {
+          "text": "If there’s no reason to switch to Continuous or Perfect — you’re in Simple."
+        },
+        {
+          "text": "❌ Now / temporary → Present Continuous"
+        },
+        {
+          "text": "❌ A deadline in the future → Future Perfect / Simple"
+        },
+        {
+          "text": "❌ Experience / result by a certain point → Present Perfect"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "I work from home. (this is my usual situation)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home today.",
+              "ru": "Today I’m working from home. (temporary, right now)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Continuous — an action happening now or in the current period",
+      "description": "Used when we talk about an action right now, a temporary situation, a change or trend, a planned action in the near future",
+      "focusNote": "The focus is on the process, not the fact or the result.",
+      "formula": "Subject + am / is / are + verb-ing",
+      "examples": [
+        {
+          "en": "I am working from home today.",
+          "ru": "Just for today, I’m working from home."
+        },
+        {
+          "en": "I am not working right now.",
+          "ru": "At this moment I’m not at work."
+        },
+        {
+          "en": "Are you working right now?",
+          "ru": "Are you busy working at the moment?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — Present Continuous instead of a fact",
+          "wrong": "❌ I am working here for five years",
+          "right": "✅ I have been working here for five years",
+          "note": "Continuous isn’t used for a duration up to the present moment."
+        },
+        {
+          "title": "Mistake 2 — Continuous with state verbs",
+          "wrong": "❌ She is liking the game",
+          "right": "✅ She likes the game",
+          "note": "Stative verbs are usually not used in Continuous."
+        },
+        {
+          "title": "Mistake 3 — Continuous without a temporary meaning",
+          "wrong": "❌ I am working in marketing",
+          "right": "✅ I work in marketing",
+          "note": "If it’s permanent information → Present Simple"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "When you need Present Continuous",
+      "triggers": [
+        {
+          "text": "now"
+        },
+        {
+          "text": "right now"
+        },
+        {
+          "text": "at the moment"
+        },
+        {
+          "text": "today (meaning “now, temporarily”)"
+        },
+        {
+          "text": "currently"
+        },
+        {
+          "text": "these days"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "I work from home. (usually)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home this week.",
+              "ru": "This week I’m working from home. (temporary)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect — a past action connected to the present",
+      "description": "Used when the result matters now, when we talk about experience, when the action happened at an unspecified moment in the past, when the time period isn’t over yet",
+      "focusNote": "The focus is not on when, but on what it means now.",
+      "formula": "Subject + have / has + past participle (V3)",
+      "examples": [
+        {
+          "en": "I have finished the task.",
+          "ru": "The task is done. (The result matters now: the task is ready.)"
+        },
+        {
+          "en": "I have not finished the task yet",
+          "ru": "The task still isn’t done. (Yet stresses that the result is expected.)"
+        },
+        {
+          "en": "Have you finished the task?",
+          "ru": "Is the task done already? (A question about the result as of now.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — Present Perfect with an exact time",
+          "wrong": "❌ I have finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "If there’s a specific moment in the past → Past Simple."
+        },
+        {
+          "title": "Mistake 2 — Past Simple instead of a result",
+          "wrong": "❌ Did you finish the task?",
+          "right": "✅ Have you finished the task?",
+          "note": "Past Simple is about the event. Present Perfect is about the state now."
+        },
+        {
+          "title": "Mistake 3 — wrong verb form",
+          "wrong": "❌ I have finish / I have finisheded",
+          "right": "✅ I have finished",
+          "note": "After have / has — only V3."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "When you need Present Perfect",
+      "triggers": [
+        {
+          "text": "you don’t name the exact time"
+        },
+        {
+          "text": "the result matters right now"
+        },
+        {
+          "text": "it’s about experience (ever / never)"
+        },
+        {
+          "text": "the period is still going on (today, this week)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I finished the task yesterday.",
+              "ru": "I completed the task yesterday. (when — matters)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have finished the task.",
+              "ru": "The task is done. (the result matters now)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect Continuous — an action that started in the past and is still going on (or has just finished)",
+      "description": "Used when we want to stress the duration of a process connected to the present moment.",
+      "focusNote": "The focus is on how long something has been going on, or on the visible result of a long process.",
+      "formula": "Subject + have / has + been + V-ing",
+      "examples": [
+        {
+          "en": "I have been waiting for you for two hours!",
+          "ru": "I started waiting two hours ago! (And I’m still waiting.)"
+        },
+        {
+          "en": "She has not been feeling well lately.",
+          "ru": "She’s been unwell recently"
+        },
+        {
+          "en": "How long have you been learning English?",
+          "ru": "For how long have you been studying English so far?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — Present Continuous instead of \"how long\"",
+          "wrong": "❌ I am living here for five years.",
+          "right": "✅ I have been living here for five years.",
+          "note": "If we state a period (how long?), the regular Present Continuous (am living) can’t be used."
+        },
+        {
+          "title": "Mistake 2 — Using it with Stative Verbs (state verbs)",
+          "wrong": "❌ I have been having this car since 2020",
+          "right": "✅ I have had this car since 2020.",
+          "note": "Verbs like have (meaning possession), know, like, want don’t get along with Continuous. Use plain Present Perfect."
+        },
+        {
+          "title": "Mistake 3 — Mixing up have/has",
+          "wrong": "❌ He have been working since morning.",
+          "right": "✅ He has been working since morning.",
+          "note": "Don’t forget: for he/she/it we always use has."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "When you need Present Perfect Continuous",
+      "triggers": [
+        {
+          "text": "for , since, all day, lately/recently"
+        },
+        {
+          "text": "How long?"
+        },
+        {
+          "text": "visible result in the present"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have read this book.",
+              "ru": "I’ve read this book. (Result: I know the plot, I’ve finished it.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect Continuous",
+          "examples": [
+            {
+              "en": "I have been reading this book all day.",
+              "ru": "I’ve spent the whole day reading this book. (Focus on the process: I’m still reading it or have just put it down after spending a lot of time.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Simple — a fact or event that happened and ended in the past",
+      "description": "Used when we talk about a completed action, a specific event, a chain of events in the past",
+      "focusNote": "The focus is on the fact of the action, not on the process or on a result by a certain point.",
+      "formula": "Subject + V2 / V-ed",
+      "examples": [
+        {
+          "en": "I finished the task yesterday.",
+          "ru": "The task got done yesterday."
+        },
+        {
+          "en": "I did not finish the task yesterday.",
+          "ru": "Yesterday the task didn’t get done."
+        },
+        {
+          "en": "Did you finish the task yesterday?",
+          "ru": "Was the task done yesterday?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — double past",
+          "wrong": "❌ I did finished the task",
+          "right": "✅ I did finish the task",
+          "note": "After did, the verb is always in the base form."
+        },
+        {
+          "title": "Mistake 2 — Past Simple instead of a process",
+          "wrong": "❌ I worked when you called",
+          "right": "✅ I was working when you called",
+          "note": "If what matters is what was going on at that moment, you need Past Continuous."
+        },
+        {
+          "title": "Mistake 3 — Past Simple instead of a result by a certain point",
+          "wrong": "❌ I finished the task before you arrived",
+          "right": "✅ I had finished the task before you arrived",
+          "note": "If what matters is that the action was already complete by another moment in the past → Past Perfect."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — when Past Simple is right",
+      "triggers": [
+        {
+          "text": "the action is entirely in the past"
+        },
+        {
+          "text": "the fact of the event itself matters"
+        },
+        {
+          "text": "you’re telling a story step by step"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I watched a movie yesterday.",
+              "ru": "Yesterday I saw a film. (a fact)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was watching a movie when you called.",
+              "ru": "I was in the middle of a film when your call came. (a process)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Continuous — a process at a specific moment in the past",
+      "description": "Used when we talk about an action that was in progress at a certain moment in the past.",
+      "focusNote": "The focus is not on the result, but on what was going on at that moment. Often used as a background for another action or to describe a situation rather than an event.",
+      "formula": "Subject + was / were + verb-ing",
+      "examples": [
+        {
+          "en": "She was playing the game when I called her.",
+          "ru": "She was in the middle of the game when I called her."
+        },
+        {
+          "en": "I was not working when you called.",
+          "ru": "At the time of your call, I wasn’t working."
+        },
+        {
+          "en": "Were you working when I texted you?",
+          "ru": "Were you busy with work when my message came?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — mixing it up with Past Simple",
+          "wrong": "❌ I worked when he arrived",
+          "right": "✅ I was working when he arrived",
+          "note": "Past Simple — an event. Past Continuous — a background / process"
+        },
+        {
+          "title": "Mistake 2 — using it without a specific moment",
+          "wrong": "❌ I was working yesterday",
+          "right": "✅ I worked yesterday",
+          "note": "Past Continuous works better with a moment or context, not just a date."
+        },
+        {
+          "title": "Mistake 3 — a state verb used wrongly",
+          "wrong": "❌ I was knowing the answer",
+          "right": "✅ I knew the answer",
+          "note": "Stative verbs (know, like, believe, want) → almost never used in Continuous."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "When you need Past Continuous",
+      "triggers": [
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "at that moment"
+        },
+        {
+          "text": "at 7 p.m. yesterday"
+        },
+        {
+          "text": "as"
+        },
+        {
+          "text": "describing the background (music was playing, people were talking)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I answered the phone.",
+              "ru": "I picked up the phone. (an event)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was working when you called.",
+              "ru": "I was busy working when your call came. (a process at the moment of the call)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect — an action that happened and was completed before another moment in the past",
+      "description": "Used when we look back from the past, show that one event happened before another, explain the reason for a situation in the past",
+      "focusNote": "The focus is not on the process, but on the earlier result.",
+      "formula": "Subject + had + past participle (V3)",
+      "examples": [
+        {
+          "en": "I had finished the task before the meeting started.",
+          "ru": "The task was done before the meeting began. (Finishing came before the other event.)"
+        },
+        {
+          "en": "I had not finished the task when the meeting started.",
+          "ru": "The task still wasn’t done when the meeting began."
+        },
+        {
+          "en": "Had you finished the task before the meeting started?",
+          "ru": "Was the task already done before the meeting began?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — Past Perfect without a second point in time",
+          "wrong": "❌ I had finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "Past Perfect almost always needs two moments in the past."
+        },
+        {
+          "title": "Mistake 2 — Past Simple instead of a reason",
+          "wrong": "❌ I was late because I missed the bus",
+          "right": "✅ I was late because I had missed the bus",
+          "note": "If you want to show what the cause was, Past Perfect is more precise."
+        },
+        {
+          "title": "Mistake 3 — double past",
+          "wrong": "❌ I had did the task",
+          "right": "✅ I had done the task",
+          "note": "After had — always V3."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "When you need Past Perfect",
+      "triggers": [
+        {
+          "text": "there are two events in the past"
+        },
+        {
+          "text": "you need to show which one happened first"
+        },
+        {
+          "text": "the result by a moment in the past matters"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I was late because I missed the bus.",
+              "ru": "I was late; I missed the bus. (just a fact)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "I was late because I had missed the bus.",
+              "ru": "I was late because the bus had already gone. (the cause is stressed)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect Continuous — a long action that started and continued up to a certain moment in the past",
+      "description": "Used when we want to show how long an action lasted before another event. Often the action was either still going on or had just finished with a visible result.",
+      "focusNote": "Mental formula: by moment X in the past I had already been doing Y for some time. The focus is not on the fact, but on the process and its duration.",
+      "formula": "Subject + had + been + V-ing",
+      "examples": [
+        {
+          "en": "I had been working for three hours before the meeting started.",
+          "ru": "By the time the meeting began, I’d already worked for three hours. (We stress how long the work had been going on.)"
+        },
+        {
+          "en": "I had not been working long when the meeting started.",
+          "ru": "I’d only just started working when the meeting began."
+        },
+        {
+          "en": "Had you been working long before the meeting started?",
+          "ru": "Had you worked for a long time before the meeting began?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — Forgotten \"been\" or \"-ing\"",
+          "wrong": "❌ I had working there for years.",
+          "right": "✅ I had been working there for years.",
+          "note": "For Continuous we need both parts: been and the -ing ending."
+        },
+        {
+          "title": "Mistake 2 — Using it with Stative Verbs (state verbs)",
+          "wrong": "❌ I had been knowing him for a long time.",
+          "right": "✅ I had known him for a long time.",
+          "note": "Verbs like know, love, want, believe aren’t used in Continuous. Even if there’s a duration, use plain Past Perfect."
+        },
+        {
+          "title": "Mistake 3 — No link to the past",
+          "wrong": "❌ I have been waiting for an hour before he came.",
+          "right": "✅ I had been waiting for an hour before he came.",
+          "note": "If the reference point is in the past (came), the “tail” of waiting must also be in Past Perfect Continuous, not Present."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "When you need Past Perfect Continuous",
+      "triggers": [
+        {
+          "text": "there are two events in the past;"
+        },
+        {
+          "text": "one of them lasted for some time before the second one happened;"
+        },
+        {
+          "text": "there’s often a time period: for (during), since (from then on), all day."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "He was tired because he had cleaned the house.",
+              "ru": "He was tired after cleaning the house. (The result matters: the house is clean, the job is done.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect Continuous",
+          "examples": [
+            {
+              "en": "He was tired because he had been cleaning the house all morning.",
+              "ru": "He was tired after a whole morning of cleaning the house. (Focus on the exhausting process that went on for a long time.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Simple — a decision, prediction or fact about the future",
+      "description": "Used when we talk about a decision made at the moment of speaking, a promise, a prediction (opinion, expectation), a fact about the future without a plan.",
+      "focusNote": "The focus is on the fact of the action, not on the process or on a result by a certain point.",
+      "formula": "Subject + will + base verb",
+      "examples": [
+        {
+          "en": "I will finish the task tomorrow.",
+          "ru": "Tomorrow the task will be done."
+        },
+        {
+          "en": "I will not finish the task today.",
+          "ru": "The task won’t be done today"
+        },
+        {
+          "en": "Will you finish the task tomorrow?",
+          "ru": "Is the task going to be done tomorrow?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — Future Simple instead of a plan",
+          "wrong": "❌ I will meet him at 6 p.m.",
+          "right": "✅ I am meeting him at 6 p.m.",
+          "note": "Future Simple isn’t for schedules and plans."
+        },
+        {
+          "title": "Mistake 2 — will in if / when (future)",
+          "wrong": "❌ If you will finish the task, call me",
+          "right": "✅ If you finish the task, call me",
+          "note": "In time / condition clauses the future is expressed with Present Simple, not will."
+        },
+        {
+          "title": "Mistake 3 — will instead of a result by a certain point",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "If there’s a deadline — think about Future Perfect."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — when Future Simple is right",
+      "triggers": [
+        {
+          "text": "the decision is made right now"
+        },
+        {
+          "text": "you’re making a promise or reacting"
+        },
+        {
+          "text": "it’s a prediction, not a plan"
+        },
+        {
+          "text": "no focus on the process or the result"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will call you later.",
+              "ru": "I’ll call you back later. (a spontaneous decision)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am calling you at 6 p.m.",
+              "ru": "I’ll call you at 6 p.m. (planned)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Continuous — an action that will be in progress at a certain moment in the future",
+      "description": "we describe a process at a specific moment in the future, talk about a planned background, politely ask about someone’s plans, stress being busy rather than the result",
+      "focusNote": "The focus is on the process, not the fact or the result.",
+      "formula": "Subject + will be + verb-ing",
+      "examples": [
+        {
+          "en": "I will be working at 7 p.m.",
+          "ru": "At 7 p.m. I’ll be busy working."
+        },
+        {
+          "en": "I will not be working tomorrow evening.",
+          "ru": "Tomorrow evening I won’t be at work."
+        },
+        {
+          "en": "Will you be working at 7 p.m.?",
+          "ru": "Will you be busy working at 7 p.m.?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — Future Continuous instead of a decision",
+          "wrong": "❌ I will be calling him now",
+          "right": "✅ I will call him now",
+          "note": "Spontaneous decision → Future Simple, not Continuous."
+        },
+        {
+          "title": "Mistake 2 — Future Continuous instead of a result",
+          "wrong": "❌ I will be finishing the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "If there’s a deadline and the result matters → Future Perfect"
+        },
+        {
+          "title": "Mistake 3 — Future Continuous without a future moment",
+          "wrong": "❌ I will be working",
+          "right": "✅ I will work / I will be working tomorrow evening",
+          "note": "Future Continuous almost always needs a time reference."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "When you need Future Continuous",
+      "triggers": [
+        {
+          "text": "at 5 p.m. tomorrow"
+        },
+        {
+          "text": "this time tomorrow"
+        },
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "during the meeting"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will work tomorrow evening.",
+              "ru": "Tomorrow evening I’ll work. (a fact / decision)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "I will be working tomorrow evening.",
+              "ru": "Tomorrow evening I’ll be busy working. (a process, being busy)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect — completion by a moment in the future",
+      "description": "Used when an action will be fully completed by a certain moment in the future.",
+      "focusNote": "Mentally look back from the future at a result that’s already there. What matters is not when I’ll be doing it, but that by Monday the result already exists. There’s a point in the future — by then the action is complete.",
+      "formula": "Subject + will have + past participle (V3)",
+      "examples": [
+        {
+          "en": "She will have completed the level by tonight",
+          "ru": "By tonight the level will be behind her."
+        },
+        {
+          "en": "We will not have finished the migration by Friday.",
+          "ru": "The migration won’t be done in time for Friday."
+        },
+        {
+          "en": "Will you have prepared everything by 6 p.m.?",
+          "ru": "Will everything be ready by 6 p.m.?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — mixing it up with Future Simple",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "by tomorrow = a deadline → you need a result by that point."
+        },
+        {
+          "title": "Mistake 2 — wrong verb form",
+          "wrong": "❌ will have finish",
+          "right": "✅ will have finished",
+          "note": "After have — the third form, not the base form and not Past Simple."
+        },
+        {
+          "title": "Mistake 3 — using it without a future point",
+          "wrong": "❌ I will have finished the task",
+          "right": "✅ I will finish the task",
+          "note": "Without by / before / when / time, Future Perfect is usually not needed."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "When you need Future Perfect",
+      "triggers": [
+        {
+          "text": "by (by Monday, by 2030)"
+        },
+        {
+          "text": "before"
+        },
+        {
+          "text": "by the time"
+        },
+        {
+          "text": "when (meaning a future moment)"
+        },
+        {
+          "text": "in two hours (if it’s about a deadline, not a process)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will finish the design tomorrow.",
+              "ru": "Tomorrow I’ll complete the design. (focus on the action)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect",
+          "examples": [
+            {
+              "en": "I will have finished the design by tomorrow morning.",
+              "ru": "By tomorrow morning the design will already be ready. (focus on the result)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect Continuous — an action that will have been going on up to a certain moment in the future",
+      "description": "We sort of travel into the future, look back and count how long (length, duration) the process will have been going on by that date.",
+      "focusNote": "The focus is on the “length” of the action by a specific moment.",
+      "formula": "will have been + verb-ing",
+      "examples": [
+        {
+          "en": "By next year, I will have been living in Moscow for 10 years.",
+          "ru": "Next year it will be (it will make) 10 years that I’ve lived in Moscow."
+        },
+        {
+          "en": "I will not have been working here long enough to get a bonus by July.",
+          "ru": "By July I still won’t have worked here long enough to get a bonus."
+        },
+        {
+          "en": "How long will you have been studying by the time you graduate?",
+          "ru": "By graduation, how long will you have spent studying?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — Using Future after \"when/before/by the time\"",
+          "wrong": "❌ By the time I will arrive, she will have been waiting for an hour.",
+          "right": "✅ By the time I arrive, she will have been waiting for an hour",
+          "note": "In clauses with \"when\", \"before\", \"by the time\" the future tense (will) isn’t used. Use Present Simple."
+        },
+        {
+          "title": "Mistake 2 — State verbs (Stative Verbs)",
+          "wrong": "❌ I will have been being a teacher for 20 years.",
+          "right": "✅ I will have been a teacher for 20 years.",
+          "note": "State verbs (be, know, have, etc.) are never used in Continuous. Use Future Perfect instead."
+        },
+        {
+          "title": "Mistake 3 — Leaving out \"been\"",
+          "wrong": "❌ Next month they will have working together for a year.",
+          "right": "✅ Next month they will have been working together for a year.",
+          "note": "The formula is long, and \"been\" is the essential “glue” of this construction."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "When you need Future Perfect Continuous",
+      "triggers": [
+        {
+          "text": "a must-have pair: By... (by such-and-such time) + for... (for such-and-such period);"
+        },
+        {
+          "text": "By the time... (by the moment when...);"
+        },
+        {
+          "text": "Next year / Next month..."
+        },
+        {
+          "text": "when/before/after"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "At 5 PM tomorrow, I will be working.",
+              "ru": "Tomorrow at 5 I’ll be busy working. (Just a process at a specific moment tomorrow.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect Continuous",
+          "examples": [
+            {
+              "en": "By 5 PM tomorrow, I will have been working for 8 hours.",
+              "ru": "By 5 p.m. tomorrow I’ll (already) have been at work for 8 hours. (What matters is how long the process has lasted by that point.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "conditionals": {
+    "explain": {
+      "type": "explain",
+      "title": "Conditionals — conditions that build different realities",
+      "description": "Conditional sentences are a two-part construction kit: the Condition (If...) and the Result. The type of conditional depends on how real the situation is.",
+      "focusNote": "Types 0 and 1: the Real world (facts and plans). Types 2 and 3: the Imaginary world (dreams and regrets).",
+      "formula": "If + Present Simple, will + V\nIf + Past Simple, would + V\nIf + Past Perfect, would have + V3",
+      "examples": [
+        {
+          "en": "If I have time, I will help you.",
+          "ru": "If I have time — and I most likely will — I’ll help"
+        },
+        {
+          "en": "If I had time, I would help you.",
+          "ru": "If I had time right now — but I don’t, I’m terribly busy"
+        },
+        {
+          "en": "If I had had time, I would have helped you.",
+          "ru": "If I had had time back then, in the past — but I didn’t, and I didn’t help"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — \"Will\" in the IF part (The most common one!)",
+          "wrong": "❌ If it will rain, we won't go.",
+          "right": "✅ If it rains, we won't go.",
+          "note": "In English the condition itself already points to the future. Using will right after If is grammatical overkill. Use Present Simple."
+        },
+        {
+          "title": "Mistake 2 — Mixing up types 2 and 3",
+          "wrong": "❌ If I would be rich, I would buy a car.",
+          "right": "✅ If I were rich, I would buy a car.",
+          "note": "Would never goes in the If part. It lives only in the result part. For the condition, use a past tense (Past Simple for the present or Past Perfect for the past)."
+        },
+        {
+          "title": "Mistake 3 — Forgotten \"have\" in type 3",
+          "wrong": "❌ If I had known, I would bought it.",
+          "right": "✅ If I had known, I would have bought it.",
+          "note": "Type 3 is the “heavy artillery”. The result formula is long: would + have + V3. Without have the construction falls apart."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Shift table and comparison",
+      "triggers": [
+        {
+          "text": "If + Present Simple → will + V (real/likely in the future)"
+        },
+        {
+          "text": "If + Past Simple → would + V (unreal now / a dream)"
+        },
+        {
+          "text": "If + Past Perfect → would have + V3 (regret about the past)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "2nd Conditional (unreal now)",
+          "examples": [
+            {
+              "en": "If I spoke French, I would live in Paris.",
+              "ru": "I don’t speak French now, and I live here. (Dreaming about what isn’t true now)"
+            }
+          ]
+        },
+        "right": {
+          "title": "3rd Conditional (unreal past)",
+          "examples": [
+            {
+              "en": "If I had spoken French, I would have moved to Paris.",
+              "ru": "I didn’t know French back then, so I didn’t move. (Regretting what has already happened)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "passive-voice": {
+    "explain": {
+      "type": "explain",
+      "title": "Passive Voice — when the action is done TO the object",
+      "description": "We use the passive when it doesn’t matter who did the action, or when the object itself is more important than the doer.",
+      "focusNote": "The focus is on WHAT happened, not WHO did it.",
+      "formula": "Subject + be (in the right tense) + V3 (Past Participle)",
+      "examples": [
+        {
+          "en": "The house was built in 1990.",
+          "ru": "Someone built the house in 1990. (Who — doesn’t matter; the house itself matters.)"
+        },
+        {
+          "en": "The emails are sent every morning.",
+          "ru": "Every morning the emails go out."
+        },
+        {
+          "en": "New project will be finished soon.",
+          "ru": "Soon the new project will be complete."
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — Leaving out the verb \"be\"",
+          "wrong": "❌ This book written by Orwell.",
+          "right": "✅ This book was written by Orwell.",
+          "note": "Without the linking verb \"be\" it’s just a string of words. The verb \"be\" shows the tense (is/was/will be)."
+        },
+        {
+          "title": "Mistake 2 — Wrong verb form",
+          "wrong": "❌ The window was broke.",
+          "right": "✅ The window was broken.",
+          "note": "The passive voice always uses only the 3rd form of the verb (V3)."
+        },
+        {
+          "title": "Mistake 3 — Unnecessary passive (with intransitive verbs)",
+          "wrong": "❌ The accident was happened yesterday.",
+          "right": "✅ The accident happened yesterday.",
+          "note": "Verbs like happen, arrive, sleep have no passive form."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to change tenses in the passive",
+      "triggers": [
+        {
+          "text": "Present Simple → am/is/are + V3 → The cake is eaten."
+        },
+        {
+          "text": "Past Simple → was/were + V3 → The cake was eaten."
+        },
+        {
+          "text": "Future Simple → will be + V3 → The cake will be eaten."
+        },
+        {
+          "text": "Present Continuous → am/is/are + being + V3 → The cake is being eaten now."
+        },
+        {
+          "text": "Past Continuous → was/were + being + V3 → The room was being cleaned when I arrived."
+        },
+        {
+          "text": "Present Perfect → have/has been + V3 → The cake has been eaten."
+        },
+        {
+          "text": "Past Perfect Passive → had been + V3 → The room had been cleaned before they came."
+        },
+        {
+          "text": "Future Perfect Passive → will have been + V3 → The work will have been done."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "—",
+          "examples": []
+        },
+        "right": {
+          "title": "—",
+          "examples": [],
+          "note": "If you try to put Future Continuous or any Perfect Continuous into the passive, it gets too clunky. In such cases people usually choose Simple/Perfect or rephrase."
+        }
+      }
+    }
+  },
+  "modal-verbs": {
+    "explain": {
+      "type": "explain",
+      "title": "Modal Verbs — verbs that change the “flavour” of an action",
+      "description": "Modal verbs don’t change for person (no -s with he/she), don’t need the auxiliary verbs do/does for questions, and are always followed by a “bare” infinitive (a verb without to).",
+      "focusNote": "The focus is on the function: permission, command, physical ability or probability.",
+      "formula": "Subject + Modal Verb + V (infinitive without \"to\")",
+      "examples": [
+        {
+          "en": "I can swim.",
+          "ru": "I know how to swim. (Physical ability.)"
+        },
+        {
+          "en": "You should see a doctor.",
+          "ru": "It’s a good idea to visit a doctor. (Advice.)"
+        },
+        {
+          "en": "It might rain later.",
+          "ru": "Maybe it’ll rain later. (Probability.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — Using \"to\" after a modal verb",
+          "wrong": "❌ I must to go now.",
+          "right": "✅ I must go now.",
+          "note": "After most modal verbs (must, can, should, may, will) the particle to is taboo. The exception is semi-modal verbs like have to or ought to."
+        },
+        {
+          "title": "Mistake 2 — The \"-s\" ending in the 3rd person",
+          "wrong": "❌ He cans speak French.",
+          "right": "✅ He can speak French.",
+          "note": "Modal verbs have no forms. They are “frozen” in one shape for all pronouns: I can, You can, He can — the form is always the same."
+        },
+        {
+          "title": "Mistake 3 — \"Must not\" vs \"Don’t have to\"",
+          "wrong": "❌ You mustn't wear a tie, but you can if you want.",
+          "right": "✅ You don't have to wear a tie, but you can if you want.",
+          "note": "Mustn't = a strict ban (not allowed! dangerous!). Don't have to = no need (not required, but you can if you want)."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Shift table and comparison",
+      "triggers": [
+        {
+          "text": "Ability: Can, Could."
+        },
+        {
+          "text": "Obligation: Must, Have to."
+        },
+        {
+          "text": "Advice: Should, Ought to, Had better."
+        },
+        {
+          "text": "Possibility: May, Might, Could."
+        },
+        {
+          "text": "Permission: Can, May, Could."
+        },
+        {
+          "text": "Prohibition: Mustn't."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Internal Obligation",
+          "examples": [
+            {
+              "en": "I must call my mom.",
+              "ru": "I feel I need to call Mom. (It’s my personal wish. I decided this myself because I miss her or haven’t called in a while.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "External Obligation",
+          "examples": [
+            {
+              "en": "I have to call my client.",
+              "ru": "I’m required to call the client. (It’s my job. There’s a protocol or an agreement. It’s not my personal wish but a duty.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "reported-speech": {
+    "explain": {
+      "type": "explain",
+      "title": "Reported Speech — passing on someone’s words without quoting (in your own words)",
+      "description": "When we retell someone’s words, we usually do it after they were said. So we take a “step back” in time (Backshift): the present becomes the past, and the past becomes the “past before the past” (Past Perfect). The point of view also changes: “I” turns into “he/she”, and “here” becomes “there”.",
+      "focusNote": "Focus: we retell the meaning, so we often shift the tense back and change time/place markers.",
+      "formula": "Subject + said / told (+ object) + (that) + clause (tense shifts back)",
+      "examples": [
+        {
+          "en": "\"I am busy now.\" → He said (that) he was busy then.",
+          "ru": "“I am busy now.” → He said that he was busy then. (Present Simple → Past Simple. Now turned into then.)"
+        },
+        {
+          "en": "\"I will call you tomorrow.\" → She told me she would call me the next day.",
+          "ru": "“I will call you tomorrow.” → She told me that she would call the next day. (Will → Would. Tomorrow became the next day.)"
+        },
+        {
+          "en": "\"I bought a car.\" → He said he had bought a car.",
+          "ru": "“I bought a car.” → He said that he had bought a car. (Past Simple → Past Perfect, because the purchase happened before the conversation.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — Say vs Tell",
+          "wrong": "❌ He said me that he was tired.",
+          "right": "✅ He told me that he was tired. / He said that he was tired.",
+          "note": "Tell needs a listener (told whom? — me, him, us). Say is used when we don’t name who exactly it was said to (or we add to: said to me)."
+        },
+        {
+          "title": "Mistake 2 — Word order in an indirect question",
+          "wrong": "❌ She asked where was I going.",
+          "right": "✅ She asked where I was going.",
+          "note": "In reported speech a question turns into an ordinary statement. The word order becomes direct (Subject + Verb). Auxiliary verbs (do, does, did) disappear."
+        },
+        {
+          "title": "Mistake 3 — Not changing the markers (Time markers)",
+          "wrong": "❌ He said he arrived yesterday.",
+          "right": "✅ He said he had arrived the day before.",
+          "note": "If we retell the words some time later, \"yesterday\" no longer fits — change it to the day before and often apply backshift."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Shift table and comparison",
+      "triggers": [
+        {
+          "text": "Present Simple (do) → Past Simple (did)"
+        },
+        {
+          "text": "Present Continuous (am doing) → Past Continuous (was doing)"
+        },
+        {
+          "text": "Present Perfect (have done) → Past Perfect (had done)"
+        },
+        {
+          "text": "Past Simple (did) → Past Perfect (had done)"
+        },
+        {
+          "text": "Will → Would"
+        },
+        {
+          "text": "Can → Could"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Direct Speech",
+          "examples": [
+            {
+              "en": "Have you finished the report?",
+              "ru": "“Is the report done?” (This is a question. The intonation is questioning. The verb comes before the subject. We are in the moment of the conversation.)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Reported Speech",
+          "examples": [
+            {
+              "en": "My boss asked if I had finished the report.",
+              "ru": "My boss wanted to know whether the report was done. (This is no longer a question but a retelling of the fact that a question was asked. \"if\" appears. The tense shifted back: Have → Had.)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "gerund-and-infinitive": {
+    "explain": {
+      "type": "explain",
+      "title": "Gerund & Infinitive — two verb forms acting as a “noun”",
+      "description": "Both the Gerund (-ing) and the Infinitive (to + V) answer the question “Doing what?”. The choice depends on the word that comes before them.",
+      "focusNote": "The gerund is often perceived as a process or habitual action. The infinitive is often perceived as a goal, a specific intention or a future action.",
+      "formula": "Gerund: V + -ing\nInfinitive: to + V",
+      "examples": [
+        {
+          "en": "I enjoy reading books.",
+          "ru": "Reading books is a pleasure for me. (The process brings enjoyment.)"
+        },
+        {
+          "en": "I decided to read this book.",
+          "ru": "I made up my mind to read this book. (An intention, a goal for the future.)"
+        },
+        {
+          "en": "Smoking is bad for health.",
+          "ru": "Smoking harms your health. (An action as the subject — usually a gerund.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Mistake 1 — \"To\" after verbs that need a gerund",
+          "wrong": "❌ I finished to do my homework.",
+          "right": "✅ I finished doing my homework.",
+          "note": "After the verb finish (and also avoid, suggest, enjoy) there’s always a gerund. You just need to memorise this as an exception list."
+        },
+        {
+          "title": "Mistake 2 — Using an infinitive after prepositions",
+          "wrong": "❌ Thank you for to help me.",
+          "right": "✅ Thank you for helping me.",
+          "note": "Remember the golden rule: after any preposition (of, in, at, for, about, without) only a gerund follows. The infinitive doesn’t get along with prepositions."
+        },
+        {
+          "title": "Mistake 3 — Confusion with the phrase \"look forward to\"",
+          "wrong": "❌ I look forward to see you.",
+          "right": "✅ I look forward to seeing you.",
+          "note": "Here to is not part of an infinitive but a preposition. And we already know: after a preposition you need a gerund."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Shift table and comparison",
+      "triggers": [
+        {
+          "text": "Gerund: avoid, imagine, keep, mind, suggest, finish, fancy, give up."
+        },
+        {
+          "text": "Infinitive: agree, decide, hope, learn, plan, promise, want, would like."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Gerund (-ing)",
+          "examples": [
+            {
+              "en": "I enjoy reading books.",
+              "ru": "I like the process: reading as an activity."
+            },
+            {
+              "en": "Thank you for helping me.",
+              "ru": "After the preposition for you need a gerund."
+            }
+          ]
+        },
+        "right": {
+          "title": "Infinitive (to + V)",
+          "examples": [
+            {
+              "en": "I decided to read this book.",
+              "ru": "Decision/goal: the infinitive is often about intention."
+            },
+            {
+              "en": "I want to learn English.",
+              "ru": "After want you usually use to + V."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

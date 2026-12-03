@@ -1,0 +1,371 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/inter/wght-italic.css';
+
+:root {
+  /* kept for existing components: --def-color/--bg-color/--color are read across
+     the codebase, so their values are updated in place rather than renamed */
+  --def-color: hsl(219, 6.4%, 56.9%); /* Figma "Default text/secondary" gray, dark theme */
+
+  --bg-color-raw: 210, 5.9%, 6.7%; /* Figma BG/#101112 */
+  --bg-color: hsl(var(--bg-color-raw));
+
+  --color-raw: 180, 6.7%, 97.1%; /* Figma #F7F8F8, primary text */
+  --color: hsl(var(--color-raw));
+
+  /* design tokens, dark theme (default) — see reference_figma_design_file memory for source frames */
+  --surface-color: hsl(240, 5.1%, 11.6%); /* Figma BG/#1C1C1F, card/panel background */
+  --text-secondary: var(--def-color); /* Figma #8A8F98 */
+  --text-tertiary: hsl(218, 5.3%, 40.6%); /* Figma #62666D */
+
+  --overlay-weak: rgba(255, 255, 255, 0.05); /* Figma "White/5%" — subtle fills/borders */
+  --overlay-strong: rgba(255, 255, 255, 0.1); /* Figma "White/10%" */
+
+  --accent-color: hsl(243, 75.4%, 58.6%); /* Figma #4F46E5, same in both themes */
+  --accent-color-hover: hsla(243, 75.4%, 58.6%, 0.8); /* Figma "80% #4F46E5" */
+  --accent-color-tint: hsla(243, 75.4%, 58.6%, 0.1); /* Figma "10% #4F46E5" */
+
+  --success-color: hsl(150, 42.6%, 50.8%); /* Figma #4CB782, same in both themes */
+  --error-color: hsl(0, 78.7%, 63.1%); /* Figma #EB5757, same in both themes */
+
+  --toggle-track-off: var(--overlay-strong); /* Figma Toggle "State=Off" fill, dark theme */
+
+  --card-bg: var(--overlay-weak); /* dark theme: card groups use the translucent white overlay, not a solid fill */
+
+  /* Content cards on the grammar/sentence-practice screen (Figma "lingotab-grammar-screen"):
+     borders are consistently weaker in dark theme and stronger in light theme across
+     every bordered element there (input, dropdown, cards, chips, dividers) — confirmed
+     as a deliberate, repeated pattern across that whole frame, not a one-off value. */
+  --border-color: var(--overlay-weak);
+
+  /* Primary/CTA button (Figma "translate-button" applied instances): dark theme uses
+     the 80%-opacity accent with a neutral overlay border, light theme uses a flat
+     solid accent instead — confirmed asymmetric across both Word.vue's reveal button
+     and the Smart Sentences "Generate now" button. */
+  --primary-btn-bg: var(--accent-color-hover);
+  --primary-btn-border: var(--overlay-strong);
+
+  --font-family-base: 'Inter Variable', Avenir, Helvetica, Arial, sans-serif;
+
+  /* Firefox */
+  scrollbar-color: hsla(0, 0%, 100%, 0.2) hsla(0, 0%, 100%, 0.1);
+  scrollbar-width: thin;
+}
+
+.light {
+  --def-color: hsl(215, 16.3%, 46.9%); /* Figma "Light theme/#64748B" */
+
+  /* Light theme page background is the tinted #F1F5F9, NOT plain white — confirmed
+     against the word-screen frame's own "bg" fill (node 18:1078). Solid white is
+     reserved for elevated surfaces (cards, dropdowns) sitting on top of this page. */
+  --bg-color-raw: 210, 40%, 96.1%; /* Figma "Light theme/BG/#F1F5F9" */
+  --bg-color: hsl(var(--bg-color-raw));
+
+  --color-raw: 222, 47.4%, 11.2%; /* Figma "Light theme/#0F172A", primary text */
+  --color: hsl(var(--color-raw));
+
+  --surface-color: hsl(0, 0%, 100%); /* Figma "Light theme/BG/#FFFFFF" */
+  --text-secondary: var(--def-color); /* Figma "Light theme/#64748B" */
+  --text-tertiary: hsl(215, 20.2%, 65.1%); /* Figma "Light theme/#94A3B8" */
+
+  --overlay-weak: rgba(0, 0, 0, 0.05); /* Figma "Light theme/Black/5%" */
+  --overlay-strong: rgba(0, 0, 0, 0.1); /* Figma "Light theme/Black/10%" */
+
+  --card-bg: var(--surface-color); /* light theme: card groups use the solid white surface */
+
+  /* Toggle "Off" track: dark theme keeps the translucent white-10% overlay (looks
+     right on a dark surface), but light theme needs a genuinely visible solid color
+     instead of black-10% (which reads as almost-white on the light background) —
+     confirmed by Sergey against Figma as --text-tertiary's light value, #94A3B8. */
+  --toggle-track-off: var(--text-tertiary);
+
+  --border-color: var(--overlay-strong);
+
+  --primary-btn-bg: var(--accent-color);
+  --primary-btn-border: var(--accent-color);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-family-base);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  color: var(--color);
+  background-color: var(--bg-color);
+  /* if background-image is set */
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
+/* Chrome */
+body::-webkit-scrollbar {
+  width: 8px;
+}
+body::-webkit-scrollbar-track {
+  background-color: hsla(var(--color-raw), 0.1);
+}
+body::-webkit-scrollbar-thumb {
+  background-color: hsla(var(--color-raw), 0.2);
+}
+
+button {
+  cursor: pointer;
+}
+
+.tiny-scrollbar {
+  overflow-y: auto;
+  scrollbar-color: hsla(var(--color-raw), 0.2) hsla(var(--color-raw), 0.1);
+  scrollbar-width: thin;
+}
+.tiny-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.tiny-scrollbar::-webkit-scrollbar-track {
+  background-color: hsla(var(--color-raw), 0.1);
+}
+.tiny-scrollbar::-webkit-scrollbar-thumb {
+  background-color: hsla(var(--color-raw), 0.2);
+}
+
+/* Шкала текста — по одному классу на стиль текста в Figma (страница Desktop, папки
+   Display / Heading / Body / Caption / Micro / Nav / Logo / Mono; сведена 28.11.2026).
+   Название класса повторяет название стиля: Desktop/Body/13 Strong → .text-body-13-strong.
+   Размеры шрифта в компонентах отдельно не задаются: нужен другой размер — сначала стиль в Figma. */
+.text-display-56 {
+  /* Слово на экране слова */
+  font-family: var(--font-family-base);
+  font-weight: 600;
+  font-size: 56px;
+  line-height: 60px;
+  letter-spacing: -0.05em;
+}
+.text-heading-32 {
+  /* Заголовки страниц, слово на карточке, предложение на тренировке */
+  font-family: var(--font-family-base);
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.05em;
+}
+.text-heading-24 {
+  /* Фраза с пропуском на тренировке */
+  font-family: var(--font-family-base);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: -0.03em;
+}
+.text-heading-18 {
+  /* Заголовки групп, перевод, примеры предложений, заголовки окон */
+  font-family: var(--font-family-base);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: -0.05em;
+}
+.text-body-16 {
+  /* Основной текст: значения, строки списков, названия настроек */
+  font-family: var(--font-family-base);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.05em;
+}
+.text-body-15 {
+  /* Варианты ответа, фраза на карточке-предложении */
+  font-family: var(--font-family-base);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0;
+}
+.text-body-13 {
+  /* Подписи, пояснения, кнопки, переводы под словами */
+  font-family: var(--font-family-base);
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 16px;
+  letter-spacing: -0.05em;
+}
+.text-body-13-strong {
+  /* Короткие выделенные подписи: «Пауза», заголовки мелких блоков */
+  font-family: var(--font-family-base);
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 16px;
+  letter-spacing: -0.05em;
+}
+.text-body-13-italic {
+  /* Примеры к значениям, всплывающий перевод */
+  font-family: var(--font-family-base);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 16px;
+  letter-spacing: -0.05em;
+}
+.text-caption-12 {
+  /* Строка состояния, подписи под строками, номера вариантов, подсказки у значков */
+  font-family: var(--font-family-base);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: -0.05em;
+}
+.text-micro-11 {
+  /* «?» у перевода, номера вариантов на карточке */
+  font-family: var(--font-family-base);
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 0;
+}
+.text-nav-14 {
+  /* Пункты бокового меню */
+  font-family: var(--font-family-base);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: -0.03em;
+}
+.text-logo-20 {
+  /* «LingoTab» в меню */
+  font-family: var(--font-family-base);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 22px;
+  letter-spacing: -0.05em;
+}
+.text-mono-13 {
+  /* Имена файлов. В Figma — Roboto Mono; здесь системный Consolas, чтобы не возить шрифт
+     в программе (решение пользователя 28.11.2026). */
+  font-family: Consolas, "Cascadia Mono", monospace;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 16px;
+  letter-spacing: 0;
+}
+
+/* Desktop app additions (not in the extension) */
+
+/* Tells the engine which theme its own controls should use: the popup of a dropdown,
+   scrollbars, the arrows of a number field. Without it they stay light on a dark window. */
+:root {
+  color-scheme: dark;
+  /* Text of the "Next" button (the extension keeps the same pair of values in Actions.vue). */
+  --next-btn-text: #f7f8f8;
+  /* Shadow under the notification card and the popup. */
+  --float-shadow-color: rgba(0, 0, 0, 0.35); /* Figma shadow/float */
+  --float-shadow: 0 4px 12px var(--float-shadow-color);
+  /* Check mark of the selected dropdown item: the brand color is too dark on a dark surface. */
+  --select-check-color: hsl(243, 80%, 74%);
+  /* Main window (Figma "Desktop" variables, 28.11.2026): the window itself is bg/surface,
+     the side menu is one step darker (bg/sidebar #19191B). */
+  --window-color: var(--surface-color);
+  --sidebar-color: hsl(240, 3.8%, 10.2%);
+  /* Colors from the Figma "Desktop" variables (cleanup 28.11.2026); the same in both themes
+     unless the .light block below overrides them. Code syntax in Figma = these names. */
+  --on-accent-color: #fff; /* text/on-accent: white text and checks on the brand fill */
+  --swipe-pause-color: hsla(243, 75.4%, 58.6%, 0.28); /* accent 28%: card band, swipe pause */
+  --band-text-color: hsla(var(--color-raw), 0.4); /* text/band */
+  --success-tint: hsla(150, 42.6%, 50.8%, 0.14); /* status/success-tint */
+  --success-border: hsla(150, 42.6%, 50.8%, 0.3); /* status/success-border */
+  --error-tint: hsla(0, 78.7%, 63.1%, 0.12); /* status/error-tint */
+  --error-border: hsla(0, 78.7%, 63.1%, 0.3); /* status/error-border */
+  --banner-error-bg: hsl(0, 45%, 14%); /* banner/error-bg */
+  --banner-error-text: hsl(0, 60%, 80%); /* banner/error-text */
+  --scrim-color: rgba(0, 0, 0, 0.75); /* overlay/scrim, behind dialogs */
+  --skeleton-color: rgba(98, 102, 109, 0.1); /* bg/skeleton #62666D 10% */
+}
+.light {
+  color-scheme: light;
+  --next-btn-text: #1c1c1f;
+  --float-shadow-color: rgba(15, 23, 42, 0.16);
+  --float-shadow: 0 4px 14px var(--float-shadow-color);
+  --select-check-color: var(--accent-color);
+  /* Light theme is not drawn in Figma yet: the window keeps the tinted page background
+     (white cards stay visible on it), the side menu is one step darker, as in the dark theme. */
+  --window-color: var(--bg-color);
+  --sidebar-color: hsl(213, 30%, 92.5%);
+}
+/* Подсказка у значков (компонент "Tooltip" в Figma): атрибут data-tip="текст" на кнопке.
+   Обычно над кнопкой по центру; data-tip-pos="bottom" / "left" и data-tip-align="start" / "end"
+   — для кнопок у края окна или внутри областей, которые обрезают выступающее (карточка, списки).
+   :where() не добавляет веса, поэтому кнопки с position: absolute такими и остаются. */
+:where([data-tip]) {
+  position: relative;
+}
+[data-tip]::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 6px);
+  transform: translateX(-50%);
+  padding: 5px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--overlay-strong);
+  background: var(--surface-color);
+  box-shadow: var(--float-shadow);
+  color: var(--color);
+  /* Caption/12 */
+  font-family: var(--font-family-base);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: -0.05em;
+  text-align: left;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.12s ease-in-out;
+  z-index: 20;
+}
+/* Небольшая задержка, чтобы подсказки не мелькали, когда мышь просто проходит мимо. */
+[data-tip]:hover:not(:disabled)::after {
+  opacity: 1;
+  transition-delay: 0.35s;
+}
+[data-tip-pos="bottom"]::after {
+  bottom: auto;
+  top: calc(100% + 6px);
+}
+[data-tip-pos="left"]::after {
+  left: auto;
+  right: calc(100% + 6px);
+  bottom: auto;
+  top: 50%;
+  transform: translateY(-50%);
+}
+[data-tip-align="start"]::after {
+  left: 0;
+  transform: none;
+}
+[data-tip-align="end"]::after {
+  left: auto;
+  right: 0;
+  transform: none;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+body {
+  margin: 0;
+  user-select: none;
+  cursor: default;
+}
+/* The notification card lives in a transparent window: only the card itself is painted. */
+.card-window body {
+  background: transparent;
+  overflow: hidden;
+}

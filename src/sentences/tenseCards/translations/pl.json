@@ -1,0 +1,1447 @@
+{
+  "present-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Simple — to, co jest prawdą zawsze lub regularnie",
+      "description": "Używamy go, gdy mówimy o faktach, nawykach i rutynie, stałych stanach, rzeczach niezwiązanych z konkretnym momentem",
+      "focusNote": "Nacisk nie na „teraz”, lecz na ogólną prawdę / powtarzalność.",
+      "formula": "Subject + base verb (+ s / es)",
+      "examples": [
+        {
+          "en": "I work remotely.",
+          "ru": "Pracuję zdalnie."
+        },
+        {
+          "en": "I do not work on weekends.",
+          "ru": "Nie pracuję w weekendy."
+        },
+        {
+          "en": "Do you work remotely?",
+          "ru": "Pracujesz zdalnie?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — brak -s w 3. osobie",
+          "wrong": "❌ She play every day",
+          "right": "✅ She plays every day",
+          "note": "W zdaniach twierdzących dla he / she / it czasownik zawsze ma -s / -es."
+        },
+        {
+          "title": "Błąd 2 — am / is / are ze zwykłym czasownikiem",
+          "wrong": "❌ I am work here",
+          "right": "✅ I work here",
+          "note": "Present Simple nie używa to be, jeśli nie chodzi o Continuous lub stronę bierną."
+        },
+        {
+          "title": "Błąd 3 — użycie z „now”",
+          "wrong": "❌ I work now",
+          "right": "✅ I am working now",
+          "note": "Jeśli jest now / at the moment / right now → to prawie zawsze Continuous, nie Simple."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Trigger & Contrast — kiedy potrzebny jest Present Simple",
+      "triggers": [
+        {
+          "text": "Present Simple to czas domyślny."
+        },
+        {
+          "text": "Jeśli nie ma powodu, by włączyć Continuous lub Perfect — jesteś w Simple."
+        },
+        {
+          "text": "❌ Teraz / tymczasowo → Present Continuous"
+        },
+        {
+          "text": "❌ Jest termin w przyszłości → Future Perfect / Simple"
+        },
+        {
+          "text": "❌ Jest doświadczenie / wynik do danego momentu → Present Perfect"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "Pracuję z domu. (to moja zwykła sytuacja)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home today.",
+              "ru": "Dziś pracuję z domu. (tymczasowo, teraz)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Continuous — czynność, która dzieje się teraz lub w obecnym okresie",
+      "description": "Używamy go, gdy mówimy o czynności dziejącej się w tej chwili, sytuacji tymczasowej, zmianie lub trendzie, zaplanowanej czynności w najbliższej przyszłości",
+      "focusNote": "Nacisk na proces, a nie na fakt czy wynik.",
+      "formula": "Subject + am / is / are + verb-ing",
+      "examples": [
+        {
+          "en": "I am working from home today.",
+          "ru": "Dziś pracuję z domu."
+        },
+        {
+          "en": "I am not working right now.",
+          "ru": "W tej chwili nie pracuję."
+        },
+        {
+          "en": "Are you working right now?",
+          "ru": "Pracujesz teraz?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — Present Continuous zamiast faktu",
+          "wrong": "❌ I am working here for five years",
+          "right": "✅ I have been working here for five years",
+          "note": "Continuous nie służy do wyrażania czasu trwania aż do chwili obecnej."
+        },
+        {
+          "title": "Błąd 2 — Continuous z czasownikami stanu",
+          "wrong": "❌ She is liking the game",
+          "right": "✅ She likes the game",
+          "note": "Stative verbs zwykle nie występują w Continuous."
+        },
+        {
+          "title": "Błąd 3 — Continuous bez znaczenia tymczasowości",
+          "wrong": "❌ I am working in marketing",
+          "right": "✅ I work in marketing",
+          "note": "Jeśli to stała informacja → Present Simple"
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Kiedy potrzebny jest Present Continuous",
+      "triggers": [
+        {
+          "text": "now"
+        },
+        {
+          "text": "right now"
+        },
+        {
+          "text": "at the moment"
+        },
+        {
+          "text": "today (w znaczeniu „teraz, tymczasowo”)"
+        },
+        {
+          "text": "currently"
+        },
+        {
+          "text": "these days"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Simple",
+          "examples": [
+            {
+              "en": "I work from home.",
+              "ru": "Pracuję z domu. (zwykle)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am working from home this week.",
+              "ru": "W tym tygodniu pracuję z domu. (tymczasowo)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect — czynność z przeszłości powiązana z teraźniejszością",
+      "description": "Używamy go, gdy ważny jest wynik teraz, gdy mówimy o doświadczeniu, gdy czynność wydarzyła się w nieokreślonym momencie w przeszłości, gdy okres czasu jeszcze się nie skończył",
+      "focusNote": "Nacisk nie na to, kiedy, lecz na to, co to znaczy teraz.",
+      "formula": "Subject + have / has + past participle (V3)",
+      "examples": [
+        {
+          "en": "I have finished the task.",
+          "ru": "Mam już skończone zadanie. (Wynik ważny teraz: zadanie jest gotowe.)"
+        },
+        {
+          "en": "I have not finished the task yet",
+          "ru": "Nie mam jeszcze skończonego zadania. (Yet podkreśla oczekiwanie na wynik.)"
+        },
+        {
+          "en": "Have you finished the task?",
+          "ru": "Masz już skończone zadanie? (Pytanie o wynik na chwilę obecną.)"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — Present Perfect z dokładnym czasem",
+          "wrong": "❌ I have finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "Jeśli jest konkretny moment w przeszłości → Past Simple."
+        },
+        {
+          "title": "Błąd 2 — Past Simple zamiast wyniku",
+          "wrong": "❌ Did you finish the task?",
+          "right": "✅ Have you finished the task?",
+          "note": "Past Simple — o wydarzeniu. Present Perfect — o stanie teraz."
+        },
+        {
+          "title": "Błąd 3 — zła forma czasownika",
+          "wrong": "❌ I have finish / I have finisheded",
+          "right": "✅ I have finished",
+          "note": "Po have / has — tylko V3."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Kiedy potrzebny jest Present Perfect",
+      "triggers": [
+        {
+          "text": "nie podajesz dokładnego czasu"
+        },
+        {
+          "text": "wynik jest ważny właśnie teraz"
+        },
+        {
+          "text": "chodzi o doświadczenie (ever / never)"
+        },
+        {
+          "text": "okres wciąż trwa (today, this week)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I finished the task yesterday.",
+              "ru": "Skończyłem(-am) zadanie wczoraj. (ważne jest kiedy)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have finished the task.",
+              "ru": "Mam skończone zadanie. (wynik ważny teraz)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "present-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Present Perfect Continuous — czynność, która zaczęła się w przeszłości i trwa do teraz (albo właśnie się skończyła)",
+      "description": "Używamy go, gdy chcemy podkreślić czas trwania procesu związanego z chwilą obecną.",
+      "focusNote": "Nacisk na to, jak długo coś się dzieje, albo na widoczny skutek długiego procesu.",
+      "formula": "Subject + have / has + been + V-ing",
+      "examples": [
+        {
+          "en": "I have been waiting for you for two hours!",
+          "ru": "Czekam na ciebie już dwie godziny! (I wciąż czekam)."
+        },
+        {
+          "en": "She has not been feeling well lately.",
+          "ru": "Ostatnio nie czuje się najlepiej"
+        },
+        {
+          "en": "How long have you been learning English?",
+          "ru": "Jak długo już uczysz się angielskiego?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — Present Continuous zamiast „jak długo”",
+          "wrong": "❌ I am living here for five years.",
+          "right": "✅ I have been living here for five years.",
+          "note": "Jeśli podajemy okres (jak długo?), zwykłego Present Continuous (am living) użyć nie można."
+        },
+        {
+          "title": "Błąd 2 — użycie ze Stative Verbs (czasownikami stanu)",
+          "wrong": "❌ I have been having this car since 2020",
+          "right": "✅ I have had this car since 2020.",
+          "note": "Czasowniki typu have (w znaczeniu posiadania), know, like, want nie lubią się z Continuous. Używamy zwykłego Present Perfect."
+        },
+        {
+          "title": "Błąd 3 — pomylenie have/has",
+          "wrong": "❌ He have been working since morning.",
+          "right": "✅ He has been working since morning.",
+          "note": "Nie zapominaj, że dla he/she/it zawsze używamy has."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Kiedy potrzebny jest Present Perfect Continuous",
+      "triggers": [
+        {
+          "text": "for , since, all day, lately/recently"
+        },
+        {
+          "text": "How long?"
+        },
+        {
+          "text": "visible result in the present"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Present Perfect",
+          "examples": [
+            {
+              "en": "I have read this book.",
+              "ru": "Mam przeczytaną tę książkę. (Wynik: znam fabułę, książka jest skończona)."
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Perfect Continuous",
+          "examples": [
+            {
+              "en": "I have been reading this book all day.",
+              "ru": "Czytam tę książkę cały dzień. (Nacisk na proces: wciąż czytam albo dopiero co ją odłożyłem(-am) po długim czasie)."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Simple — fakt lub wydarzenie, które miało miejsce i zakończyło się w przeszłości",
+      "description": "Używamy go, gdy mówimy o zakończonej czynności, konkretnym wydarzeniu, ciągu wydarzeń w przeszłości",
+      "focusNote": "Nacisk na sam fakt czynności, a nie na proces czy wynik do danego momentu.",
+      "formula": "Subject + V2 / V-ed",
+      "examples": [
+        {
+          "en": "I finished the task yesterday.",
+          "ru": "Skończyłem(-am) zadanie wczoraj."
+        },
+        {
+          "en": "I did not finish the task yesterday.",
+          "ru": "Nie skończyłem(-am) zadania wczoraj."
+        },
+        {
+          "en": "Did you finish the task yesterday?",
+          "ru": "Skończyłeś(-aś) zadanie wczoraj?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — podwójny czas przeszły",
+          "wrong": "❌ I did finished the task",
+          "right": "✅ I did finish the task",
+          "note": "Po did czasownik zawsze ma formę podstawową."
+        },
+        {
+          "title": "Błąd 2 — Past Simple zamiast procesu",
+          "wrong": "❌ I worked when you called",
+          "right": "✅ I was working when you called",
+          "note": "Jeśli ważne jest, co działo się w danej chwili, potrzebny jest Past Continuous."
+        },
+        {
+          "title": "Błąd 3 — Past Simple zamiast wyniku do danego momentu",
+          "wrong": "❌ I finished the task before you arrived",
+          "right": "✅ I had finished the task before you arrived",
+          "note": "Jeśli ważne jest, że czynność była już zakończona przed innym momentem w przeszłości → Past Perfect."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — kiedy Past Simple jest właściwy",
+      "triggers": [
+        {
+          "text": "czynność jest całkowicie w przeszłości"
+        },
+        {
+          "text": "ważny jest sam fakt wydarzenia"
+        },
+        {
+          "text": "opowiadasz historię krok po kroku"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I watched a movie yesterday.",
+              "ru": "Wczoraj obejrzałem(-am) film. (fakt)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was watching a movie when you called.",
+              "ru": "Oglądałem(-am) film, kiedy zadzwoniłeś(-aś). (proces)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Continuous — proces w konkretnym momencie w przeszłości",
+      "description": "Używamy go, gdy mówimy o czynności, która trwała w określonym momencie w przeszłości.",
+      "focusNote": "Nacisk nie na wynik, lecz na to, co działo się w tej chwili. Często służy jako tło dla innej czynności lub opis sytuacji, a nie wydarzenia.",
+      "formula": "Subject + was / were + verb-ing",
+      "examples": [
+        {
+          "en": "She was playing the game when I called her.",
+          "ru": "Grała w grę, kiedy do niej zadzwoniłem(-am)."
+        },
+        {
+          "en": "I was not working when you called.",
+          "ru": "Nie pracowałem(-am), kiedy zadzwoniłeś(-aś)."
+        },
+        {
+          "en": "Were you working when I texted you?",
+          "ru": "Pracowałeś(-aś), kiedy do ciebie napisałem(-am)?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — pomylenie z Past Simple",
+          "wrong": "❌ I worked when he arrived",
+          "right": "✅ I was working when he arrived",
+          "note": "Past Simple — wydarzenie. Past Continuous — tło / proces"
+        },
+        {
+          "title": "Błąd 2 — użycie bez konkretnego momentu",
+          "wrong": "❌ I was working yesterday",
+          "right": "✅ I worked yesterday",
+          "note": "Past Continuous lepiej działa z momentem lub kontekstem, a nie z samą datą."
+        },
+        {
+          "title": "Błąd 3 — czasownik stanu w Continuous",
+          "wrong": "❌ I was knowing the answer",
+          "right": "✅ I knew the answer",
+          "note": "Stative verbs (know, like, believe, want) → prawie nigdy nie występują w Continuous."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Kiedy potrzebny jest Past Continuous",
+      "triggers": [
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "at that moment"
+        },
+        {
+          "text": "at 7 p.m. yesterday"
+        },
+        {
+          "text": "as"
+        },
+        {
+          "text": "opis tła (music was playing, people were talking)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I answered the phone.",
+              "ru": "Odebrałem(-am) telefon. (wydarzenie)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Continuous",
+          "examples": [
+            {
+              "en": "I was working when you called.",
+              "ru": "Pracowałem(-am), kiedy zadzwoniłeś(-aś). (proces w chwili telefonu)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect — czynność, która wydarzyła się i zakończyła przed innym momentem w przeszłości",
+      "description": "Używamy go, gdy patrzymy z przeszłości wstecz, pokazujemy, że jedno wydarzenie nastąpiło wcześniej niż inne, wyjaśniamy przyczynę sytuacji w przeszłości",
+      "focusNote": "Nacisk nie na proces, lecz na wcześniejszy wynik.",
+      "formula": "Subject + had + past participle (V3)",
+      "examples": [
+        {
+          "en": "I had finished the task before the meeting started.",
+          "ru": "Skończyłem(-am) zadanie, zanim zaczęło się spotkanie. (Zakończenie nastąpiło przed innym wydarzeniem.)"
+        },
+        {
+          "en": "I had not finished the task when the meeting started.",
+          "ru": "Kiedy zaczęło się spotkanie, zadanie nie było jeszcze skończone."
+        },
+        {
+          "en": "Had you finished the task before the meeting started?",
+          "ru": "Skończyłeś(-aś) zadanie przed początkiem spotkania?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — Past Perfect bez drugiego punktu",
+          "wrong": "❌ I had finished the task yesterday",
+          "right": "✅ I finished the task yesterday",
+          "note": "Past Perfect prawie zawsze wymaga dwóch momentów w przeszłości."
+        },
+        {
+          "title": "Błąd 2 — Past Simple zamiast przyczyny",
+          "wrong": "❌ I was late because I missed the bus",
+          "right": "✅ I was late because I had missed the bus",
+          "note": "Jeśli ważne jest pokazanie, co było przyczyną, Past Perfect jest dokładniejszy."
+        },
+        {
+          "title": "Błąd 3 — podwójny czas przeszły",
+          "wrong": "❌ I had did the task",
+          "right": "✅ I had done the task",
+          "note": "Po had — zawsze V3."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Kiedy potrzebny jest Past Perfect",
+      "triggers": [
+        {
+          "text": "w przeszłości są dwa wydarzenia"
+        },
+        {
+          "text": "trzeba pokazać, które nastąpiło wcześniej"
+        },
+        {
+          "text": "ważny jest wynik do momentu w przeszłości"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Simple",
+          "examples": [
+            {
+              "en": "I was late because I missed the bus.",
+              "ru": "Spóźniłem(-am) się, bo uciekł mi autobus. (po prostu fakt)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "I was late because I had missed the bus.",
+              "ru": "Spóźniłem(-am) się, bo autobus już mi uciekł. (przyczyna podkreślona)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "past-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Past Perfect Continuous — długa czynność, która zaczęła się i trwała do określonego momentu w przeszłości",
+      "description": "Używamy go, gdy chcemy pokazać, jak długo trwała czynność przed innym wydarzeniem. Często ta czynność albo wciąż trwała, albo dopiero co się skończyła z widocznym skutkiem.",
+      "focusNote": "Formuła w myślach: do momentu X w przeszłości już od jakiegoś czasu robiłem(-am) Y. Nacisk nie na fakt, lecz na proces i jego czas trwania.",
+      "formula": "Subject + had + been + V-ing",
+      "examples": [
+        {
+          "en": "I had been working for three hours before the meeting started.",
+          "ru": "Pracowałem(-am) już od trzech godzin, kiedy zaczęło się spotkanie. (Podkreślamy, jak długo trwała praca)."
+        },
+        {
+          "en": "I had not been working long when the meeting started.",
+          "ru": "Nie pracowałem(-am) długo, kiedy zaczęło się spotkanie."
+        },
+        {
+          "en": "Had you been working long before the meeting started?",
+          "ru": "Długo pracowałeś(-aś) przed początkiem spotkania?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — zapomniane „been” lub „-ing”",
+          "wrong": "❌ I had working there for years.",
+          "right": "✅ I had been working there for years.",
+          "note": "Do Continuous potrzebujemy obu elementów: i been, i końcówki -ing."
+        },
+        {
+          "title": "Błąd 2 — użycie ze Stative Verbs (czasownikami stanu)",
+          "wrong": "❌ I had been knowing him for a long time.",
+          "right": "✅ I had known him for a long time.",
+          "note": "Czasowniki typu know, love, want, believe nie występują w Continuous. Nawet jeśli jest czas trwania, używamy zwykłego Past Perfect."
+        },
+        {
+          "title": "Błąd 3 — brak związku z przeszłością",
+          "wrong": "❌ I have been waiting for an hour before he came.",
+          "right": "✅ I had been waiting for an hour before he came.",
+          "note": "Jeśli punkt odniesienia jest w przeszłości (came), to „ogon” czekania też musi być w Past Perfect Continuous, a nie w Present."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Kiedy potrzebny jest Past Perfect Continuous",
+      "triggers": [
+        {
+          "text": "są dwa wydarzenia w przeszłości;"
+        },
+        {
+          "text": "jedno z nich trwało jakiś czas, zanim nastąpiło drugie;"
+        },
+        {
+          "text": "często jest wskazany okres: for (przez), since (od), all day."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Past Perfect",
+          "examples": [
+            {
+              "en": "He was tired because he had cleaned the house.",
+              "ru": "Był zmęczony, bo posprzątał dom. (Ważny jest wynik: dom czysty, praca skończona)."
+            }
+          ]
+        },
+        "right": {
+          "title": "Past Perfect Continuous",
+          "examples": [
+            {
+              "en": "He was tired because he had been cleaning the house all morning.",
+              "ru": "Był zmęczony, bo cały ranek sprzątał dom. (Nacisk na wyczerpujący proces, który trwał długo)."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-simple": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Simple — decyzja, prognoza lub fakt o przyszłości",
+      "description": "Używamy go, gdy mówimy o decyzji podjętej w chwili mówienia, obietnicy, prognozie (opinia, oczekiwanie), fakcie o przyszłości bez planu.",
+      "focusNote": "Nacisk na sam fakt czynności, a nie na proces czy wynik do danego momentu.",
+      "formula": "Subject + will + base verb",
+      "examples": [
+        {
+          "en": "I will finish the task tomorrow.",
+          "ru": "Skończę zadanie jutro."
+        },
+        {
+          "en": "I will not finish the task today.",
+          "ru": "Nie skończę zadania dzisiaj"
+        },
+        {
+          "en": "Will you finish the task tomorrow?",
+          "ru": "Skończysz zadanie jutro?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — Future Simple zamiast planu",
+          "wrong": "❌ I will meet him at 6 p.m.",
+          "right": "✅ I am meeting him at 6 p.m.",
+          "note": "Future Simple nie dotyczy harmonogramów i planów."
+        },
+        {
+          "title": "Błąd 2 — will po if / when (o przyszłości)",
+          "wrong": "❌ If you will finish the task, call me",
+          "right": "✅ If you finish the task, call me",
+          "note": "W time / condition clauses przyszłość wyrażamy przez Present Simple, nie will."
+        },
+        {
+          "title": "Błąd 3 — will zamiast wyniku do danego momentu",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "Jeśli jest termin — pomyśl o Future Perfect."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "How to choose — kiedy Future Simple jest właściwy",
+      "triggers": [
+        {
+          "text": "decyzja zapada właśnie teraz"
+        },
+        {
+          "text": "składasz obietnicę albo reagujesz"
+        },
+        {
+          "text": "to prognoza, a nie plan"
+        },
+        {
+          "text": "brak nacisku na proces lub wynik"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will call you later.",
+              "ru": "Oddzwonię później. (spontaniczna decyzja)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Present Continuous",
+          "examples": [
+            {
+              "en": "I am calling you at 6 p.m.",
+              "ru": "Dzwonię do ciebie o 18:00. (zaplanowane)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Continuous — czynność, która będzie trwać w określonym momencie w przyszłości",
+      "description": "opisujemy proces w konkretnym momencie w przyszłości, mówimy o zaplanowanym tle, uprzejmie pytamy o czyjeś plany, podkreślamy zajęcie, a nie wynik",
+      "focusNote": "Nacisk na proces, a nie na fakt czy wynik.",
+      "formula": "Subject + will be + verb-ing",
+      "examples": [
+        {
+          "en": "I will be working at 7 p.m.",
+          "ru": "O 19:00 będę pracować."
+        },
+        {
+          "en": "I will not be working tomorrow evening.",
+          "ru": "Jutro wieczorem nie będę pracować."
+        },
+        {
+          "en": "Will you be working at 7 p.m.?",
+          "ru": "Będziesz pracować o 19:00?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — Future Continuous zamiast decyzji",
+          "wrong": "❌ I will be calling him now",
+          "right": "✅ I will call him now",
+          "note": "Spontaniczna decyzja → Future Simple, nie Continuous."
+        },
+        {
+          "title": "Błąd 2 — Future Continuous zamiast wyniku",
+          "wrong": "❌ I will be finishing the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "Jeśli jest termin i ważny jest wynik → Future Perfect"
+        },
+        {
+          "title": "Błąd 3 — Future Continuous bez momentu w przyszłości",
+          "wrong": "❌ I will be working",
+          "right": "✅ I will work / I will be working tomorrow evening",
+          "note": "Future Continuous prawie zawsze wymaga punktu odniesienia w czasie."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Kiedy potrzebny jest Future Continuous",
+      "triggers": [
+        {
+          "text": "at 5 p.m. tomorrow"
+        },
+        {
+          "text": "this time tomorrow"
+        },
+        {
+          "text": "when / while"
+        },
+        {
+          "text": "during the meeting"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will work tomorrow evening.",
+              "ru": "Jutro wieczorem będę pracować. (fakt / decyzja)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "I will be working tomorrow evening.",
+              "ru": "Jutro wieczorem będę pracować. (proces, zajęcie)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect — zakończenie do momentu w przyszłości",
+      "description": "Używamy go, gdy czynność będzie całkowicie zakończona do określonego momentu w przyszłości.",
+      "focusNote": "W myślach spójrz z przyszłości wstecz na gotowy już wynik. Ważne jest nie to, kiedy będę coś robić, lecz to, że do poniedziałku wynik już jest. Jest punkt w przyszłości — do niego czynność jest zakończona.",
+      "formula": "Subject + will have + past participle (V3)",
+      "examples": [
+        {
+          "en": "She will have completed the level by tonight",
+          "ru": "Do wieczora przejdzie ten poziom."
+        },
+        {
+          "en": "We will not have finished the migration by Friday.",
+          "ru": "Do piątku nie zdążymy skończyć migracji."
+        },
+        {
+          "en": "Will you have prepared everything by 6 p.m.?",
+          "ru": "Przygotujesz wszystko do 18:00?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — pomylenie z Future Simple",
+          "wrong": "❌ I will finish the task by tomorrow",
+          "right": "✅ I will have finished the task by tomorrow",
+          "note": "by tomorrow = termin → potrzebny jest wynik do danego momentu."
+        },
+        {
+          "title": "Błąd 2 — zła forma czasownika",
+          "wrong": "❌ will have finish",
+          "right": "✅ will have finished",
+          "note": "Po have — trzecia forma, nie podstawowa i nie Past Simple."
+        },
+        {
+          "title": "Błąd 3 — użycie bez punktu w przyszłości",
+          "wrong": "❌ I will have finished the task",
+          "right": "✅ I will finish the task",
+          "note": "Bez by / before / when / time Future Perfect zwykle nie jest potrzebny."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Kiedy potrzebny jest Future Perfect",
+      "triggers": [
+        {
+          "text": "by (by Monday, by 2030)"
+        },
+        {
+          "text": "before"
+        },
+        {
+          "text": "by the time"
+        },
+        {
+          "text": "when (w znaczeniu momentu w przyszłości)"
+        },
+        {
+          "text": "in two hours (jeśli chodzi o termin, a nie proces)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Simple",
+          "examples": [
+            {
+              "en": "I will finish the design tomorrow.",
+              "ru": "Skończę projekt jutro. (nacisk na czynność)"
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect",
+          "examples": [
+            {
+              "en": "I will have finished the design by tomorrow morning.",
+              "ru": "Do jutra rana projekt będzie już gotowy. (nacisk na wynik)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "future-perfect-continuous": {
+    "explain": {
+      "type": "explain",
+      "title": "Future Perfect Continuous — czynność, która będzie trwać do określonego momentu w przyszłości",
+      "description": "Jakby przenosimy się w przyszłość, oglądamy się wstecz i liczymy, jak długo (staż, czas trwania) proces już trwa do tej daty.",
+      "focusNote": "Nacisk na „staż” czynności do konkretnego momentu.",
+      "formula": "will have been + verb-ing",
+      "examples": [
+        {
+          "en": "By next year, I will have been living in Moscow for 10 years.",
+          "ru": "W przyszłym roku minie 10 lat, odkąd mieszkam w Moskwie."
+        },
+        {
+          "en": "I will not have been working here long enough to get a bonus by July.",
+          "ru": "Do lipca nie będę tu jeszcze pracować wystarczająco długo, żeby dostać premię."
+        },
+        {
+          "en": "How long will you have been studying by the time you graduate?",
+          "ru": "Jak długo już będziesz się uczyć, kiedy dostaniesz dyplom?"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — czas przyszły po „when/before/by the time”",
+          "wrong": "❌ By the time I will arrive, she will have been waiting for an hour.",
+          "right": "✅ By the time I arrive, she will have been waiting for an hour",
+          "note": "W częściach zdania z „when”, „before”, „by the time” nie stawiamy czasu przyszłego (will). Używamy Present Simple."
+        },
+        {
+          "title": "Błąd 2 — czasowniki stanu (Stative Verbs)",
+          "wrong": "❌ I will have been being a teacher for 20 years.",
+          "right": "✅ I will have been a teacher for 20 years.",
+          "note": "Czasowniki stanu (be, know, have itd.) nigdy nie występują w Continuous. Zamiast tego bierzemy Future Perfect."
+        },
+        {
+          "title": "Błąd 3 — pominięte „been”",
+          "wrong": "❌ Next month they will have working together for a year.",
+          "right": "✅ Next month they will have been working together for a year.",
+          "note": "Formuła jest długa, a „been” to obowiązkowy „klej” tej konstrukcji."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Kiedy potrzebny jest Future Perfect Continuous",
+      "triggers": [
+        {
+          "text": "obowiązkowe połączenie: By... (do jakiegoś czasu) + for... (przez jakiś okres);"
+        },
+        {
+          "text": "By the time... (do chwili, gdy...);"
+        },
+        {
+          "text": "Next year / Next month..."
+        },
+        {
+          "text": "when/before/after"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Future Continuous",
+          "examples": [
+            {
+              "en": "At 5 PM tomorrow, I will be working.",
+              "ru": "Jutro o 17:00 będę pracować. (Po prostu proces w konkretnym momencie jutro)."
+            }
+          ]
+        },
+        "right": {
+          "title": "Future Perfect Continuous",
+          "examples": [
+            {
+              "en": "By 5 PM tomorrow, I will have been working for 8 hours.",
+              "ru": "Jutro o 17:00 będę pracować (już) 8 godzin. (Ważny jest dla nas czas trwania procesu do tego punktu)."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "conditionals": {
+    "explain": {
+      "type": "explain",
+      "title": "Conditionals — warunki, które budują różne rzeczywistości",
+      "description": "Zdania warunkowe to konstrukcja z dwóch części: Warunek (If...) i Wynik. Typ zdania zależy od tego, na ile sytuacja jest realna.",
+      "focusNote": "Typ 0 i 1: świat realny (fakty i plany). Typ 2 i 3: świat wyobrażony (marzenia i żale).",
+      "formula": "If + Present Simple, will + V\nIf + Past Simple, would + V\nIf + Past Perfect, would have + V3",
+      "examples": [
+        {
+          "en": "If I have time, I will help you.",
+          "ru": "Jeśli będę mieć czas — a raczej będę — pomogę ci"
+        },
+        {
+          "en": "If I had time, I would help you.",
+          "ru": "Gdybym teraz miał(-a) czas — ale go nie mam, mam strasznie dużo pracy"
+        },
+        {
+          "en": "If I had had time, I would have helped you.",
+          "ru": "Gdybym wtedy, w przeszłości, miał(-a) czas — ale go nie było i pomocy też nie było"
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — „Will” w części z IF (najczęstszy!)",
+          "wrong": "❌ If it will rain, we won't go.",
+          "right": "✅ If it rains, we won't go.",
+          "note": "W angielskim sam warunek już wskazuje na przyszłość. Will tuż po If to gramatyczny nadmiar. Używamy Present Simple."
+        },
+        {
+          "title": "Błąd 2 — pomylenie 2. i 3. typu",
+          "wrong": "❌ If I would be rich, I would buy a car.",
+          "right": "✅ If I were rich, I would buy a car.",
+          "note": "Would nigdy nie stoi w części z If. Mieszka tylko w części z wynikiem. W warunku używamy czasu przeszłego (Past Simple dla teraźniejszości albo Past Perfect dla przeszłości)."
+        },
+        {
+          "title": "Błąd 3 — zapomniane „have” w 3. typie",
+          "wrong": "❌ If I had known, I would bought it.",
+          "right": "✅ If I had known, I would have bought it.",
+          "note": "3. typ to „ciężka artyleria”. Formuła wyniku jest długa: would + have + V3. Bez have konstrukcja się rozpada."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Tabela przesunięć i porównanie",
+      "triggers": [
+        {
+          "text": "If + Present Simple → will + V (realne/prawdopodobne w przyszłości)"
+        },
+        {
+          "text": "If + Past Simple → would + V (nierealne teraz / marzenie)"
+        },
+        {
+          "text": "If + Past Perfect → would have + V3 (żal za przeszłością)"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "2nd Conditional (unreal now)",
+          "examples": [
+            {
+              "en": "If I spoke French, I would live in Paris.",
+              "ru": "Nie mówię teraz po francusku i mieszkam tutaj. (Marzymy o tym, czego teraz nie ma)"
+            }
+          ]
+        },
+        "right": {
+          "title": "3rd Conditional (unreal past)",
+          "examples": [
+            {
+              "en": "If I had spoken French, I would have moved to Paris.",
+              "ru": "Wtedy nie znałem(-am) francuskiego, więc się nie przeprowadziłem(-am). (Żałujemy tego, co już się stało)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "passive-voice": {
+    "explain": {
+      "type": "explain",
+      "title": "Passive Voice — gdy czynność jest wykonywana NA obiekcie",
+      "description": "Używamy strony biernej, gdy nie jest ważne, kto wykonał czynność, albo gdy sam obiekt jest ważniejszy niż wykonawca.",
+      "focusNote": "Nacisk na to, CO się stało, a nie KTO to zrobił.",
+      "formula": "Subject + be (w odpowiednim czasie) + V3 (Past Participle)",
+      "examples": [
+        {
+          "en": "The house was built in 1990.",
+          "ru": "Dom został zbudowany w 1990 roku. (Przez kogo — nieważne, ważny jest sam dom)."
+        },
+        {
+          "en": "The emails are sent every morning.",
+          "ru": "E-maile są wysyłane każdego ranka."
+        },
+        {
+          "en": "New project will be finished soon.",
+          "ru": "Nowy projekt wkrótce zostanie skończony."
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — pominięcie czasownika „be”",
+          "wrong": "❌ This book written by Orwell.",
+          "right": "✅ This book was written by Orwell.",
+          "note": "Bez łącznika „be” to tylko zbiór słów. Czasownik „be” pokazuje czas (is/was/will be)."
+        },
+        {
+          "title": "Błąd 2 — zła forma czasownika",
+          "wrong": "❌ The window was broke.",
+          "right": "✅ The window was broken.",
+          "note": "W stronie biernej zawsze używa się tylko 3. formy czasownika (V3)."
+        },
+        {
+          "title": "Błąd 3 — zbędne passive (z czasownikami nieprzechodnimi)",
+          "wrong": "❌ The accident was happened yesterday.",
+          "right": "✅ The accident happened yesterday.",
+          "note": "Czasowniki typu happen (zdarzać się), arrive (przybywać), sleep (spać) nie mają formy biernej."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Jak zmieniać czasy w stronie biernej",
+      "triggers": [
+        {
+          "text": "Present Simple → am/is/are + V3 → The cake is eaten."
+        },
+        {
+          "text": "Past Simple → was/were + V3 → The cake was eaten."
+        },
+        {
+          "text": "Future Simple → will be + V3 → The cake will be eaten."
+        },
+        {
+          "text": "Present Continuous → am/is/are + being + V3 → The cake is being eaten now."
+        },
+        {
+          "text": "Past Continuous → was/were + being + V3 → The room was being cleaned when I arrived."
+        },
+        {
+          "text": "Present Perfect → have/has been + V3 → The cake has been eaten."
+        },
+        {
+          "text": "Past Perfect Passive → had been + V3 → The room had been cleaned before they came."
+        },
+        {
+          "text": "Future Perfect Passive → will have been + V3 → The work will have been done."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "—",
+          "examples": []
+        },
+        "right": {
+          "title": "—",
+          "examples": [],
+          "note": "Jeśli próbujesz dać do strony biernej Future Continuous albo dowolny Perfect Continuous, wyjdzie zbyt ciężko. W takich przypadkach zwykle wybiera się Simple/Perfect albo zmienia sformułowanie."
+        }
+      }
+    }
+  },
+  "modal-verbs": {
+    "explain": {
+      "type": "explain",
+      "title": "Modal Verbs — czasowniki, które zmieniają „smak” czynności",
+      "description": "Czasowniki modalne nie odmieniają się przez osoby (żadnego -s przy he/she), nie potrzebują czasowników posiłkowych do/does w pytaniu i zawsze wymagają po sobie „gołego” bezokolicznika (czasownika bez partykuły to).",
+      "focusNote": "Nacisk na funkcję: pozwolenie, polecenie, fizyczna umiejętność lub prawdopodobieństwo.",
+      "formula": "Subject + Modal Verb + V (infinitive without \"to\")",
+      "examples": [
+        {
+          "en": "I can swim.",
+          "ru": "Umiem pływać. (Fizyczna umiejętność)."
+        },
+        {
+          "en": "You should see a doctor.",
+          "ru": "Idź lepiej do lekarza. (Rada)."
+        },
+        {
+          "en": "It might rain later.",
+          "ru": "Później może padać. (Prawdopodobieństwo)."
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — „to” po czasowniku modalnym",
+          "wrong": "❌ I must to go now.",
+          "right": "✅ I must go now.",
+          "note": "Po większości czasowników modalnych (must, can, should, may, will) partykuła to jest zakazana. Wyjątek — czasowniki półmodalne, takie jak have to czy ought to."
+        },
+        {
+          "title": "Błąd 2 — końcówka „-s” w 3. osobie",
+          "wrong": "❌ He cans speak French.",
+          "right": "✅ He can speak French.",
+          "note": "Czasowniki modalne nie mają form. „Zastygły” w jednej postaci dla wszystkich zaimków: I can, You can, He can — forma jest zawsze taka sama."
+        },
+        {
+          "title": "Błąd 3 — „Must not” vs „Don’t have to”",
+          "wrong": "❌ You mustn't wear a tie, but you can if you want.",
+          "right": "✅ You don't have to wear a tie, but you can if you want.",
+          "note": "Mustn't = surowy zakaz (nie wolno! niebezpieczne!). Don't have to = nie ma potrzeby (nie trzeba, ale jak chcesz — możesz)."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Tabela przesunięć i porównanie",
+      "triggers": [
+        {
+          "text": "Ability: Can, Could."
+        },
+        {
+          "text": "Obligation: Must, Have to."
+        },
+        {
+          "text": "Advice: Should, Ought to, Had better."
+        },
+        {
+          "text": "Possibility: May, Might, Could."
+        },
+        {
+          "text": "Permission: Can, May, Could."
+        },
+        {
+          "text": "Prohibition: Mustn't."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Internal Obligation",
+          "examples": [
+            {
+              "en": "I must call my mom.",
+              "ru": "Muszę zadzwonić do mamy. (To moja osobista potrzeba. To moja własna decyzja, bo tęsknię albo od dawna nie dzwoniłem(-am))."
+            }
+          ]
+        },
+        "right": {
+          "title": "External Obligation",
+          "examples": [
+            {
+              "en": "I have to call my client.",
+              "ru": "Muszę zadzwonić do klienta. (To moja praca. Jest procedura lub umowa. To nie moja osobista potrzeba, lecz obowiązek)."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "reported-speech": {
+    "explain": {
+      "type": "explain",
+      "title": "Reported Speech — przekazywanie cudzych słów bez cytowania (własnymi słowami)",
+      "description": "Kiedy przekazujemy czyjeś słowa, zwykle robimy to już po tym, jak zostały wypowiedziane. Dlatego robimy „krok wstecz” w czasie (Backshift): teraźniejszość staje się przeszłością, a przeszłość — „zaprzeszłością” (Past Perfect). Zmienia się też punkt widzenia: „ja” zamienia się w „on/ona”, a „tutaj” staje się „tam”.",
+      "focusNote": "Nacisk: przekazujemy sens, dlatego często cofamy czas i zmieniamy określenia czasu/miejsca.",
+      "formula": "Subject + said / told (+ object) + (that) + clause (przesunięcie czasu wstecz)",
+      "examples": [
+        {
+          "en": "\"I am busy now.\" → He said (that) he was busy then.",
+          "ru": "„Jestem teraz zajęty”. → Powiedział, że jest wtedy zajęty. (Present Simple → Past Simple. Now zamieniło się w then)."
+        },
+        {
+          "en": "\"I will call you tomorrow.\" → She told me she would call me the next day.",
+          "ru": "„Zadzwonię do ciebie jutro”. → Powiedziała mi, że zadzwoni następnego dnia. (Will → Would. Tomorrow stało się the next day)."
+        },
+        {
+          "en": "\"I bought a car.\" → He said he had bought a car.",
+          "ru": "„Kupiłem samochód”. → Powiedział, że kupił samochód. (Past Simple → Past Perfect, bo zakup był przed rozmową)."
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — Say vs Tell",
+          "wrong": "❌ He said me that he was tired.",
+          "right": "✅ He told me that he was tired. / He said that he was tired.",
+          "note": "Tell wymaga odbiorcy (komu powiedziano? — me, him, us). Say używamy, gdy nie podajemy, komu to powiedziano (albo dodajemy to: said to me)."
+        },
+        {
+          "title": "Błąd 2 — szyk wyrazów w pytaniu zależnym",
+          "wrong": "❌ She asked where was I going.",
+          "right": "✅ She asked where I was going.",
+          "note": "W mowie zależnej pytanie zamienia się w zwykłe zdanie twierdzące. Szyk staje się prosty (podmiot + orzeczenie). Czasowniki posiłkowe (do, does, did) znikają."
+        },
+        {
+          "title": "Błąd 3 — brak zmiany określeń czasu (Time markers)",
+          "wrong": "❌ He said he arrived yesterday.",
+          "right": "✅ He said he had arrived the day before.",
+          "note": "Jeśli przekazujemy słowa po jakimś czasie, „yesterday” (wczoraj) już nie pasuje — zmieniamy na the day before i często robimy backshift."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Tabela przesunięć i porównanie",
+      "triggers": [
+        {
+          "text": "Present Simple (do) → Past Simple (did)"
+        },
+        {
+          "text": "Present Continuous (am doing) → Past Continuous (was doing)"
+        },
+        {
+          "text": "Present Perfect (have done) → Past Perfect (had done)"
+        },
+        {
+          "text": "Past Simple (did) → Past Perfect (had done)"
+        },
+        {
+          "text": "Will → Would"
+        },
+        {
+          "text": "Can → Could"
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Direct Speech",
+          "examples": [
+            {
+              "en": "Have you finished the report?",
+              "ru": "„Skończyłeś(-aś) raport?” (To pytanie. Intonacja pytająca. Czasownik stoi przed podmiotem. Jesteśmy w chwili rozmowy)."
+            }
+          ]
+        },
+        "right": {
+          "title": "Reported Speech",
+          "examples": [
+            {
+              "en": "My boss asked if I had finished the report.",
+              "ru": "Szef zapytał, czy skończyłem(-am) raport. (To już nie pytanie, lecz relacja z faktu, że padło pytanie. Pojawia się „if”. Czas cofnął się: Have → Had)."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "gerund-and-infinitive": {
+    "explain": {
+      "type": "explain",
+      "title": "Gerund & Infinitive — dwie formy czasownika w roli „rzeczownika”",
+      "description": "Zarówno gerund (-ing), jak i bezokolicznik (to + V) odpowiadają na pytanie „co robić?”. Wybór zależy od tego, jakie słowo stoi przed nimi.",
+      "focusNote": "Gerund często odbieramy jako proces lub nawykową czynność. Bezokolicznik często odbieramy jako cel, konkretny zamiar lub przyszłą czynność.",
+      "formula": "Gerund: V + -ing\nInfinitive: to + V",
+      "examples": [
+        {
+          "en": "I enjoy reading books.",
+          "ru": "Uwielbiam czytać książki. (Proces sprawia przyjemność)."
+        },
+        {
+          "en": "I decided to read this book.",
+          "ru": "Postanowiłem(-am) przeczytać tę książkę. (Zamiar, cel na przyszłość)."
+        },
+        {
+          "en": "Smoking is bad for health.",
+          "ru": "Palenie szkodzi zdrowiu. (Czynność w roli podmiotu — częściej gerund)."
+        }
+      ]
+    },
+    "mistakes": {
+      "type": "mistakes",
+      "mistakes": [
+        {
+          "title": "Błąd 1 — „To” po czasownikach wymagających gerundu",
+          "wrong": "❌ I finished to do my homework.",
+          "right": "✅ I finished doing my homework.",
+          "note": "Po czasowniku finish (a także avoid, suggest, enjoy) zawsze stoi gerund. Trzeba to po prostu zapamiętać jako listę wyjątków."
+        },
+        {
+          "title": "Błąd 2 — bezokolicznik po przyimkach",
+          "wrong": "❌ Thank you for to help me.",
+          "right": "✅ Thank you for helping me.",
+          "note": "Zapamiętaj złotą zasadę: po każdym przyimku (of, in, at, for, about, without) stoi tylko gerund. Bezokolicznik nie lubi się z przyimkami."
+        },
+        {
+          "title": "Błąd 3 — pomyłka w wyrażeniu „look forward to”",
+          "wrong": "❌ I look forward to see you.",
+          "right": "✅ I look forward to seeing you.",
+          "note": "Tutaj to nie jest częścią bezokolicznika, tylko przyimkiem. A już wiemy: po przyimku potrzebny jest gerund."
+        }
+      ]
+    },
+    "whenToUse": {
+      "type": "whenToUse",
+      "title": "Tabela przesunięć i porównanie",
+      "triggers": [
+        {
+          "text": "Gerund: avoid, imagine, keep, mind, suggest, finish, fancy, give up."
+        },
+        {
+          "text": "Infinitive: agree, decide, hope, learn, plan, promise, want, would like."
+        }
+      ],
+      "comparison": {
+        "left": {
+          "title": "Gerund (-ing)",
+          "examples": [
+            {
+              "en": "I enjoy reading books.",
+              "ru": "Lubię sam proces: czytanie jako zajęcie."
+            },
+            {
+              "en": "Thank you for helping me.",
+              "ru": "Po przyimku for potrzebny jest gerund."
+            }
+          ]
+        },
+        "right": {
+          "title": "Infinitive (to + V)",
+          "examples": [
+            {
+              "en": "I decided to read this book.",
+              "ru": "Decyzja/cel: bezokolicznik często mówi o zamiarze."
+            },
+            {
+              "en": "I want to learn English.",
+              "ru": "Po want zwykle używamy to + V."
+            }
+          ]
+        }
+      }
+    }
+  }
+}
