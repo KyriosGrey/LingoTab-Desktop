@@ -40,6 +40,19 @@ LingoTab Desktop is a small Windows app that lives in the tray and, from time to
 
 ---
 
+### 🎙 AI dialogs
+
+Short voice conversations in English (3–5 minutes) with an AI partner — so you don't just know the words, you use them.
+
+* **Press and speak** — press the button and talk, press it again to finish your reply. The partner answers by voice, and the whole conversation is shown as text in the chat.
+* **Corrections right in the chat** — a corrected version appears under your reply: changed words are highlighted, the explanation appears on hover. The partner never corrects you out loud or interrupts the flow.
+* **Topic, goal and reply limit** — each conversation takes a random topic from your list; a goal and the number of replies are optional. When the goal is reached or the replies run out, the partner says goodbye on its own.
+* **Make it yours** — the partner's voice, your level, the grammar you want to practise and words you'd like to use. Everything is set in plain text.
+* **Needs a Google Gemini key** — it's free, and you can get one in [Google AI Studio](https://aistudio.google.com/apikey) in a couple of minutes. The key is stored only in the `data` folder. Your voice and replies go to Google under your key; on the free tier Google may use them to improve its models. The app itself doesn't save conversations.
+* **Needs a microphone and an internet connection.**
+
+---
+
 ### Build from source
 
 You need [Node.js](https://nodejs.org/) 20+ and [Rust](https://www.rust-lang.org/tools/install) (stable), plus the [Tauri prerequisites for Windows](https://tauri.app/start/prerequisites/).
@@ -66,5 +79,6 @@ If you found this app useful, please consider supporting me. I plan to continue 
 
 * Word definitions and pronunciation come from [Wiktionary](https://www.wiktionary.org/) (via the Wikimedia and Wiktionary APIs), with [Free Dictionary API](https://github.com/meetDeveloper/freeDictionaryAPI) as a fallback source.
 * Usage examples come from [Tatoeba](https://tatoeba.org/), a collection of sentences translated by volunteers, licensed under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).
+* Voice dialogs run on [Google Gemini](https://ai.google.dev/).
 * Built with [Tauri](https://tauri.app/) and [Vue](https://vuejs.org/).
 * The word lists and the original idea come from the [LingoTab extension](https://github.com/KyriosGrey/LingoTab).
