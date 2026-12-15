@@ -1,4 +1,5 @@
 use std::{
+    collections::BTreeMap,
     fs,
     path::{Path, PathBuf},
     sync::{
@@ -88,6 +89,17 @@ struct Settings {
     // уже стоит (в их файле этого поля нет), окно не появилось; новой установке без файла
     // настроек load_settings ставит false.
     onboarding_done: bool,
+    // Голосовые диалоги: ключ Gemini API пользователя. Хранится открытым текстом, как и остальные
+    // настройки: программа переносная, ключ никуда, кроме Google, не отправляется.
+    gemini_key: String,
+    // Голос собеседника (готовый голос Gemini) и сколько реплик пользователя в одном разговоре.
+    dialog_voice: String,
+    dialog_max_turns: u32,
+    // Блоки промта, которые пользователь изменил: ключ блока → текст. Блока нет — действует текст
+    // по умолчанию (он зависит от языка интерфейса и живёт в src/dialogs/prompt.ts).
+    dialog_prompt: BTreeMap<String, String>,
+    // Тема прошлого разговора, чтобы следующая не повторила её подряд.
+    dialog_last_topic: String,
 }
 
 // Левый верхний угол окна карточки в пикселях экрана.
@@ -129,6 +141,11 @@ impl Default for Settings {
             swipe_hints_shown: 0,
             repetition_strip: true,
             onboarding_done: true,
+            gemini_key: String::new(),
+            dialog_voice: "Kore".into(),
+            dialog_max_turns: 8,
+            dialog_prompt: BTreeMap::new(),
+            dialog_last_topic: String::new(),
         }
     }
 }

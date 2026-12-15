@@ -43,6 +43,13 @@ export interface Settings {
   repetitionStrip: boolean;
   // Окно первого запуска пройдено (false только у новой установки).
   onboardingDone: boolean;
+  // Голосовые диалоги: ключ Gemini API, голос, лимит реплик, изменённые блоки промта
+  // (нет блока — текст по умолчанию из dialogs/prompt.ts) и тема прошлого разговора.
+  geminiKey: string;
+  dialogVoice: string;
+  dialogMaxTurns: number;
+  dialogPrompt: Record<string, string>;
+  dialogLastTopic: string;
 }
 
 export function getSettings() {
