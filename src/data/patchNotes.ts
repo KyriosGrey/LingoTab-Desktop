@@ -14,6 +14,27 @@ export interface PatchNote {
 
 const PATCH_NOTES: PatchNote[] = [
   {
+    version: "1.1.0",
+    date: "2026-12",
+    changes: {
+      en: [
+        "Dialogs: short voice conversations in English with an AI partner (Google Gemini, your own free key). Random topic, optional goal and reply limit, partner voice and prompt settings.",
+        "Corrections right in the chat: mistakes in your replies are fixed under them, changed words are highlighted, the explanation appears on hover.",
+        "Learned from the word page: for a word you are learning, the checkmark marks it as learned; click again to return it to Learning.",
+      ],
+      ru: [
+        "Диалоги: короткие голосовые разговоры на английском с ИИ-собеседником (Google Gemini, ваш бесплатный ключ). Случайная тема, цель и лимит реплик по желанию, настройки голоса и промта.",
+        "Исправления прямо в чате: ошибки в ваших репликах исправляются под ними, изменённые слова подсвечены, пояснение — по наведению.",
+        "«Выучил» на странице слова: у изучаемого слова галочка отправляет его в выученные, повторный клик возвращает в изучаемые.",
+      ],
+      uk: [
+        "Діалоги: короткі голосові розмови англійською з ШІ-співрозмовником (Google Gemini, ваш безкоштовний ключ). Випадкова тема, мета й ліміт реплік за бажанням, налаштування голосу та запиту.",
+        "Виправлення просто в чаті: помилки у ваших репліках виправляються під ними, змінені слова підсвічено, пояснення — при наведенні.",
+        "«Вивчено» на сторінці слова: у слова, яке ви вивчаєте, галочка позначає його вивченим, повторне натискання повертає до вивчення.",
+      ],
+    },
+  },
+  {
     version: "1.0.0",
     date: "2026-11",
     intro: {

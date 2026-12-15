@@ -331,12 +331,24 @@ watch([() => props.word, hidden, () => phonetic.value?.audio], async () => {
         <button class="word-view__action" data-tip="Google Translate" aria-label="Google Translate" @click="openGoogleTranslate">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.87 15.07l-2.54-2.51l.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35C8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5l3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7l1.62-4.33L19.12 17z" /></svg>
         </button>
+        <!-- Как на карточке: слово в «Изучаю» — следующий шаг «Выучил» (галочка). Выученное слово
+             показывает подсвеченную галочку, нажатие возвращает его в «Изучаю». -->
         <button
+          v-if="currentMark === 'learning' || currentMark === 'learned'"
           class="word-view__action"
-          :class="{ 'word-view__action--active': currentMark === 'learning' }"
-          :data-tip="currentMark === 'learning' ? t('action.removeFromLearning') : t('action.markLearning')"
-          :aria-label="currentMark === 'learning' ? t('action.removeFromLearning') : t('action.markLearning')"
-          @click="toggleMark('learning')"
+          :class="{ 'word-view__action--active': currentMark === 'learned' }"
+          :data-tip="currentMark === 'learned' ? t('action.backToLearning') : t('action.markLearned')"
+          :aria-label="currentMark === 'learned' ? t('action.backToLearning') : t('action.markLearned')"
+          @click="emit('mark', word.toLowerCase(), currentMark === 'learned' ? 'learning' : 'learned')"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10s10-4.48 10-10S17.52 2 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8s8 3.59 8 8s-3.59 8-8 8m4.59-12.42L10 14.17l-2.59-2.58L6 13l4 4l8-8z" /></svg>
+        </button>
+        <button
+          v-else
+          class="word-view__action"
+          :data-tip="t('action.markLearning')"
+          :aria-label="t('action.markLearning')"
+          @click="emit('mark', word.toLowerCase(), 'learning')"
         >
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17 11v6.97l-5-2.14l-5 2.14V5h6V3H7c-1.1 0-2 .9-2 2v16l7-3l7 3V11zm4-4h-2v2h-2V7h-2V5h2V3h2v2h2z" /></svg>
         </button>

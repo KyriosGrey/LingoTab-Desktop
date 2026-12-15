@@ -18,6 +18,7 @@ import { invoke } from "@tauri-apps/api/core";
 import EditWordModal from "./EditWordModal.vue";
 import HistoryView from "./HistoryView.vue";
 import SentencesView from "./SentencesView.vue";
+import DialogsView, { type DialogsTab } from "./DialogsView.vue";
 import { getWordMarks, setWordMark, type WordMark, type WordMarks } from "./marks";
 import MarksView from "./MarksView.vue";
 import { getSettings, setSettings, type Settings } from "./settings";
@@ -36,7 +37,7 @@ import {
 import { addToHistory, getHistory, pickRandomWord } from "./words";
 import WordView, { type SpoilerMode } from "./WordView.vue";
 
-type Page = "word" | "marks" | "sentences" | "history" | "sources" | "settings" | "updates";
+type Page = "word" | "marks" | "sentences" | "dialogs" | "history" | "sources" | "settings" | "updates";
 
 const appWindow = getCurrentWindow();
 
@@ -46,6 +47,7 @@ const PAGE_TITLE_KEYS: Record<Page, MessageKey> = {
   word: "nav.word",
   marks: "nav.marks",
   sentences: "nav.sentences",
+  dialogs: "nav.dialogs",
   history: "nav.history",
   sources: "nav.sources",
   settings: "nav.settings",
@@ -74,6 +76,8 @@ const activePage = ref<Page>(new URLSearchParams(window.location.search).get("pa
 // Какая вкладка открыта на странице «Предложения» и счётчики для её подпунктов в меню.
 const sentencesTab = ref<"practice" | "packs">("practice");
 const sentencesCounts = ref<{ progress?: string, packs?: number }>({});
+// Какая вкладка открыта на странице «Диалоги».
+const dialogsTab = ref<DialogsTab>("talk");
 const settings = ref<Settings>();
 const history = ref<string[]>([]);
 const userLists = ref<UserList[]>([]);
@@ -115,6 +119,15 @@ const sidebarGroups = computed<SidebarGroup[]>(() => [
         children: [
           { key: "practice", title: t("sub.practice"), badge: sentencesCounts.value.progress },
           { key: "packs", title: t("sub.packs"), badge: sentencesCounts.value.packs },
+        ],
+      },
+      {
+        key: "dialogs",
+        title: t(PAGE_TITLE_KEYS.dialogs),
+        icon: "dialogs",
+        children: [
+          { key: "talk", title: t("sub.talk") },
+          { key: "settings", title: t("sub.dialogSettings") },
         ],
       },
       { key: "history", title: t(PAGE_TITLE_KEYS.history), icon: "history" },
@@ -159,6 +172,7 @@ watch(activePage, async () => {
 const activeChild = computed(() => {
   if (activePage.value === "marks") return marksTab.value;
   if (activePage.value === "sentences") return sentencesTab.value;
+  if (activePage.value === "dialogs") return dialogsTab.value;
   return visibleSection.value;
 });
 
@@ -195,6 +209,10 @@ function onSelectChild(page: string, child: string) {
   }
   if (page === "sentences") {
     sentencesTab.value = child as "practice" | "packs";
+    return;
+  }
+  if (page === "dialogs") {
+    dialogsTab.value = child as DialogsTab;
     return;
   }
   const target = sectionElements().find((element) => element.dataset.section === child);
@@ -428,6 +446,13 @@ onMounted(async () => {
             @counts="(progress, packs) => (sentencesCounts = { progress, packs })"
             @update="(key, value) => update(key, value as never)"
             @save-failed="saveFailed = true"
+          />
+
+          <DialogsView
+            v-else-if="activePage === 'dialogs'"
+            v-model:tab="dialogsTab"
+            :settings="settings"
+            @update="(key, value) => update(key, value as never)"
           />
 
           <HistoryView
