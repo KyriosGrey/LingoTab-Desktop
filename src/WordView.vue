@@ -4,13 +4,10 @@ export type SpoilerMode = "none" | "word" | "translation";
 </script>
 
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
+import { computed, ref, watch } from "vue";
 import { openUrl } from "@tauri-apps/plugin-opener";
 import Skeleton from "./components/Skeleton.vue";
 import TranslationTooltip from "./components/TranslationTooltip.vue";
-import type { IWordDefinition } from "./dictionary/wordEntry";
-import { loadWordEntry } from "./dictionary/wordProvider";
-import { getWordExamples, type IWordExample } from "./examples/wordExamples";
 import { highlightWord } from "./highlightWord";
 import { t } from "./i18n";
 import { markOf, type WordMark, type WordMarks } from "./marks";
@@ -18,9 +15,12 @@ import type { Settings } from "./settings";
 import ActionButton from "./components/ActionButton.vue";
 import PrimaryButton from "./components/PrimaryButton.vue";
 import RepetitionStrip from "./components/RepetitionStrip.vue";
-import { currentFailureReason, reportFailure } from "./translate/failureNotice";
-import { guessSourceLanguage, translateWord } from "./translate/translateText";
-import { findOwnTranslation, type OwnExamples, type OwnTranslations, type UserList } from "./userLists";
+import { guessSourceLanguage } from "./translate/translateText";
+import type { OwnExamples, OwnTranslations, UserList } from "./userLists";
+import { useWordDefinition } from "./word/definition";
+import { useWordExamples } from "./word/examples";
+import { useFitWord } from "./word/fitWord";
+import { useWordTranslation } from "./word/translation";
 
 const props = defineProps<{
   word: string
@@ -55,154 +55,10 @@ function toggleMark(mark: WordMark) {
   emit("mark", props.word.toLowerCase(), currentMark.value === mark ? "none" : mark);
 }
 
-// Перевод слова: undefined — ещё грузится.
-const translation = ref<string>();
-const translationFailed = ref(false);
-let translateAbort: AbortController | undefined;
-
-async function loadTranslation() {
-  const current = props.word;
-  // Перевод прошлого слова больше не нужен — отменяем его запрос.
-  translateAbort?.abort();
-  const abort = new AbortController();
-  translateAbort = abort;
-  translation.value = undefined;
-  translationFailed.value = false;
-  if (!current) return;
-
-  // Свой перевод из списков пользователя важнее сетевого и не требует интернета.
-  const own = findOwnTranslation(current, props.userLists, props.ownTranslations);
-  if (own) {
-    translation.value = own;
-    return;
-  }
-
-  try {
-    const translated = await translateWord(current, props.settings.translationLanguage, abort.signal);
-    if (!abort.signal.aborted) translation.value = translated;
-  }
-  catch {
-    if (abort.signal.aborted) return;
-    translationFailed.value = true;
-    // Не ответил ни один переводчик — об этом сообщает плашка наверху окна.
-    reportFailure(currentFailureReason());
-  }
-}
-
-// Карандаш после перевода открывает окно правки слова. Он окрашен акцентным цветом,
-// если перевод свой, а не получен из сети, как в расширении.
-const hasOwnTranslation = computed(() =>
-  !!findOwnTranslation(props.word, props.userLists, props.ownTranslations));
-
-// Словарная статья: значения по частям речи, транскрипция, произношение.
-const definition = ref<IWordDefinition>();
-const isLoading = ref(false);
-const loadFailed = ref(false);
-const activeMeaningIndex = ref(0);
-let latestRequestedWord = "";
-
-// У слова с несколькими происхождениями (wine, bear, lead) словарь отдаёт части речи
-// по каждому происхождению отдельно: Noun, Verb, Noun, Verb. Склеиваем одинаковые в одну
-// вкладку: порядок — по первому появлению, значения — по порядку, без повторов.
-function mergeSamePartsOfSpeech(entry: IWordDefinition): IWordDefinition {
-  const meanings: IWordDefinition["meanings"] = [];
-  for (const meaning of entry.meanings) {
-    const same = meanings.find((m) => m.partOfSpeech === meaning.partOfSpeech);
-    if (!same) {
-      meanings.push({ ...meaning, definitions: [...meaning.definitions] });
-      continue;
-    }
-    for (const def of meaning.definitions)
-      if (!same.definitions.some((d) => d.definition === def.definition))
-        same.definitions.push(def);
-  }
-  return { ...entry, meanings };
-}
-
-async function loadDefinition() {
-  const current = props.word;
-  latestRequestedWord = current;
-  definition.value = undefined;
-  loadFailed.value = false;
-  activeMeaningIndex.value = 0;
-  if (!current) return;
-
-  isLoading.value = true;
-  try {
-    const entries = await loadWordEntry(current, props.settings.dictionarySource);
-    // Пока шла загрузка, могли выбрать другое слово — тогда этот ответ уже не нужен.
-    if (latestRequestedWord !== current) return;
-    definition.value = entries[0] && mergeSamePartsOfSpeech(entries[0]);
-    loadFailed.value = !entries[0];
-  }
-  catch {
-    if (latestRequestedWord === current) loadFailed.value = true;
-  }
-  finally {
-    if (latestRequestedWord === current) isLoading.value = false;
-  }
-}
-
-watch(
-  [() => props.word, () => props.settings.translationLanguage, () => props.userLists, () => props.ownTranslations],
-  loadTranslation,
-  { immediate: true },
-);
-watch(
-  [() => props.word, () => props.settings.dictionarySource],
-  loadDefinition,
-  { immediate: true },
-);
-
-// Примеры использования. Как в расширении, их вкладка стоит первой и открыта по умолчанию:
-// примеры показывают слово в деле. Свои примеры пользователя заменяют примеры Tatoeba,
-// и запрос к Tatoeba тогда не делается вовсе.
-const ownExamples = computed(() => props.ownExamples[props.word.toLowerCase()] ?? []);
-const hasOwnExamples = computed(() => ownExamples.value.length > 0);
-const tatoebaExamples = ref<IWordExample[]>([]);
-const examples = computed(() => hasOwnExamples.value ? ownExamples.value : tatoebaExamples.value);
-const isExamplesLoading = ref(false);
-const isExamplesTabActive = ref(true);
-let latestExamplesWord = "";
-// Заглушка на вкладке примеров держится не дольше этого времени. Сам запрос продолжается
-// в фоне: если ответ придёт позже, вкладка «Примеры» появится, а примеры сохранятся на диск.
-const EXAMPLES_SKELETON_MS = 8000;
-
-async function loadExamples() {
-  const current = props.word;
-  latestExamplesWord = current;
-  tatoebaExamples.value = [];
-  isExamplesLoading.value = false;
-  isExamplesTabActive.value = true;
-  if (!current || !props.settings.showWordExamples || hasOwnExamples.value) return;
-
-  isExamplesLoading.value = true;
-  let gaveUpWaiting = false;
-  const skeletonTimer = window.setTimeout(() => {
-    if (latestExamplesWord !== current) return;
-    gaveUpWaiting = true;
-    isExamplesLoading.value = false;
-  }, EXAMPLES_SKELETON_MS);
-
-  const found = await getWordExamples(current, props.settings.translationLanguage);
-  window.clearTimeout(skeletonTimer);
-  // Пока шла загрузка, могли выбрать другое слово — тогда этот ответ уже не нужен.
-  if (latestExamplesWord !== current) return;
-  // Опоздавшие примеры не должны выдёргивать человека из значений, которые он уже читает:
-  // вкладка появляется, но сама не открывается.
-  if (gaveUpWaiting && found.length) isExamplesTabActive.value = false;
-  tatoebaExamples.value = found;
-  isExamplesLoading.value = false;
-}
-
-watch(
-  [() => props.word, () => props.settings.translationLanguage, () => props.settings.showWordExamples, hasOwnExamples],
-  loadExamples,
-  { immediate: true },
-);
-
-const hasExamples = computed(() => examples.value.length > 0 || isExamplesLoading.value);
-const showExamples = computed(() => hasExamples.value && isExamplesTabActive.value);
+// Перевод, словарная статья и примеры загружаются в своих файлах (папка word/).
+const { translation, translationFailed, hasOwnTranslation } = useWordTranslation(props);
+const { definition, isLoading, loadFailed, activeMeaningIndex, phonetic, activeMeaning } = useWordDefinition(props);
+const { hasOwnExamples, examples, isExamplesLoading, isExamplesTabActive, hasExamples, showExamples } = useWordExamples(props);
 
 function selectMeaning(index: number) {
   activeMeaningIndex.value = index;
@@ -230,59 +86,16 @@ function openTatoeba() {
   openUrl("https://tatoeba.org");
 }
 
-// Тот же выбор, что в расширении (Phonetic.vue): лучше всего запись и со звуком, и с транскрипцией.
-const phonetic = computed(() => {
-  const phonetics = definition.value?.phonetics ?? [];
-  return phonetics.find((p) => p.audio && p.text)
-    || phonetics.find((p) => p.audio)
-    || phonetics.find((p) => p.text);
-});
-
-const activeMeaning = computed(() => definition.value?.meanings[activeMeaningIndex.value]);
-
 function listen() {
   if (phonetic.value?.audio)
     new Audio(phonetic.value.audio).play();
 }
 
-// Длинное слово не помещается в строку с кнопками: шрифт уменьшается ровно настолько,
-// чтобы слово влезло, но не мельче WORD_MIN_FONT. Если и этого мало — многоточие,
-// полное слово видно в подсказке. Ширина текста растёт пропорционально размеру шрифта,
-// поэтому нужный размер считается одним делением.
-const WORD_FONT = 56;
-const WORD_MIN_FONT = 32;
+// Длинное слово уменьшается, чтобы влезть в строку с кнопками (word/fitWord.ts).
 const headwordEl = ref<HTMLElement>();
 const wordEl = ref<HTMLElement>();
-const isWordCut = ref(false);
+const { isWordCut } = useFitWord(headwordEl, wordEl, [() => props.word, hidden, () => phonetic.value?.audio]);
 
-function fitWord() {
-  const el = wordEl.value;
-  if (!el) return;
-  el.style.fontSize = "";
-  isWordCut.value = false;
-  if (el.scrollWidth <= el.clientWidth) return;
-  // Запас 2 %: ширины округляются до пикселя, и размер «впритык» иногда всё же даёт многоточие.
-  const size = Math.max(WORD_MIN_FONT, Math.floor(WORD_FONT * 0.98 * el.clientWidth / el.scrollWidth));
-  el.style.fontSize = `${size}px`;
-  isWordCut.value = el.scrollWidth > el.clientWidth;
-}
-
-// Пересчёт — при новом слове, после раскрытия спойлера, при изменении ширины окна
-// и когда догрузится шрифт Inter: до этого слово меряется запасным шрифтом другой ширины.
-const headwordObserver = new ResizeObserver(() => fitWord());
-onMounted(() => {
-  if (headwordEl.value) headwordObserver.observe(headwordEl.value);
-  document.fonts.addEventListener("loadingdone", fitWord);
-  document.fonts.ready.then(fitWord);
-});
-onBeforeUnmount(() => {
-  headwordObserver.disconnect();
-  document.fonts.removeEventListener("loadingdone", fitWord);
-});
-watch([() => props.word, hidden, () => phonetic.value?.audio], async () => {
-  await nextTick();
-  fitWord();
-});
 </script>
 
 <template>
