@@ -13,20 +13,14 @@
 //   или программа сообщила, что реплика последняя), либо пользователь кнопкой «Завершить».
 // Всё, что держит память и звук (соединение, микрофон, звуковые потоки), освобождается в cleanup().
 import { reactive } from "vue";
-import { buildPrompt, blockText } from "./prompt";
-import { diffWords, type DiffPart } from "./diff";
+import { buildPrompt, END_TOOL } from "./prompt";
+import { createCorrector } from "./corrector";
+import type { ErrorKind, Message, Phase, Status } from "./types";
 import type { Settings } from "../settings";
 
 const LIVE_MODEL = "models/gemini-4-live";
-const CORRECTOR_MODEL = "gemini-3.5-flash-lite";
 const LIVE_URL = "wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent";
 
-const END_TOOL = {
-  functionDeclarations: [{
-    name: "end_conversation",
-    description: "Ends the practice session. Call it only right after you have said goodbye to the learner.",
-  }],
-};
 // Модель может вызвать end_conversation, не попрощавшись (в первом тесте: вопрос и сразу конец).
 // Тогда программа отдельно просит прощание. Признак — последняя реплика собеседника кончается
 // вопросом. Просьба не кладётся в ответ на вызов функции: такой текст модель зачитывала вслух.
@@ -36,34 +30,6 @@ const GOODBYE_NOTE = "(Note from the app, not from the learner: the session is o
 const GOODBYE_QUIET_MS = 2500;
 const GOODBYE_START_MS = 6000;
 const GOODBYE_MAX_MS = 15000;
-
-const CORRECTOR_PROMPT = `You check the grammar of an English learner's spoken sentence. The text is a speech transcript, so ignore punctuation and capitalization.
-Fix only clear mistakes: grammar, tense, word choice, word order, missing or extra words. Keep the learner's meaning, words and casual style as much as possible.
-If a phrase is already correct (even if it could be said more nicely), leave it exactly as it is. Do not add words for style, do not swap correct words for synonyms.
-Use the previous tutor line as context (for example, to see which tense the answer needs).
-Reply with JSON only: {"hasErrors": boolean, "corrected": string, "explanation": string}.
-"explanation" is one short sentence in {language} about the main mistake (empty string if there are no errors).`;
-
-export type Phase = "idle" | "connecting" | "active" | "ending" | "ended" | "error";
-export type Status = "connecting" | "aiStarts" | "yourTurn" | "recording" | "thinking" | "speaking" | "goodbye" | "ended" | "interrupted";
-export type ErrorKind = "mic" | "limit" | "key" | "connection";
-
-export interface Check {
-  state: "checking" | "ok" | "fixed" | "failed"
-  parts?: DiffPart[]
-  explanation?: string
-}
-
-export interface Message {
-  id: number
-  role: "ai" | "user"
-  text: string
-  // Реплика ещё пишется: «говорите…» у пользователя, пустое облачко у собеседника.
-  pending: boolean
-  check?: Check
-  // Реплика собеседника перед этой (контекст для исправителя).
-  previousAi?: string
-}
 
 export function createSession() {
   const state = reactive({
@@ -78,6 +44,7 @@ export function createSession() {
     // Можно нажать кнопку микрофона: собеседник подключился и разговор не заканчивается.
     canTalk: false,
   });
+  const corrector = createCorrector("spoken");
 
   let settings: Settings;
   let ws: WebSocket | null = null;
@@ -99,6 +66,10 @@ export function createSession() {
   // Когда началось прощание и просили ли уже попрощаться отдельно.
   let endRequestedAt = 0;
   let goodbyeNudged = false;
+  // После вызова end_conversation ответ «принято» зовёт модель говорить дальше, и она
+  // повторяла прощание (тест 17.12). Всё сказанное после вызова пропускается — кроме прощания,
+  // которое программа попросила сама.
+  let mutedAfterEnd = false;
   let awaitingFinalReply = false;
   let nextId = 1;
   // Номер разговора: ответы, пришедшие от прошлого (закрытого) разговора, отбрасываются.
@@ -150,7 +121,7 @@ export function createSession() {
           responseModalities: ["AUDIO"],
           speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: current.dialogVoice } } },
         },
-        systemInstruction: { parts: [{ text: buildPrompt(current, topic) }] },
+        systemInstruction: { parts: [{ text: buildPrompt(current, topic, "service") }] },
         inputAudioTranscription: {},
         outputAudioTranscription: {},
         realtimeInputConfig: { automaticActivityDetection: { disabled: true } },
@@ -188,7 +159,10 @@ export function createSession() {
     const calls = message.toolCall?.functionCalls as { id: string, name: string }[] | undefined;
     if (calls) {
       send({ toolResponse: { functionResponses: calls.map((call) => ({ id: call.id, name: call.name, response: { ok: true } })) } });
-      if (calls.some((call) => call.name === "end_conversation")) requestEnd();
+      if (calls.some((call) => call.name === "end_conversation")) {
+        mutedAfterEnd = true;
+        requestEnd();
+      }
     }
 
     const content = message.serverContent;
@@ -198,6 +172,14 @@ export function createSession() {
       userMsg.text = (userMsg.pending ? "" : userMsg.text) + content.inputTranscription.text;
       userMsg.pending = false;
       if (!state.recording) scheduleCheck();
+    }
+    if (mutedAfterEnd) {
+      if (content.turnComplete) {
+        if (aiMsg) lastAiText = aiMsg.text.trim();
+        aiMsg = null;
+        if (state.phase === "ending") nudgeGoodbyeIfNeeded();
+      }
+      return;
     }
     if (content.modelTurn?.parts || content.outputTranscription?.text) lastSpeechAt = Date.now();
     if (content.modelTurn?.parts) {
@@ -266,47 +248,9 @@ export function createSession() {
   }
 
   let explainIn = "Russian";
-  // Последняя проверка каждой реплики: ответ от более ранней (реплика потом дописалась) отбрасывается.
-  const checkTokens = new Map<number, number>();
-  let checkCounter = 0;
 
-  async function checkLine(message: Message) {
-    const said = message.text.trim();
-    const token = ++checkCounter;
-    checkTokens.set(message.id, token);
-    message.check = { state: "checking" };
-    try {
-      const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${CORRECTOR_MODEL}:generateContent`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "x-goog-api-key": settings.geminiKey },
-        body: JSON.stringify({
-          systemInstruction: { parts: [{ text: CORRECTOR_PROMPT.replace("{language}", explainIn) }] },
-          contents: [{
-            role: "user",
-            parts: [{ text: JSON.stringify({
-              learnerLevel: blockText(settings, "level"),
-              grammarFocus: blockText(settings, "grammar"),
-              previousTutorLine: message.previousAi ?? "",
-              learnerSaid: said,
-            }) }],
-          }],
-          generationConfig: { responseMimeType: "application/json", temperature: 0 },
-        }),
-      });
-      const data = await response.json();
-      if (data.usageMetadata) console.debug("dialogs: corrector usage", data.usageMetadata);
-      if (!response.ok) throw new Error(data.error?.message ?? String(response.status));
-      if (checkTokens.get(message.id) !== token) return;
-      const result = JSON.parse(data.candidates[0].content.parts[0].text);
-      const diff = diffWords(said, result.corrected || said);
-      message.check = result.hasErrors && diff.changed
-        ? { state: "fixed", parts: diff.parts, explanation: result.explanation || "" }
-        : { state: "ok" };
-    }
-    catch (error) {
-      console.warn("dialogs: check failed", error);
-      if (checkTokens.get(message.id) === token) message.check = { state: "failed" };
-    }
+  function checkLine(message: Message) {
+    corrector.check(message, settings, explainIn);
   }
 
   // ---------- окончание ----------
@@ -325,6 +269,7 @@ export function createSession() {
   function nudgeGoodbyeIfNeeded(force = false) {
     if (goodbyeNudged || (!force && !lastAiText.endsWith("?"))) return;
     goodbyeNudged = true;
+    mutedAfterEnd = false;
     endRequestedAt = Date.now();
     send({ clientContent: { turns: [{ role: "user", parts: [{ text: GOODBYE_NOTE }] }], turnComplete: true } });
   }
@@ -434,7 +379,7 @@ export function createSession() {
     micStream = micCtx = playCtx = null;
     userMsg = aiMsg = null;
     lastAiText = "";
-    lastTurn = awaitingFinalReply = false;
+    lastTurn = awaitingFinalReply = mutedAfterEnd = false;
     state.recording = false;
     state.canTalk = false;
     // Незаконченная реплика пользователя без текста не нужна.

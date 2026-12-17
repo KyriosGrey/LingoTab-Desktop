@@ -2,20 +2,23 @@
 // Экран идущего разговора на странице «Диалоги» (макеты «разговор», «запись», «разговор окончен»,
 // «разговор · лимит» в Figma): строка состояния с кнопкой «Завершить», цель и счётчик реплик,
 // реплики собеседника с аватаром маскота, реплики пользователя с исправлениями, кнопка микрофона.
-// Сам разговор ведёт dialogs/session.ts, здесь только показ.
-import { nextTick, ref, watch } from "vue";
+// Один экран на два вида разговора: голосом (dialogs/session.ts, внизу кнопка микрофона) и
+// чатом (dialogs/chatSession.ts, внизу поле ввода). Сам разговор ведут они, здесь только показ.
+import { computed, nextTick, ref, watch } from "vue";
 import { openUrl } from "@tauri-apps/plugin-opener";
 import mascotAvatar from "../assets/mascot-avatar.jpg";
+import type { createChatSession } from "../dialogs/chatSession";
 import type { createSession } from "../dialogs/session";
 import { t, type MessageKey } from "../i18n";
 import ActionButton from "./ActionButton.vue";
+import ChatComposer from "./ChatComposer.vue";
 import Icon from "./Icon.vue";
 import PrimaryButton from "./PrimaryButton.vue";
 
 const USAGE_URL = "https://aistudio.google.com/usage";
 
 const props = defineProps<{
-  session: ReturnType<typeof createSession>
+  session: ReturnType<typeof createSession> | ReturnType<typeof createChatSession>
   goal: string
 }>();
 
@@ -24,6 +27,7 @@ defineEmits<{
 }>();
 
 const state = props.session.state;
+const chat = computed(() => ("send" in props.session ? props.session : null));
 const bottomEl = ref<HTMLElement>();
 
 // Новая реплика или дописанный текст — докрутить страницу до конца.
@@ -44,6 +48,7 @@ function phrase(key: string) {
 }
 
 function toggleMic() {
+  if ("send" in props.session) return;
   if (state.recording) props.session.stopTalking();
   else props.session.startTalking();
 }
@@ -71,7 +76,9 @@ function toggleMic() {
       <template v-for="message of state.messages" :key="message.id">
         <div v-if="message.role === 'ai'" class="chat__ai">
           <img class="chat__avatar" :src="mascotAvatar" alt="" draggable="false">
-          <p class="chat__bubble chat__bubble--ai text-body-15">{{ message.text }}</p>
+          <p class="chat__bubble chat__bubble--ai text-body-15" :class="{ 'chat__bubble--pending': message.pending }">
+            {{ message.pending ? "…" : message.text }}
+          </p>
         </div>
 
         <div v-else class="chat__user">
@@ -120,7 +127,9 @@ function toggleMic() {
     </div>
 
     <div class="chat__mic-row">
+      <ChatComposer v-if="chat" :can-send="state.canTalk" :disabled="state.phase !== 'active'" @send="chat.send($event)" />
       <button
+        v-else
         class="chat__mic text-body-13-strong"
         :class="{ 'chat__mic--recording': state.recording }"
         :disabled="!state.canTalk"

@@ -127,6 +127,7 @@ const sidebarGroups = computed<SidebarGroup[]>(() => [
         icon: "dialogs",
         children: [
           { key: "talk", title: t("sub.talk") },
+          { key: "chat", title: t("sub.chat") },
           { key: "settings", title: t("sub.dialogSettings") },
         ],
       },
