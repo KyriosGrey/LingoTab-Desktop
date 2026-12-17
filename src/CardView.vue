@@ -5,6 +5,10 @@ import { getCurrentWindow } from "@tauri-apps/api/window";
 import PrimaryButton from "./components/PrimaryButton.vue";
 import SentenceQuiz from "./components/SentenceQuiz.vue";
 import Skeleton from "./components/Skeleton.vue";
+import SwipeLayer from "./card/SwipeLayer.vue";
+import CardMenu from "./card/CardMenu.vue";
+import { useHideTimer } from "./card/hideTimer";
+import { useCardSwipe } from "./card/swipe";
 import { getWordMarks, setWordMark, type WordMark, type WordMarks } from "./marks";
 import { t } from "./i18n";
 import { hasOptions, nextSentenceForCard, type HintData, type Sentence } from "./sentences/packs";
@@ -53,29 +57,14 @@ let ownTranslations: OwnTranslations = {};
 const marks = ref<WordMarks>({ learning: [], learned: [], ignored: [] });
 const revealed = ref(false);
 const leaving = ref(false);
-// Длительность текущего отсчёта до исчезновения; 0 — отсчёт остановлен (курсор на карточке).
-const countdownMs = ref(0);
-// Меняется при каждом новом отсчёте, чтобы полоска времени начинала анимацию заново.
-const countdownKey = ref(0);
-let hideTimer: number | undefined;
+// Отсчёт до исчезновения карточки и полоска времени сверху (card/hideTimer.ts).
+const { countdownMs, countdownKey, startHideTimer, stopHideTimer } = useHideTimer(closeCard);
 let translateTimer: number | undefined;
 let translateAbort: AbortController | undefined;
 
 function closeCard() {
   leaving.value = true;
   window.setTimeout(() => getCurrentWindow().close(), FADE_MS);
-}
-
-function startHideTimer(ms: number) {
-  window.clearTimeout(hideTimer);
-  hideTimer = window.setTimeout(closeCard, ms);
-  countdownMs.value = ms;
-  countdownKey.value++;
-}
-
-function stopHideTimer() {
-  window.clearTimeout(hideTimer);
-  countdownMs.value = 0;
 }
 
 // Сколько карточка висит сама: у предложения своё время, на нём больше текста.
@@ -85,7 +74,7 @@ function visibleMs() {
 }
 
 function onMouseLeave() {
-  if (!settings.value || swiping.value) return;
+  if (!settings.value || swipe.swiping.value) return;
   const fullMs = visibleMs();
   const giveTimeToRead = revealed.value && settings.value.restartTimerAfterReveal;
   startHideTimer(giveTimeToRead ? fullMs : settings.value.hideAfterLeaveMs);
@@ -206,153 +195,16 @@ function openMenu(event: MouseEvent) {
   stopHideTimer();
 }
 
-function changePosition() {
-  menu.value = undefined;
-  // Ядро закроет эту карточку и откроет окно, которое можно перетаскивать.
-  invoke("start_card_positioning");
-}
-
-function resetPosition() {
-  menu.value = undefined;
-  invoke("reset_card_position");
-}
-
-// Смахивание карточки вбок: к ближнему краю экрана — закрыть, от края — пауза.
-// Пока тянешь, из-под карточки виден слой с действием; после порога (треть ширины) он
-// «загорается», и отпускание выполняет действие. Не дотянул — карточка возвращается.
-// Быстрый бросок в любую сторону — закрыть.
-const SWIPE_START_PX = 6;
-const FLING_PX_PER_MS = 0.6;
-const SWIPE_OUT_MS = 200;
-// На сколько карточка отъезжает, когда сама показывает подсказку.
-const PEEK_PX = 96;
-const towardEdge = document.documentElement.dataset.cardSide === "left" ? -1 : 1;
-const swipeX = ref(0);
-const swiping = ref(false);
-// Карточка едет сама (возврат, уход, подсказка), а не за курсором.
-const swipeGliding = ref(false);
-let swipeStart: { x: number, y: number, id: number } | undefined;
-let lastMove = { x: 0, time: 0 };
-let velocity = 0;
-// После смахивания отпускание кнопки даёт «клик» по карточке — его нужно проглотить.
-let suppressClick = false;
-let peekTimers: number[] = [];
-
-const swipeWidth = () => cardEl.value?.offsetWidth ?? 376;
-const swipeAction = computed(() => {
-  if (swipeX.value === 0) return undefined;
-  return Math.sign(swipeX.value) === towardEdge ? "close" : "pause";
-});
-const swipeArmed = computed(() => Math.abs(swipeX.value) >= swipeWidth() / 3);
-// Чем дальше карточка уехала, тем она бледнее: так меньше заметно, что её обрезает край окна.
-const swipeStyle = computed(() => {
-  if (!swiping.value && !swipeGliding.value && swipeX.value === 0) return {};
-  const fade = Math.min(Math.abs(swipeX.value) / swipeWidth(), 1) * 0.6;
-  return {
-    transform: `translateX(${swipeX.value}px)`,
-    opacity: leaving.value ? 0 : 1 - fade,
-    transition: swipeGliding.value ? `transform ${SWIPE_OUT_MS}ms cubic-bezier(0.2, 0.8, 0.2, 1), opacity ${SWIPE_OUT_MS}ms` : "none",
-  };
-});
-
-function onPointerDown(event: PointerEvent) {
-  suppressClick = false;
-  if (event.button !== 0 || leaving.value) return;
-  cancelPeek();
-  swipeStart = { x: event.clientX, y: event.clientY, id: event.pointerId };
-}
-
-function onPointerMove(event: PointerEvent) {
-  if (!swipeStart || event.pointerId !== swipeStart.id) return;
-  const dx = event.clientX - swipeStart.x;
-  const dy = event.clientY - swipeStart.y;
-  if (!swiping.value) {
-    // Маленький сдвиг — это ещё клик; вертикальное движение — не смахивание.
-    if (Math.abs(dx) < SWIPE_START_PX || Math.abs(dx) < Math.abs(dy)) return;
-    swiping.value = true;
-    swipeGliding.value = false;
+// Смахивание вбок: к ближнему краю экрана — закрыть, от края — пауза (card/swipe.ts).
+const swipe = useCardSwipe({
+  cardEl,
+  leaving,
+  onSwipeStart: () => {
     menu.value = undefined;
     stopHideTimer();
-    cardEl.value?.setPointerCapture(event.pointerId);
-    lastMove = { x: event.clientX, time: event.timeStamp };
-    velocity = 0;
-  }
-  const dt = event.timeStamp - lastMove.time;
-  if (dt > 0) velocity = (event.clientX - lastMove.x) / dt;
-  lastMove = { x: event.clientX, time: event.timeStamp };
-  swipeX.value = dx;
-}
-
-function onPointerUp(event: PointerEvent) {
-  if (!swipeStart || event.pointerId !== swipeStart.id) return;
-  swipeStart = undefined;
-  if (!swiping.value) return;
-  swiping.value = false;
-  suppressClick = true;
-  // Скорость считается, только если мышь двигалась прямо перед отпусканием.
-  const speed = event.timeStamp - lastMove.time > 80 ? 0 : velocity;
-  const flung = Math.abs(speed) > FLING_PX_PER_MS && Math.abs(swipeX.value) > 20 && Math.sign(speed) === Math.sign(swipeX.value);
-  if (flung) finishSwipe("close");
-  else if (swipeArmed.value && swipeAction.value) finishSwipe(swipeAction.value);
-  else {
-    glideTo(0);
-    // Курсор отпустили за пределами окна — карточка снова начинает отсчёт.
-    const outside = event.clientX < 0 || event.clientY < 0 || event.clientX > window.innerWidth || event.clientY > window.innerHeight;
-    if (outside) onMouseLeave();
-  }
-}
-
-function onPointerCancel() {
-  if (!swiping.value) return;
-  swipeStart = undefined;
-  swiping.value = false;
-  glideTo(0);
-}
-
-function onClickCapture(event: MouseEvent) {
-  if (!suppressClick) return;
-  suppressClick = false;
-  event.stopPropagation();
-  event.preventDefault();
-}
-
-function glideTo(x: number) {
-  swipeGliding.value = true;
-  swipeX.value = x;
-}
-
-function finishSwipe(action: "close" | "pause") {
-  stopHideTimer();
-  glideTo((Math.sign(swipeX.value) || towardEdge) * (swipeWidth() + 40));
-  window.setTimeout(() => {
-    // Ядро поставит паузу и само закроет карточку.
-    if (action === "pause") invoke("set_paused", { paused: true });
-    else getCurrentWindow().close();
-  }, SWIPE_OUT_MS);
-}
-
-// Подсказка на первых трёх карточках: карточка сама отъезжает от края и показывает «Пауза»,
-// потом к краю — «Закрыть», и возвращается. Любое касание курсором её прерывает.
-function playSwipeHint() {
-  invoke("mark_swipe_hint_shown");
-  const steps: [number, number][] = [[700, -towardEdge * PEEK_PX], [1700, 0], [2200, towardEdge * PEEK_PX], [3200, 0]];
-  peekTimers = steps.map(([at, x]) => window.setTimeout(() => glideTo(x), at));
-}
-
-function cancelPeek() {
-  if (!peekTimers.length) return;
-  peekTimers.forEach((timer) => window.clearTimeout(timer));
-  peekTimers = [];
-  if (!swiping.value) glideTo(0);
-}
-
-onBeforeUnmount(() => peekTimers.forEach((timer) => window.clearTimeout(timer)));
-
-// Ядро поставит паузу и закроет эту карточку.
-function pauseCards() {
-  menu.value = undefined;
-  invoke("set_paused", { paused: true });
-}
+  },
+  onReleasedOutside: () => onMouseLeave(),
+});
 
 async function openMain() {
   stopHideTimer();
@@ -385,39 +237,29 @@ onMounted(async () => {
   // Отсчёт запускается, когда уже известно, что на карточке — слово или предложение.
   await showNextWord(0, initialKind);
   startHideTimer(visibleMs());
-  if (settings.value.swipeHintsShown < 3) playSwipeHint();
+  if (settings.value.swipeHintsShown < 3) swipe.playSwipeHint();
 });
 </script>
 
 <template>
   <div class="card-frame">
-    <!-- Слой под карточкой: виден, когда карточку смахивают вбок. Подпись стоит на открывшейся стороне. -->
-    <div
-      v-if="swipeAction"
-      class="swipe-layer"
-      :class="[`swipe-layer--${swipeAction}`, swipeX > 0 ? 'swipe-layer--start' : 'swipe-layer--end', { 'swipe-layer--armed': swipeArmed }]"
-    >
-      <span class="swipe-layer__label text-body-13">
-        <svg v-if="swipeAction === 'close'" viewBox="0 0 24 24" aria-hidden="true">
-          <path fill="currentColor" d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
-        </svg>
-        <svg v-else viewBox="0 0 24 24" aria-hidden="true">
-          <path fill="currentColor" d="M6 19h4V5H6zm8-14v14h4V5z" />
-        </svg>
-        {{ swipeAction === "close" ? t("card.close") : t("swipe.pause") }}
-      </span>
-    </div>
+    <SwipeLayer
+      v-if="swipe.swipeAction.value"
+      :action="swipe.swipeAction.value"
+      :side="swipe.swipeX.value > 0 ? 'start' : 'end'"
+      :armed="swipe.swipeArmed.value"
+    />
     <div
       ref="cardEl"
       class="card"
       :class="{ 'card--leaving': leaving, 'card--banded': bandLabel }"
-      :style="swipeStyle"
-      @pointerdown="onPointerDown"
-      @pointermove="onPointerMove"
-      @pointerup="onPointerUp"
-      @pointercancel="onPointerCancel"
-      @click.capture="onClickCapture"
-      @mouseenter="stopHideTimer(); cancelPeek()"
+      :style="swipe.swipeStyle.value"
+      @pointerdown="swipe.onPointerDown"
+      @pointermove="swipe.onPointerMove"
+      @pointerup="swipe.onPointerUp"
+      @pointercancel="swipe.onPointerCancel"
+      @click.capture="swipe.onClickCapture"
+      @mouseenter="stopHideTimer(); swipe.cancelPeek()"
       @mousemove="onMouseMove"
       @mouseleave="menu = undefined; onMouseLeave()"
       @mouseup="openMenu"
@@ -539,17 +381,7 @@ onMounted(async () => {
         </button>
       </div>
 
-      <div
-        v-if="menu"
-        class="card__menu"
-        :style="{ left: `${Math.max(menu.x, 8)}px`, top: `${Math.max(menu.y, 8)}px` }"
-        @click.stop
-        @dblclick.stop
-      >
-        <button class="card__menu-item text-body-13" @click="pauseCards">{{ t("pause.cardMenu") }}</button>
-        <button class="card__menu-item text-body-13" @click="changePosition">{{ t("position.change") }}</button>
-        <button class="card__menu-item text-body-13" @click="resetPosition">{{ t("position.resetLong") }}</button>
-      </div>
+      <CardMenu v-if="menu" :x="menu.x" :y="menu.y" @close="menu = undefined" />
 
       <!-- Полоска показывает, сколько карточке осталось висеть; при наведении курсора отсчёт останавливается. -->
       <div
@@ -568,50 +400,6 @@ onMounted(async () => {
   position: relative;
   height: 100%;
   padding: 12px;
-}
-
-/* Слой под карточкой при смахивании. Окно прозрачное, поэтому полупрозрачные цвета
-   кладутся поверх сплошного фона карточки, иначе сквозь слой был бы виден рабочий стол. */
-.swipe-layer {
-  position: absolute;
-  inset: 12px;
-  display: flex;
-  align-items: center;
-  padding: 0 28px;
-  border-radius: 8px;
-  border: 1px solid var(--overlay-strong);
-  background: var(--surface-color);
-  color: var(--text-secondary);
-  transition: background 0.15s ease-out, color 0.15s ease-out;
-}
-.swipe-layer--start {
-  justify-content: flex-start;
-}
-.swipe-layer--end {
-  justify-content: flex-end;
-}
-.swipe-layer--close.swipe-layer--armed {
-  background: linear-gradient(var(--overlay-strong), var(--overlay-strong)), var(--surface-color);
-  color: var(--color);
-}
-.swipe-layer--pause.swipe-layer--armed {
-  background: linear-gradient(var(--swipe-pause-color), var(--swipe-pause-color)), var(--surface-color);
-  color: var(--color);
-}
-
-.swipe-layer__label {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-  transition: transform 0.15s cubic-bezier(0.2, 0.9, 0.3, 1.4);
-}
-.swipe-layer--armed .swipe-layer__label {
-  transform: scale(1.15);
-}
-.swipe-layer__label svg {
-  width: 22px;
-  height: 22px;
 }
 
 .card {
@@ -849,33 +637,6 @@ onMounted(async () => {
 }
 .card__all-learned-text {
   color: var(--text-secondary);
-}
-
-/* Меню по правой кнопке. Рисуется внутри карточки: за её пределы окно не выходит. */
-.card__menu {
-  position: absolute;
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  width: 222px;
-  padding: 4px;
-  border-radius: 8px;
-  background: var(--surface-color);
-  border: 1px solid var(--overlay-strong);
-  box-shadow: var(--float-shadow);
-}
-
-.card__menu-item {
-  padding: 8px 10px;
-  border: none;
-  border-radius: 4px;
-  background: none;
-  color: var(--color);
-  text-align: left;
-  white-space: nowrap;
-}
-.card__menu-item:hover {
-  background: var(--overlay-strong);
 }
 
 /* Полоска времени — всегда сверху: по краю карточки или сразу под полосой. */

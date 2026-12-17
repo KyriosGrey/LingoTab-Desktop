@@ -14,6 +14,15 @@ export interface PatchNote {
 
 const PATCH_NOTES: PatchNote[] = [
   {
+    version: "1.2.1",
+    date: "2026-12",
+    changes: {
+      en: ["Internal code cleanup: the core, the card and the word page are split into smaller parts. Nothing changes on the outside."],
+      ru: ["Внутренняя переработка кода: ядро, карточка и страница слова разложены на отдельные части. Внешне ничего не меняется."],
+      uk: ["Внутрішня переробка коду: ядро, картка й сторінка слова розкладені на окремі частини. Зовні нічого не змінюється."],
+    },
+  },
+  {
     version: "1.2.0",
     date: "2026-12",
     changes: {
