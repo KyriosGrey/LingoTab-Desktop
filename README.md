@@ -42,14 +42,15 @@ LingoTab Desktop is a small Windows app that lives in the tray and, from time to
 
 ### 🎙 AI dialogs
 
-Short voice conversations in English (3–5 minutes) with an AI partner — so you don't just know the words, you use them.
+Short conversations in English with an AI partner — by voice or in a chat — so you don't just know the words, you use them.
 
 * **Press and speak** — press the button and talk, press it again to finish your reply. The partner answers by voice, and the whole conversation is shown as text in the chat.
+* **Chat** — the same conversation in writing: type your messages instead of speaking. Handy where you can't talk out loud, or when you want time to think over a sentence. Typos and punctuation aren't corrected — grammar only.
 * **Corrections right in the chat** — a corrected version appears under your reply: changed words are highlighted, the explanation appears on hover. The partner never corrects you out loud or interrupts the flow.
 * **Topic, goal and reply limit** — each conversation takes a random topic from your list; a goal and the number of replies are optional. When the goal is reached or the replies run out, the partner says goodbye on its own.
 * **Make it yours** — the partner's voice, your level, the grammar you want to practise and words you'd like to use. Everything is set in plain text.
 * **Needs a Google Gemini key** — it's free, and you can get one in [Google AI Studio](https://aistudio.google.com/apikey) in a couple of minutes. The key is stored only in the `data` folder. Your voice and replies go to Google under your key; on the free tier Google may use them to improve its models. The app itself doesn't save conversations.
-* **Needs a microphone and an internet connection.**
+* **Needs an internet connection**, plus a microphone for voice conversations.
 
 ---
 
