@@ -14,6 +14,24 @@ export interface PatchNote {
 
 const PATCH_NOTES: PatchNote[] = [
   {
+    version: "1.2.0",
+    date: "2026-12",
+    changes: {
+      en: [
+        "Chat in Dialogs: the same conversation with the AI partner, but in writing — type messages instead of speaking. Settings are shared with the voice conversation; corrections cover grammar only (typos and punctuation are left alone).",
+        "The partner no longer repeats its goodbye after ending a voice conversation.",
+      ],
+      ru: [
+        "Чат в «Диалогах»: тот же разговор с ИИ-собеседником, но перепиской — сообщения пишутся, а не произносятся. Настройки общие с голосовым разговором, исправляется только грамматика (опечатки и пунктуация не трогаются).",
+        "Собеседник больше не повторяет прощание после окончания голосового разговора.",
+      ],
+      uk: [
+        "Чат у «Діалогах»: та сама розмова з ШІ-співрозмовником, але листуванням — повідомлення пишуться, а не вимовляються. Налаштування спільні з голосовою розмовою, виправляється лише граматика (одруківки й пунктуація не чіпаються).",
+        "Співрозмовник більше не повторює прощання після завершення голосової розмови.",
+      ],
+    },
+  },
+  {
     version: "1.1.0",
     date: "2026-12",
     changes: {

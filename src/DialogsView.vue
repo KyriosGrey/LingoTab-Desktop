@@ -1,8 +1,9 @@
 <script setup lang="ts">
-// Страница «Диалоги»: голосовые разговоры с ИИ-собеседником через Gemini Live по ключу
-// пользователя. Две вкладки, как у «Предложений»: «Разговор» и «Настройки» (блоки промта).
-// На «Разговоре»: экран «нет ключа», «готовы поговорить?» и сам разговор (components/DialogChat.vue,
-// ведёт его dialogs/session.ts).
+// Страница «Диалоги»: разговоры с ИИ-собеседником по ключу Gemini пользователя. Три вкладки
+// (подпункты меню, как у «Предложений»): «Разговор» — голосом через Gemini Live, «Чат» — перепиской
+// с текстовой моделью, «Настройки» — общие блоки промта и служебная часть у каждого вида своя.
+// На «Разговоре» и «Чате»: экран «нет ключа», «готовы поговорить?» и сам разговор
+// (components/DialogChat.vue; ведут его dialogs/session.ts и dialogs/chatSession.ts).
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { openUrl } from "@tauri-apps/plugin-opener";
 import ActionButton from "./components/ActionButton.vue";
@@ -16,12 +17,13 @@ import PrimaryButton from "./components/PrimaryButton.vue";
 import PromptBlock from "./components/PromptBlock.vue";
 import Select from "./components/Select.vue";
 import SettingsGroup from "./components/SettingsGroup.vue";
-import { blockDefault, blockText, pickTopic, type BlockKey } from "./dialogs/prompt";
+import { createChatSession } from "./dialogs/chatSession";
+import { blockDefault, blockText, pickTopic, type BlockKey, type ServiceKey } from "./dialogs/prompt";
 import { createSession } from "./dialogs/session";
 import { t, uiLanguage } from "./i18n";
 import type { Settings } from "./settings";
 
-export type DialogsTab = "talk" | "settings";
+export type DialogsTab = "talk" | "chat" | "settings";
 
 const KEY_HELP_URL = "https://aistudio.google.com/apikey";
 const USAGE_URL = "https://aistudio.google.com/usage";
@@ -60,23 +62,27 @@ function setBlock(key: BlockKey, value: string) {
   emit("update", "dialogPrompt", next);
 }
 
-// Служебная часть меняется только после подтверждения.
-const serviceOpen = ref(false);
-const serviceEl = ref<HTMLTextAreaElement>();
-const pendingService = ref<{ value: string, reset: boolean }>();
+// Служебные части (у разговора и у чата своя) меняются только после подтверждения.
+const SERVICE_BLOCKS: { key: ServiceKey, label: "dialogs.serviceLabel" | "dialogs.chatServiceLabel" }[] = [
+  { key: "service", label: "dialogs.serviceLabel" },
+  { key: "chatService", label: "dialogs.chatServiceLabel" },
+];
+const serviceOpen = ref<Record<ServiceKey, boolean>>({ service: false, chatService: false });
+const pendingService = ref<{ key: ServiceKey, value: string, reset: boolean, field?: HTMLTextAreaElement }>();
 
-function onServiceChange(event: Event) {
-  const value = (event.target as HTMLTextAreaElement).value;
-  if (value !== text("service")) pendingService.value = { value, reset: false };
+function onServiceChange(key: ServiceKey, event: Event) {
+  const field = event.target as HTMLTextAreaElement;
+  if (field.value !== text(key)) pendingService.value = { key, value: field.value, reset: false, field };
 }
 
 function cancelService() {
-  if (serviceEl.value) serviceEl.value.value = text("service");
+  const pending = pendingService.value;
+  if (pending?.field) pending.field.value = text(pending.key);
   pendingService.value = undefined;
 }
 
 function confirmService() {
-  if (pendingService.value) setBlock("service", pendingService.value.value);
+  if (pendingService.value) setBlock(pendingService.value.key, pendingService.value.value);
   pendingService.value = undefined;
 }
 
@@ -93,8 +99,9 @@ function saveKey(key: string) {
 const topic = ref(pickTopic(props.settings));
 watch(() => text("topics"), () => (topic.value = pickTopic(props.settings)));
 
-// ---------- разговор ----------
+// ---------- разговор и чат ----------
 const session = createSession();
+const chatSession = createChatSession();
 // Цель запоминается на время разговора: правка настроек посреди разговора его не меняет.
 const conversationGoal = ref("");
 
@@ -103,16 +110,22 @@ function explanationLanguage() {
   return new Intl.DisplayNames(["en"], { type: "language" }).of(uiLanguage.value) ?? "English";
 }
 
-function startConversation() {
+function startConversation(kind: "talk" | "chat") {
   conversationGoal.value = text("goal").trim();
   emit("update", "dialogLastTopic", topic.value);
-  session.start(props.settings, topic.value, explanationLanguage());
+  if (kind === "chat") chatSession.start(props.settings, topic.value, explanationLanguage());
+  else session.start(props.settings, topic.value, explanationLanguage());
   // Следующий разговор («Начать заново») возьмёт другую тему.
   topic.value = pickTopic({ ...props.settings, dialogLastTopic: topic.value });
 }
 
 // Ушли со страницы — разговор закрывается, микрофон и звук освобождаются.
-onBeforeUnmount(() => session.cleanup());
+onBeforeUnmount(() => {
+  session.cleanup();
+  chatSession.cleanup();
+});
+
+const activeSession = computed(() => (activeTab.value === "chat" ? chatSession : session));
 
 const readyText = computed(() => {
   const goal = text("goal").trim();
@@ -124,8 +137,8 @@ const readyText = computed(() => {
 
 <template>
   <div class="dialogs">
-    <!-- ========== Разговор ========== -->
-    <template v-if="activeTab === 'talk'">
+    <!-- ========== Разговор и Чат ========== -->
+    <template v-if="activeTab === 'talk' || activeTab === 'chat'">
       <EmptyState
         v-if="!settings.geminiKey"
         icon="key"
@@ -142,11 +155,27 @@ const readyText = computed(() => {
       </EmptyState>
 
       <DialogChat
-        v-else-if="session.state.phase !== 'idle'"
-        :session="session"
+        v-else-if="activeSession.state.phase !== 'idle'"
+        :key="activeTab"
+        :session="activeSession"
         :goal="conversationGoal"
-        @restart="startConversation"
+        @restart="startConversation(activeTab === 'chat' ? 'chat' : 'talk')"
       />
+
+      <EmptyState
+        v-else-if="activeTab === 'chat'"
+        icon="chat"
+        :title="t('dialogs.readyTitle')"
+        :text="readyText"
+      >
+        <div class="dialogs__start">
+          <PrimaryButton @click="startConversation('chat')">
+            <Icon name="chat" class="dialogs__button-icon" />
+            {{ t("dialogs.startChat") }}
+          </PrimaryButton>
+          <p class="dialogs__note text-caption-12">{{ t("dialogs.startChatNote", { count: settings.dialogMaxTurns }) }}</p>
+        </div>
+      </EmptyState>
 
       <EmptyState
         v-else
@@ -155,7 +184,7 @@ const readyText = computed(() => {
         :text="readyText"
       >
         <div class="dialogs__start">
-          <PrimaryButton @click="startConversation">
+          <PrimaryButton @click="startConversation('talk')">
             <Icon name="dialogs" class="dialogs__button-icon" />
             {{ t("dialogs.start") }}
           </PrimaryButton>
@@ -245,29 +274,32 @@ const readyText = computed(() => {
           @reset="setBlock('words', blockDefault('words'))"
         />
 
-        <!-- Служебная часть видна, но свёрнута; правка — только после подтверждения. -->
-        <div class="dialogs__service">
-          <button class="dialogs__service-toggle text-body-13" :aria-expanded="serviceOpen" @click="serviceOpen = !serviceOpen">
-            {{ t("dialogs.serviceLabel") }}
-            <span class="dialogs__chevron" :class="{ 'dialogs__chevron--open': serviceOpen }" />
+        <!-- Служебные части видны, но свёрнуты; правка — только после подтверждения. -->
+        <div v-for="block of SERVICE_BLOCKS" :key="block.key" class="dialogs__service">
+          <button
+            class="dialogs__service-toggle text-body-13"
+            :aria-expanded="serviceOpen[block.key]"
+            @click="serviceOpen[block.key] = !serviceOpen[block.key]"
+          >
+            {{ t(block.label) }}
+            <span class="dialogs__chevron" :class="{ 'dialogs__chevron--open': serviceOpen[block.key] }" />
           </button>
-          <template v-if="serviceOpen">
+          <template v-if="serviceOpen[block.key]">
             <div class="dialogs__service-head">
               <p class="dialogs__service-text text-caption-12">{{ t("dialogs.serviceDescription") }}</p>
               <button
-                v-if="isChanged('service')"
+                v-if="isChanged(block.key)"
                 class="dialogs__reset text-caption-12"
-                @click="pendingService = { value: blockDefault('service'), reset: true }"
+                @click="pendingService = { key: block.key, value: blockDefault(block.key), reset: true }"
               >
                 {{ t("dialogs.reset") }}
               </button>
             </div>
             <textarea
-              ref="serviceEl"
               class="dialogs__service-field text-mono-13"
-              :value="text('service')"
+              :value="text(block.key)"
               spellcheck="false"
-              @change="onServiceChange"
+              @change="onServiceChange(block.key, $event)"
             />
           </template>
         </div>
