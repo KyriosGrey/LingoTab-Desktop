@@ -2,9 +2,9 @@
 
 # LingoTab Desktop
 
-> Учите английские слова небольшими порциями, пока работаете.
+> Учите английский на фоне.
 
-<img src="media/screenshot.png" alt="LingoTab Desktop: страница слова с переводом, примерами и полоской повторения" width="100%">
+https://github.com/user-attachments/assets/f77cc492-df7d-447f-9bc6-1992e86a48c8
 
 ---
 
