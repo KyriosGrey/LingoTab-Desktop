@@ -2,9 +2,9 @@
 
 # LingoTab Desktop
 
-> Learn English words in small portions while you work.
+> Learn English in the background.
 
-<img src="media/screenshot.png" alt="LingoTab Desktop: the word page with translation, examples and a review strip" width="100%">
+https://github.com/user-attachments/assets/89f0cf7a-4dd3-45db-a74d-d7708d684461
 
 ---
 
